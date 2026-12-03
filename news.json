@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:39:23Z",
+ "generated": "2026-12-03T19:45:07Z",
  "gbl": [
   {
    "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
@@ -86,6 +86,17 @@
  ],
  "maxHp": [
   {
+   "post": "post117510",
+   "name": "インテレオン",
+   "dex": 818,
+   "giga": true,
+   "hp": 60000,
+   "guess": false,
+   "tier": null,
+   "cpm": null,
+   "checked": "2026-12-02"
+  },
+  {
    "post": "post99777",
    "name": "フリージオ",
    "dex": 615,
@@ -105,7 +116,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post126084",
@@ -125,17 +136,6 @@
    "giga": false,
    "hp": 60000,
    "guess": true,
-   "tier": null,
-   "cpm": null,
-   "checked": "2026-12-02"
-  },
-  {
-   "post": "post117510",
-   "name": "インテレオン",
-   "dex": 818,
-   "giga": true,
-   "hp": 60000,
-   "guess": false,
    "tier": null,
    "cpm": null,
    "checked": "2026-12-02"
@@ -171,7 +171,7 @@
    "guess": false,
    "tier": 4,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post162600",
@@ -182,7 +182,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post162591",
@@ -193,7 +193,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post164351",
@@ -204,7 +204,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post117799",
@@ -303,7 +303,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post164171",
@@ -314,7 +314,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post164161",
@@ -325,7 +325,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post161825",
@@ -336,7 +336,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post114663",
@@ -380,7 +380,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post163007",
@@ -391,7 +391,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post105173",
@@ -446,7 +446,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post129705",
@@ -457,7 +457,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post159705",
@@ -468,7 +468,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post159676",
@@ -479,7 +479,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post159691",
@@ -490,7 +490,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post95581",
@@ -523,7 +523,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "post": "post156634",
@@ -534,7 +534,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   {
    "post": "post156623",
@@ -545,7 +545,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   {
    "post": "post122967",
@@ -556,7 +556,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post157682",
@@ -567,7 +567,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post106471",
@@ -578,7 +578,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post134601",
@@ -589,7 +589,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post154383",
@@ -600,7 +600,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   {
    "post": "post140593",
@@ -611,7 +611,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   {
    "post": "post154369",
@@ -622,7 +622,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   {
    "post": "post97854",
@@ -633,7 +633,7 @@
    "guess": false,
    "tier": 6,
    "cpm": 0.85,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post97850",
@@ -644,7 +644,7 @@
    "guess": false,
    "tier": 6,
    "cpm": 0.85,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post97822",
@@ -655,7 +655,7 @@
    "guess": false,
    "tier": 6,
    "cpm": 0.85,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post150377",
@@ -666,7 +666,7 @@
    "guess": false,
    "tier": 5,
    "cpm": 0.8,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post117767",
@@ -677,7 +677,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post150362",
@@ -688,7 +688,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   {
    "post": "post97888",
@@ -699,7 +699,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post127861",
@@ -710,7 +710,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   {
    "post": "post143236",
@@ -721,7 +721,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   {
    "post": "post143245",
@@ -732,7 +732,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post96224",
@@ -743,7 +743,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post96268",
@@ -754,7 +754,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   {
    "post": "post95148",
@@ -765,7 +765,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post94752",
@@ -776,7 +776,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "post": "post94553",
@@ -1111,8 +1111,134 @@
  ],
  "news": [
   {
+   "title": "Pokémon GO Chingling Hatch Day (December 2026)",
+   "titleDe": "Pokémon GO – Schlupftag von Kinoso (Dezember 2026)",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-chingling-hatch-day-december-2026/",
+   "date": "Thu, 03 Dec 2026 17:54:52 +0000",
+   "categories": [
+    "Events",
+    "chimecho",
+    "chingling",
+    "chingling hatch day",
+    "shiny chingling"
+   ]
+  },
+  {
+   "title": "Event Tickets Purchasing Now at pokemongo.com",
+   "titleDe": "Event-Tickets jetzt auf pokemongo.com erhältlich",
+   "link": "https://pokemongohub.net/post/news/event-tickets-purchasing-now-at-pokemongo-com/",
+   "date": "Thu, 03 Dec 2026 14:33:16 +0000",
+   "categories": [
+    "News",
+    "alola tour",
+    "pokemongo.com",
+    "ticket changes"
+   ]
+  },
+  {
+   "title": "Is Chilling Water+ Mega Slowbro Worth it for Pokémon GO PvE?",
+   "titleDe": "Lohnt sich Eiswasser+ für Relaxo in Pokémon GO PvE?",
+   "link": "https://pokemongohub.net/post/meta/is-chilling-water-mega-slowbro-worth-it-for-pokemon-go-pve/",
+   "date": "Thu, 03 Dec 2026 11:34:21 +0000",
+   "categories": [
+    "Meta",
+    "chilling water",
+    "mega slowbro",
+    "mega slowbro meta",
+    "meta",
+    "PvE"
+   ]
+  },
+  {
+   "title": "Minior Showers: Geminids (December 2026)",
+   "titleDe": "Meteorschauer: Geminiden (Dezember 2026)",
+   "link": "https://pokemongohub.net/post/event/minior-showers-geminids-december-2026/",
+   "date": "Thu, 03 Dec 2026 09:31:09 +0000",
+   "categories": [
+    "Events",
+    "geminid",
+    "geminids meteor shower",
+    "geminids minior shower",
+    "minior",
+    "minior shower",
+    "regional exclusive"
+   ]
+  },
+  {
+   "title": "Pokémon GO Tour: Alola Los Angeles 2027",
+   "titleDe": "Pokémon GO Tour: Alola Los Angeles 2027",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-los-angeles-2027/",
+   "date": "Thu, 03 Dec 2026 00:00:43 +0000",
+   "categories": [
+    "Events",
+    "alola tour",
+    "Go Tour",
+    "go tour 2026",
+    "los angeles",
+    "shiny comfey",
+    "shiny poipole",
+    "silvally",
+    "type null"
+   ]
+  },
+  {
+   "title": "Pokémon GO Tour: Alola Kaohsiung 2027",
+   "titleDe": "Pokémon GO Tour: Alola – Kaohsiung 2027",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-kaohsiung-2027/",
+   "date": "Thu, 03 Dec 2026 00:00:25 +0000",
+   "categories": [
+    "Events",
+    "alola tour",
+    "Go Tour",
+    "go tour 2027",
+    "go tour alola",
+    "Kaohsiung",
+    "shiny comfey",
+    "shiny poipole",
+    "silvally",
+    "tainan",
+    "type null"
+   ]
+  },
+  {
+   "title": "Pokémon GO Tour: Alola Global 2027",
+   "titleDe": "Pokémon GO Tour: Alola Global 2027",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-global-2027/",
+   "date": "Thu, 03 Dec 2026 00:00:04 +0000",
+   "categories": [
+    "Events",
+    "alola tour",
+    "go tour 2026",
+    "go tour alola",
+    "go tour global",
+    "go tour global alola",
+    "shiny comfey",
+    "shiny poipole",
+    "silvally",
+    "type null"
+   ]
+  },
+  {
+   "title": "Pokémon GO Winter Holiday 2026 Event Guide",
+   "titleDe": "Event-Guide zu den Winterfeiertagen 2026 in Pokémon GO",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-winter-holiday-2026/",
+   "date": "Wed, 02 Dec 2026 17:54:50 +0000",
+   "categories": [
+    "Events",
+    "costume clodsire",
+    "costume paldean wooper",
+    "costume tangela",
+    "costume tangrowth",
+    "ice beam",
+    "mega glalie",
+    "shiny rolycoly",
+    "winter holidays",
+    "winter holidays 2026"
+   ]
+  },
+  {
    "title": "A PvP Analysis on the GBL Season 29 Move Rebalance – Part 2: Rebalanced Moves",
-   "titleDe": null,
+   "titleDe": "Eine PvP-Analyse zum Move-Rebalancing der GBL-Saison 29 – Teil 2: Rebalancing von Moves",
    "link": "https://pokemongohub.net/post/meta/a-pvp-analysis-on-the-gbl-season-29-move-rebalance-part-2-rebalanced-moves/",
    "date": "Wed, 02 Dec 2026 14:42:14 +0000",
    "categories": [
@@ -1130,7 +1256,7 @@
   },
   {
    "title": "Wimpod Spotlight Hour (October 2026): Last Minute Guide",
-   "titleDe": null,
+   "titleDe": "Wimpod-Spotlight-Stunde (Oktober 2026): Last-Minute-Guide",
    "link": "https://pokemongohub.net/post/tips-and-tricks/wimpod-spotlight-hour-october-2026-last-minute-guide/",
    "date": "Wed, 02 Dec 2026 11:37:38 +0000",
    "categories": [
@@ -1436,121 +1562,9 @@
     "pvp meta",
     "under the lights"
    ]
-  },
-  {
-   "title": "Pokémon News This Week: Free Snom Ornament, Regulations M-D, Duolingo Collaboration, and More",
-   "titleDe": "Pokémon-News dieser Woche: Kostenloses Snom-Ornament, Vorschriften M–D, Zusammenarbeit mit Duolingo und mehr",
-   "link": "https://pokemongohub.net/post/news/pokemon-news-this-week-free-snom-ornament-regulations-m-d-duolingo-collaboration-and-more/",
-   "date": "Fri, 27 Nov 2026 09:49:44 +0000",
-   "categories": [
-    "News",
-    "30th celebration event",
-    "casetify",
-    "duolingo",
-    "galar",
-    "pokemon champions",
-    "pokemon news",
-    "poketoon",
-    "regulation m-d",
-    "snom",
-    "t-shirt"
-   ]
-  },
-  {
-   "title": "Pokémon Champions Celebration Brings Eight Legendary Raid Bosses to Pokémon GO",
-   "titleDe": "Die Pokémon-Champions-Feier bringt acht legendäre Raid-Bosse zu Pokémon GO",
-   "link": "https://pokemongohub.net/post/event/pokemon-champions-celebration-2026/",
-   "date": "Thu, 26 Nov 2026 05:19:04 +0000",
-   "categories": [
-    "Events",
-    "Garchomp",
-    "pokemon champions",
-    "pokemon champions celebration event",
-    "Raichu",
-    "rillaboom"
-   ]
-  },
-  {
-   "title": "Gigantamax Inteleon Max Battle Day: Shiny Debut & Bonuses",
-   "titleDe": "Gigadynamax-Inteleon-Max-Kampftag: Shiny-Debüt & Boni",
-   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
-   "date": "Wed, 25 Nov 2026 23:54:42 +0000",
-   "categories": [
-    "Events",
-    "gigantamax inteleon",
-    "gigantamax inteleon max battle day"
-   ]
-  },
-  {
-   "title": "Pokémon TCG Pocket: Winter Holidays Themed Promo Card Event",
-   "titleDe": "Pokémon-Sammelkartenspiel-Pocket: Promo-Karten-Event zum Thema Winterferien",
-   "link": "https://pokemongohub.net/post/tcg-pocket/pokemon-tcg-pocket-winter-holidays-themed-promo-card-event/",
-   "date": "Wed, 25 Nov 2026 19:00:36 +0000",
-   "categories": [
-    "Pokémon TCG Pocket",
-    "dual fusion pokemon tcg pocket",
-    "pokemon tcg pocket promo cards",
-    "winter holidays themed promo card event"
-   ]
-  },
-  {
-   "title": "Noibat Spotlight Hour: Last Minute Guide (November 2026)",
-   "titleDe": "Noibat-Spotlight-Stunde: Last-Minute-Leitfaden (November 2026)",
-   "link": "https://pokemongohub.net/post/tips-and-tricks/noibat-spotlight-hour-last-minute-guide-november-2026/",
-   "date": "Wed, 25 Nov 2026 10:48:36 +0000",
-   "categories": [
-    "Tips and Tricks",
-    "2x catch candy",
-    "noibat spotlight hour",
-    "noivern",
-    "november 2026 spotlight hour",
-    "Shiny Noibat"
-   ]
-  },
-  {
-   "title": "Pokémon Sleep: New Moon Day (December 2026)",
-   "titleDe": "Pokémon Schlaf: Tag des Neumonds (Dezember 2026)",
-   "link": "https://pokemongohub.net/post/sleep/pokemon-sleep-new-moon-day-december-2026/",
-   "date": "Wed, 25 Nov 2026 08:26:50 +0000",
-   "categories": [
-    "Pokémon Sleep",
-    "darkrai",
-    "december 2026",
-    "new moon day",
-    "pokemon sleep"
-   ]
-  },
-  {
-   "title": "Pokémon Sleep: Super Skill Week Vol. 4",
-   "titleDe": "Pokémon Schlaf: Super-Fähigkeiten-Woche – Ausgabe 4",
-   "link": "https://pokemongohub.net/post/sleep/pokemon-sleep-super-skill-week-vol-4/",
-   "date": "Wed, 25 Nov 2026 08:00:43 +0000",
-   "categories": [
-    "Pokémon Sleep",
-    "hisuian arcanine",
-    "hisuian growlithe",
-    "pokemon sleep",
-    "super skills week"
-   ]
-  },
-  {
-   "title": "Daydream Destinations: Choose Your Path Timed Research Dates",
-   "titleDe": "Tagtraum-Reiseziele: Wähle deinen Weg – Termine für die zeitlich begrenzte Forschung",
-   "link": "https://pokemongohub.net/post/research/daydream-destinations-choose-your-path-timed-research/",
-   "date": "Tue, 24 Nov 2026 23:55:40 +0000",
-   "categories": [
-    "News",
-    "Research",
-    "choose your path",
-    "daydream destinations"
-   ]
   }
  ],
  "events": {
-  "twilight-wishes-2026": "Dämmerungswünsche",
-  "max-mondays-2026-11-30": "Dynamax Cryogonal während max. Montag",
-  "season-24-twilight-trails": "Twilight Trails",
-  "go-pass-november-2026": "GO Pass: November",
   "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026": "Schatten-Tornadus (Inkarnierte Form) in Schatten-Raubzügen",
   "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026": "Deoxys (Normal-, Verteidigungs-, Angriffs- und Geschwindigkeitsformen) in 5-Sterne-Raid-Kämpfen",
   "mega-metagross-in-mega-raids-november-2026": "Mega-Metagross in Mega-Raubzügen",
@@ -1613,8 +1627,10 @@
   "raid-day-february-2027": "Raid-Tag",
   "gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup": "Ultra-Liga: Mega-Edition, Love-Cup: Super-Liga-Edition und 2027 GO EUIC Cup | Traumziele",
   "pokemon-go-tour-alola-kaohsiung-2027": "Pokémon GO Tour: Alola - Kaohsiung 2027",
-  "choose-your-path-daydream-destinations-2027-02-16": "Wähle deinen Weg: Traumziele (16. Februar 2027)",
+  "ultra-night-pokemon-go-tour-alola-kaohsiung-2027": "Ultra-Nacht bei der Pokémon GO Tour: Alola – Kaohsiung 2027",
   "pokemon-go-tour-alola-los-angeles-2027": "Pokémon GO Tour: Alola - Los Angeles 2027",
+  "choose-your-path-daydream-destinations-2027-02-16": "Wähle deinen Weg: Traumziele (16. Februar 2027)",
+  "ultra-night-pokemon-go-tour-alola-los-angeles-2027": "Ultra-Nacht bei der Pokémon GO Tour: Alola – Los Angeles 2027",
   "gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup": "Meister-Liga: Mega-Edition, Mega-Fang-Cup: Große-Liga-Edition und 2027 GO EUIC Cup | Tagtraum-Ziele",
   "pokemon-go-tour-alola-global-2027": "Pokémon GO Tour: Alola - Global 2027",
   "season-25-daydream-destinations": "Traumhafte Reiseziele",
@@ -1624,143 +1640,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "twilight-wishes-2026": {
-   "v": 3,
-   "sections": [
-    {
-     "id": "spawns",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Clefairy",
-        "Jigglypuff",
-        "Staryu",
-        "Chimecho",
-        "Munna",
-        "Elgyem",
-        "Rockruff"
-       ],
-       "shiny": [
-        "Clefairy",
-        "Jigglypuff",
-        "Staryu",
-        "Chimecho",
-        "Munna",
-        "Elgyem",
-        "Rockruff"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "raids",
-     "groups": [
-      {
-       "title": "One-Star Raids",
-       "pokemon": [
-        "Sun Crown Pikachu",
-        "Moon Crown Pikachu"
-       ],
-       "shiny": [
-        "Sun Crown Pikachu",
-        "Moon Crown Pikachu"
-       ]
-      },
-      {
-       "title": "Three-Star Raids",
-       "pokemon": [
-        "Day Scarf Espeon",
-        "Night Scarf Umbreon"
-       ],
-       "shiny": [
-        "Day Scarf Espeon",
-        "Night Scarf Umbreon"
-       ]
-      },
-      {
-       "title": "Five-Star Raids",
-       "pokemon": [
-        "Cresselia",
-        "Darkrai",
-        "Deoxys (Normal)",
-        "Deoxys (Defense)",
-        "Deoxys (Attack)",
-        "Deoxys (Speed)"
-       ],
-       "shiny": [
-        "Cresselia",
-        "Darkrai",
-        "Deoxys (Normal)",
-        "Deoxys (Defense)",
-        "Deoxys (Attack)",
-        "Deoxys (Speed)"
-       ]
-      },
-      {
-       "title": "Mega Raids",
-       "pokemon": [
-        "Mega Beedrill",
-        "Mega Houndoom",
-        "Mega Sableye",
-        "Mega Manectric"
-       ],
-       "shiny": [
-        "Mega Beedrill",
-        "Mega Houndoom",
-        "Mega Sableye",
-        "Mega Manectric"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "shiny",
-     "groups": [
-      {
-       "title": "Increased Shiny Chances",
-       "pokemon": [
-        "Staryu",
-        "Starmie",
-        "Elgyem",
-        "Beheeyem"
-       ],
-       "shiny": []
-      }
-     ]
-    }
-   ],
-   "bonuses": [
-    "Increased chance to encounter Shiny Staryu and Shiny Elgyem",
-    "Increased chance to get Lucky Pokémon in trades",
-    "Increased chance to become Lucky Friends",
-    "2× Stardust for catching Pokémon",
-    "GO Pass Deluxe: 3× Stardust for catching Pokémon"
-   ],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "fetched": "2026-12-02",
-   "bonusesDe": [
-    "Erhöhte Chance, Shiny Staryu und Shiny Elgyem zu begegnen",
-    "Erhöhte Chance, Glückspokémon im Handel zu erhalten",
-    "Erhöhte Chance, glückliche Freunde zu werden",
-    "2× Sternenstaub zum Fangen von Pokémon",
-    "GO Pass Deluxe: 3× Sternenstaub zum Fangen von Pokémon"
-   ],
-   "ticketBonusesDe": []
-  },
-  "max-mondays-2026-11-30": {
-   "v": 3,
-   "sections": [],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "fetched": "2026-12-02",
-   "bonusesDe": [],
-   "ticketBonusesDe": []
-  },
   "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026": {
    "v": 3,
    "sections": [
@@ -1781,7 +1660,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -1828,7 +1707,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -1867,7 +1746,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -1878,7 +1757,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -1904,7 +1783,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -1940,7 +1819,7 @@
    ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [
     "Maximales Partikelsammellimit auf 1.600 erhöht",
     "An allen Power-Spots finden Gigadynamax-Kämpfe statt",
@@ -2062,7 +1941,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [
     "2× Raid-EP",
     "5× Mega-Energie für das Erkunden mit Quaputzi, Quapohl oder Laschoking als deinem Buddy, nachdem du Quapohl mindestens einmal zu einem Mega-Pokémon entwickelt hast"
@@ -2076,7 +1955,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2115,7 +1994,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2153,7 +2032,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2164,7 +2043,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2190,7 +2069,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2302,7 +2181,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [
     "Erhöhte Spawns",
     "2x EP für das Fangen von Pokémon",
@@ -2407,7 +2286,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [
     "Erhöhte Chance, Kecleon an PokéStops zu begegnen",
     "7× GO-Transporter-Energie pro Stunde, um ein Pokémon von Pokémon GO zu Pokémon HOME zu schicken",
@@ -2424,7 +2303,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2463,7 +2342,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2522,7 +2401,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2533,7 +2412,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2560,7 +2439,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -2589,7 +2468,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2637,7 +2516,7 @@
    ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [
     "Das Limit für Remote-Raids wird von Freitag, dem 18. Dezember, 2:00 Uhr, bis Sonntag, dem 20. Dezember 2026, 1:59 Uhr PST, auf 20 erhöht.",
     "Erhalte bis zu sechs kostenlose Raid-Pässe, indem du von 00:00 Uhr bis 23:59 Uhr Ortszeit Arena-Fotoscheiben drehst."
@@ -2656,7 +2535,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2667,7 +2546,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2705,7 +2584,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2744,7 +2623,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2755,7 +2634,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2781,7 +2660,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2792,19 +2671,99 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
   "winter-holiday-2026": {
    "v": 3,
-   "sections": [],
-   "bonuses": [],
+   "sections": [
+    {
+     "id": "spawns",
+     "groups": [
+      {
+       "title": "Wild Encounters",
+       "pokemon": [
+        "Holiday Delibird",
+        "Vanillite",
+        "Cryogonal",
+        "Winter Attire Tangela",
+        "Winter Attire Paldean Wooper"
+       ],
+       "shiny": [
+        "Holiday Delibird",
+        "Vanillite",
+        "Cryogonal",
+        "Winter Attire Tangela",
+        "Winter Attire Paldean Wooper"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "raids",
+     "groups": [
+      {
+       "title": "One-Star Raids",
+       "pokemon": [
+        "Holiday Attire Dedenne",
+        "Holiday Wooloo",
+        "Rolycoly"
+       ],
+       "shiny": [
+        "Holiday Attire Dedenne",
+        "Holiday Wooloo",
+        "Rolycoly"
+       ]
+      },
+      {
+       "title": "Three-Star Raids",
+       "pokemon": [
+        "Winter Attire Sudowoodo",
+        "Winter Attire Tangrowth",
+        "Winter Attire Charjabug",
+        "Winter Attire Clodsire"
+       ],
+       "shiny": [
+        "Winter Attire Sudowoodo",
+        "Winter Attire Tangrowth",
+        "Winter Attire Charjabug",
+        "Winter Attire Clodsire"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "shiny",
+     "groups": [
+      {
+       "title": "Shiny Rolycoly Debut",
+       "pokemon": [
+        "Rolycoly",
+        "Carkol",
+        "Coalossal"
+       ],
+       "shiny": []
+      }
+     ]
+    }
+   ],
+   "bonuses": [
+    "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event",
+    "GO Pass Deluxe: 2× Stardust from opening Gifts",
+    "1.5× XP from Raid Battles",
+    "GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs"
+   ],
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
-   "bonusesDe": [],
+   "fetched": "2026-12-03",
+   "bonusesDe": [
+    "Halbe Entfernung zum Ausbrüten von Eiern, wenn Eier während des Events in einen Inkubator gelegt werden",
+    "GO Pass Deluxe: 2× Sternenstaub aus dem Öffnen von Geschenken",
+    "1,5× EP aus Raubzugkämpfen",
+    "GO-Pass Deluxe: Ein zusätzlicher kostenloser Raid-Pass pro Tag, wenn du die Fotoscheiben in Arenen drehst"
+   ],
    "ticketBonusesDe": []
   },
   "max-mondays-2026-12-28": {
@@ -2814,7 +2773,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-03",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3217,7 +3176,7 @@
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
-  "choose-your-path-daydream-destinations-2027-02-16": {
+  "pokemon-go-tour-alola-los-angeles-2027": {
    "v": 3,
    "sections": [],
    "bonuses": [],
@@ -3228,7 +3187,7 @@
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
-  "pokemon-go-tour-alola-los-angeles-2027": {
+  "choose-your-path-daydream-destinations-2027-02-16": {
    "v": 3,
    "sections": [],
    "bonuses": [],
@@ -3380,6 +3339,16 @@
  },
  "codes": [],
  "translations": {
+  "Pokémon GO Chingling Hatch Day (December 2026)": "Pokémon GO – Schlupftag von Kinoso (Dezember 2026)",
+  "Event Tickets Purchasing Now at pokemongo.com": "Event-Tickets jetzt auf pokemongo.com erhältlich",
+  "Is Chilling Water+ Mega Slowbro Worth it for Pokémon GO PvE?": "Lohnt sich Eiswasser+ für Relaxo in Pokémon GO PvE?",
+  "Minior Showers: Geminids (December 2026)": "Meteorschauer: Geminiden (Dezember 2026)",
+  "Pokémon GO Tour: Alola Los Angeles 2027": "Pokémon GO Tour: Alola Los Angeles 2027",
+  "Pokémon GO Tour: Alola Kaohsiung 2027": "Pokémon GO Tour: Alola – Kaohsiung 2027",
+  "Pokémon GO Tour: Alola Global 2027": "Pokémon GO Tour: Alola Global 2027",
+  "Pokémon GO Winter Holiday 2026 Event Guide": "Event-Guide zu den Winterfeiertagen 2026 in Pokémon GO",
+  "A PvP Analysis on the GBL Season 29 Move Rebalance – Part 2: Rebalanced Moves": "Eine PvP-Analyse zum Move-Rebalancing der GBL-Saison 29 – Teil 2: Rebalancing von Moves",
+  "Wimpod Spotlight Hour (October 2026): Last Minute Guide": "Wimpod-Spotlight-Stunde (Oktober 2026): Last-Minute-Guide",
   "GO Battle League Daydream Destinations Update": "Update zu den Traumziel-Destinationen der GO Kampf-Liga",
   "Pikachu’s Indonesia Journey: 2026": "Pikachus Reise durch Indonesien: 2026",
   "Pokémon TCG Pocket Legend of the Silver Ocean Announced": "Pokémon-Sammelkartenspiel-Pocket „Legende des silbernen Ozeans“ angekündigt",
@@ -3400,23 +3369,6 @@
   "Is Mega Clefable any good for Pokémon GO Raids?": "Ist Mega-Pippi gut für Pokémon-GO-Raubzüge geeignet?",
   "Clefable Raid Guide": "Raid-Leitfaden für Nidoqueen",
   "A PvP Analysis on the GBL Season 29 Move Rebalance – Part 1: Redistributed Moves": "Eine PvP-Analyse zum Move-Rebalancing der GBL-Saison 29 – Teil 1: Neu verteilte Moves",
-  "Pokémon News This Week: Free Snom Ornament, Regulations M-D, Duolingo Collaboration, and More": "Pokémon-News dieser Woche: Kostenloses Snom-Ornament, Vorschriften M–D, Zusammenarbeit mit Duolingo und mehr",
-  "Pokémon Champions Celebration Brings Eight Legendary Raid Bosses to Pokémon GO": "Die Pokémon-Champions-Feier bringt acht legendäre Raid-Bosse zu Pokémon GO",
-  "Gigantamax Inteleon Max Battle Day: Shiny Debut & Bonuses": "Gigadynamax-Inteleon-Max-Kampftag: Shiny-Debüt & Boni",
-  "Pokémon TCG Pocket: Winter Holidays Themed Promo Card Event": "Pokémon-Sammelkartenspiel-Pocket: Promo-Karten-Event zum Thema Winterferien",
-  "Noibat Spotlight Hour: Last Minute Guide (November 2026)": "Noibat-Spotlight-Stunde: Last-Minute-Leitfaden (November 2026)",
-  "Pokémon Sleep: New Moon Day (December 2026)": "Pokémon Schlaf: Tag des Neumonds (Dezember 2026)",
-  "Pokémon Sleep: Super Skill Week Vol. 4": "Pokémon Schlaf: Super-Fähigkeiten-Woche – Ausgabe 4",
-  "Daydream Destinations: Choose Your Path Timed Research Dates": "Tagtraum-Reiseziele: Wähle deinen Weg – Termine für die zeitlich begrenzte Forschung",
-  "Twilight Wishes": "Dämmerungswünsche",
-  "Increased chance to encounter Shiny Staryu and Shiny Elgyem": "Erhöhte Chance, Shiny Staryu und Shiny Elgyem zu begegnen",
-  "Increased chance to get Lucky Pokémon in trades": "Erhöhte Chance, Glückspokémon im Handel zu erhalten",
-  "Increased chance to become Lucky Friends": "Erhöhte Chance, glückliche Freunde zu werden",
-  "2× Stardust for catching Pokémon": "2× Sternenstaub zum Fangen von Pokémon",
-  "GO Pass Deluxe: 3× Stardust for catching Pokémon": "GO Pass Deluxe: 3× Sternenstaub zum Fangen von Pokémon",
-  "Dynamax Cryogonal during Max Monday": "Dynamax Cryogonal während max. Montag",
-  "Twilight Trails": "Twilight Trails",
-  "GO Pass: November": "GO Pass: November",
   "Shadow Tornadus (Incarnate Forme) in Shadow Raids": "Schatten-Tornadus (Inkarnierte Form) in Schatten-Raubzügen",
   "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles": "Deoxys (Normal-, Verteidigungs-, Angriffs- und Geschwindigkeitsformen) in 5-Sterne-Raid-Kämpfen",
   "Mega Metagross in Mega Raids": "Mega-Metagross in Mega-Raubzügen",
@@ -3484,6 +3436,10 @@
   "Delibird Spotlight Hour": "Delibird-Spotlight-Stunde",
   "Hatch Day": "Schraffurtag",
   "Winter Holiday 2026": "Winterrurlaub",
+  "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event": "Halbe Entfernung zum Ausbrüten von Eiern, wenn Eier während des Events in einen Inkubator gelegt werden",
+  "GO Pass Deluxe: 2× Stardust from opening Gifts": "GO Pass Deluxe: 2× Sternenstaub aus dem Öffnen von Geschenken",
+  "1.5× XP from Raid Battles": "1,5× EP aus Raubzugkämpfen",
+  "GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs": "GO-Pass Deluxe: Ein zusätzlicher kostenloser Raid-Pass pro Tag, wenn du die Fotoscheiben in Arenen drehst",
   "Dynamax Magikarp during Max Monday": "Dynamax-Karpador am Max-Montag",
   "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations": "Meisterliga: Mega-Edition und Feiertags-Cup: Superliga-Edition | Traumziele",
   "Lugia in 5-star Raid Battles": "Lugia in 5-Sterne-Raid-Kämpfen",
@@ -3511,8 +3467,10 @@
   "Raid Day": "Raid-Tag",
   "Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations": "Ultra-Liga: Mega-Edition, Love-Cup: Super-Liga-Edition und 2027 GO EUIC Cup | Traumziele",
   "Pokémon GO Tour: Alola - Kaohsiung 2027": "Pokémon GO Tour: Alola - Kaohsiung 2027",
-  "Choose Your Path: Daydream Destinations (February 16, 2027)": "Wähle deinen Weg: Traumziele (16. Februar 2027)",
+  "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027": "Ultra-Nacht bei der Pokémon GO Tour: Alola – Kaohsiung 2027",
   "Pokémon GO Tour: Alola - Los Angeles 2027": "Pokémon GO Tour: Alola - Los Angeles 2027",
+  "Choose Your Path: Daydream Destinations (February 16, 2027)": "Wähle deinen Weg: Traumziele (16. Februar 2027)",
+  "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027": "Ultra-Nacht bei der Pokémon GO Tour: Alola – Los Angeles 2027",
   "Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations": "Meister-Liga: Mega-Edition, Mega-Fang-Cup: Große-Liga-Edition und 2027 GO EUIC Cup | Tagtraum-Ziele",
   "Pokémon GO Tour: Alola - Global 2027": "Pokémon GO Tour: Alola - Global 2027",
   "Daydream Destinations": "Traumhafte Reiseziele",
