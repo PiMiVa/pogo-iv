@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:24:15Z",
+ "generated": "2026-12-04T19:18:40Z",
  "gbl": [
   {
    "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
@@ -941,7 +941,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post98690",
@@ -952,7 +952,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post127184",
@@ -963,7 +963,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post97255",
@@ -974,7 +974,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post127851",
@@ -985,7 +985,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post111240",
@@ -996,7 +996,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post111224",
@@ -1007,7 +1007,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post110226",
@@ -1018,7 +1018,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post105570",
@@ -1029,7 +1029,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post111252",
@@ -1040,7 +1040,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post122495",
@@ -1051,7 +1051,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post99710",
@@ -1062,7 +1062,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post94922",
@@ -1073,7 +1073,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post96257",
@@ -1084,7 +1084,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post111858",
@@ -1095,7 +1095,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   {
    "post": "post99814",
@@ -1106,10 +1106,35 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   }
  ],
  "news": [
+  {
+   "title": "Pokémon GO Summer Splash 2026",
+   "titleDe": "Pokémon GO – Sommer-Splash 2026",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-summer-splash-2026/",
+   "date": "Fri, 04 Dec 2026 17:29:36 +0000",
+   "categories": [
+    "Events",
+    "marill",
+    "psyduck",
+    "southern hemisphere event",
+    "squirtle wearing a party hat",
+    "summer splash timed research"
+   ]
+  },
+  {
+   "title": "Gigantamax Inteleon Max Battle Day: Shiny Debut & Bonuses",
+   "titleDe": "Gigadynamax-Inteleon-Max-Kampftag: Shiny-Debüt & Boni",
+   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
+   "date": "Fri, 04 Dec 2026 10:54:42 +0000",
+   "categories": [
+    "Events",
+    "gigantamax inteleon",
+    "gigantamax inteleon max battle day"
+   ]
+  },
   {
    "title": "Pokémon News This Week: Wind and Waves Starters in New Pokémon Music Video, Galcremie, Regulation M-D, and More!",
    "titleDe": "Pokémon-News dieser Woche: Wind- und Wellen-Starter im neuen Pokémon-Musikvideo, Galcremie, Regelung M-D und mehr!",
@@ -1535,36 +1560,6 @@
     "mega clefable raid guide",
     "raid guide",
     "super mega clefable"
-   ]
-  },
-  {
-   "title": "Is Mega Clefable any good for Pokémon GO Raids?",
-   "titleDe": "Ist Mega-Pippi gut für Pokémon-GO-Raubzüge geeignet?",
-   "link": "https://pokemongohub.net/post/meta/is-mega-clefable-any-good-for-pokemon-go-raids/",
-   "date": "Sat, 28 Nov 2026 04:50:36 +0000",
-   "categories": [
-    "Meta",
-    "Clefable",
-    "fairy types",
-    "mega clefable",
-    "mega clefable analysis",
-    "mega clefable meta",
-    "mega clefable pve",
-    "Mega Evolution",
-    "moonblast"
-   ]
-  },
-  {
-   "title": "Clefable Raid Guide",
-   "titleDe": "Raid-Leitfaden für Nidoqueen",
-   "link": "https://pokemongohub.net/post/guide/clefable-raid-guide/",
-   "date": "Fri, 27 Nov 2026 22:04:57 +0000",
-   "categories": [
-    "Guides",
-    "Clefable",
-    "clefable counters",
-    "clefable raid",
-    "fairy pokemon"
    ]
   }
  ],
@@ -2806,7 +2801,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2838,7 +2833,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2849,7 +2844,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2860,7 +2855,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2896,7 +2891,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2935,7 +2930,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2979,7 +2974,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2990,7 +2985,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3001,7 +2996,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3012,7 +3007,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3023,7 +3018,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3034,7 +3029,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3045,7 +3040,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3056,7 +3051,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3067,7 +3062,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3078,31 +3073,755 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
   "pokemon-go-tour-alola-kaohsiung-2027": {
    "v": 3,
-   "sections": [],
+   "sections": [
+    {
+     "id": "spawns",
+     "groups": [
+      {
+       "title": "Masterful Training Ground",
+       "pokemon": [
+        "Alolan Rattata",
+        "Alolan Grimer",
+        "Alolan Marowak",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Pikipek",
+        "Yungoos",
+        "Crabrawler",
+        "Stufful",
+        "Passimian",
+        "Komala"
+       ],
+       "shiny": [
+        "Alolan Rattata",
+        "Alolan Grimer",
+        "Alolan Marowak",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Pikipek",
+        "Yungoos",
+        "Crabrawler",
+        "Stufful",
+        "Passimian",
+        "Komala"
+       ]
+      },
+      {
+       "title": "Abundant Rocky Reef",
+       "pokemon": [
+        "Alolan Geodude",
+        "Alolan Marowak",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Rockruff",
+        "Mareanie",
+        "Dewpider",
+        "Fomantis",
+        "Wimpod",
+        "Bruxish"
+       ],
+       "shiny": [
+        "Alolan Geodude",
+        "Alolan Marowak",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Rockruff",
+        "Mareanie",
+        "Dewpider",
+        "Fomantis",
+        "Wimpod",
+        "Bruxish"
+       ]
+      },
+      {
+       "title": "Uncanny Mini Mart",
+       "pokemon": [
+        "Alolan Raichu",
+        "Alolan Sandshrew",
+        "Alolan Vulpix",
+        "Alolan Meowth",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Grubbin",
+        "Sandygast",
+        "Togedemaru",
+        "Mimikyu"
+       ],
+       "shiny": [
+        "Alolan Raichu",
+        "Alolan Sandshrew",
+        "Alolan Vulpix",
+        "Alolan Meowth",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Grubbin",
+        "Sandygast",
+        "Togedemaru"
+       ]
+      },
+      {
+       "title": "Paradise Surf Shack",
+       "pokemon": [
+        "Alolan Raichu",
+        "Alolan Diglett",
+        "Alolan Exeggutor",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Cutiefly",
+        "Mudbray",
+        "Morelull",
+        "Bounsweet",
+        "Oranguru",
+        "Jangmo-o"
+       ],
+       "shiny": [
+        "Alolan Raichu",
+        "Alolan Diglett",
+        "Alolan Exeggutor",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Cutiefly",
+        "Mudbray",
+        "Morelull",
+        "Bounsweet",
+        "Oranguru",
+        "Jangmo-o"
+       ]
+      },
+      {
+       "title": "Across the Habitats",
+       "pokemon": [
+        "Drampa",
+        "Dhelmise"
+       ],
+       "shiny": [
+        "Drampa",
+        "Dhelmise"
+       ]
+      },
+      {
+       "title": "Incense Encounters",
+       "pokemon": [
+        "Pikachu wearing Elio's cap",
+        "Pikachu wearing Selene's beanie",
+        "Pikachu wearing Elio's hat",
+        "Pikachu wearing Selene's hat",
+        "Unown A",
+        "Unown L",
+        "Unown M",
+        "Unown N",
+        "Unown O",
+        "Unown S",
+        "Unown U"
+       ],
+       "shiny": [
+        "Pikachu wearing Elio's cap",
+        "Pikachu wearing Selene's beanie",
+        "Pikachu wearing Elio's hat",
+        "Pikachu wearing Selene's hat",
+        "Unown A",
+        "Unown L",
+        "Unown M",
+        "Unown N",
+        "Unown O",
+        "Unown S",
+        "Unown U"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eggs",
+     "groups": [
+      {
+       "title": "2 km Eggs",
+       "pokemon": [
+        "Alolan Sandshrew",
+        "Alolan Vulpix",
+        "Alolan Diglett",
+        "Alolan Meowth",
+        "Alolan Geodude",
+        "Alolan Grimer",
+        "Exeggcute",
+        "Cubone",
+        "Pichu"
+       ],
+       "shiny": [
+        "Alolan Sandshrew",
+        "Alolan Vulpix",
+        "Alolan Diglett",
+        "Alolan Meowth",
+        "Alolan Geodude",
+        "Alolan Grimer",
+        "Exeggcute",
+        "Cubone",
+        "Pichu"
+       ]
+      },
+      {
+       "title": "5 km Eggs",
+       "pokemon": [
+        "Rockruff",
+        "Salandit",
+        "Turtonator",
+        "Drampa",
+        "Dhelmise"
+       ],
+       "shiny": [
+        "Rockruff",
+        "Salandit",
+        "Turtonator",
+        "Drampa",
+        "Dhelmise"
+       ]
+      },
+      {
+       "title": "10 km Eggs",
+       "pokemon": [
+        "Oricorio (Baile Style)",
+        "Oricorio (Pom-Pom Style)",
+        "Oricorio (Pa'u Style)",
+        "Oricorio (Sensu Style)",
+        "Comfey"
+       ],
+       "shiny": [
+        "Oricorio (Baile Style)",
+        "Oricorio (Pom-Pom Style)",
+        "Oricorio (Pa'u Style)",
+        "Oricorio (Sensu Style)",
+        "Comfey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "raids",
+     "groups": [
+      {
+       "title": "Three-Star Raids",
+       "pokemon": [
+        "Pyukumuku"
+       ],
+       "shiny": [
+        "Pyukumuku"
+       ]
+      },
+      {
+       "title": "Five-Star Raids",
+       "pokemon": [
+        "Type: Null",
+        "Solgaleo",
+        "Lunala"
+       ],
+       "shiny": [
+        "Type: Null",
+        "Solgaleo",
+        "Lunala"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "research",
+     "groups": [
+      {
+       "title": "Habitat Timed Research",
+       "pokemon": [
+        "Tapu Koko",
+        "Tapu Lele",
+        "Tapu Bulu",
+        "Tapu Fini"
+       ],
+       "shiny": [
+        "Tapu Koko",
+        "Tapu Lele",
+        "Tapu Bulu",
+        "Tapu Fini"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "shiny",
+     "groups": [
+      {
+       "title": "Shiny Debuts",
+       "pokemon": [
+        "Type: Null",
+        "Comfey"
+       ],
+       "shiny": [
+        "Type: Null",
+        "Comfey"
+       ]
+      },
+      {
+       "title": "Shiny Poipole",
+       "pokemon": [
+        "Poipole"
+       ],
+       "shiny": [
+        "Poipole"
+       ]
+      }
+     ]
+    }
+   ],
    "bonuses": [],
-   "ticketBonuses": [],
+   "ticketBonuses": [
+    "Increased chance of encountering Shiny Pokémon",
+    "1/2 Hatch Distance for Eggs placed in Incubators during the event",
+    "Up to 6 Special Trades per day",
+    "1/2 Stardust cost for trades",
+    "Up to 9 daily Raid Passes from spinning Gym Photo Discs"
+   ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
-   "ticketBonusesDe": []
+   "ticketBonusesDe": [
+    "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
+    "1/2 Brutdistanz für Eier, die während des Events in Brutkästen gelegt werden",
+    "Bis zu 6 Sondertrades pro Tag",
+    "1/2 Sterne-Kosten für Tausche",
+    "Bis zu 9 tägliche Raid-Pässe durch das Drehen von Arena-Fotodisks"
+   ]
+  },
+  "ultra-night-pokemon-go-tour-alola-kaohsiung-2027": {
+   "v": 3,
+   "sections": [
+    {
+     "id": "raids",
+     "groups": [
+      {
+       "title": "Ultra Beast Raids",
+       "pokemon": [
+        "Nihilego",
+        "Buzzwole",
+        "Pheromosa",
+        "Xurkitree",
+        "Celesteela",
+        "Kartana",
+        "Guzzlord",
+        "Stakataka",
+        "Blacephalon"
+       ],
+       "shiny": [
+        "Nihilego",
+        "Buzzwole",
+        "Pheromosa",
+        "Xurkitree",
+        "Celesteela",
+        "Kartana",
+        "Guzzlord",
+        "Stakataka",
+        "Blacephalon"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "spawns",
+     "groups": [
+      {
+       "title": "Nighttime Wild Encounters",
+       "pokemon": [
+        "Alolan Rattata",
+        "Clefairy",
+        "Oddish",
+        "Spinarak",
+        "Misdreavus",
+        "Teddiursa",
+        "Surskit",
+        "Lunatone",
+        "Elgyem",
+        "Vullaby",
+        "Rockruff",
+        "Morelull",
+        "Greavard",
+        "Umbreon",
+        "Unown A",
+        "Unown L",
+        "Unown R",
+        "Unown T",
+        "Unown U"
+       ],
+       "shiny": [
+        "Alolan Rattata",
+        "Clefairy",
+        "Oddish",
+        "Spinarak",
+        "Misdreavus",
+        "Teddiursa",
+        "Surskit",
+        "Lunatone",
+        "Elgyem",
+        "Vullaby",
+        "Rockruff",
+        "Morelull",
+        "Greavard",
+        "Umbreon",
+        "Unown A",
+        "Unown L",
+        "Unown R",
+        "Unown T",
+        "Unown U"
+       ]
+      }
+     ]
+    }
+   ],
+   "bonuses": [],
+   "ticketBonuses": [
+    "Additional 5,000 XP from completed raids",
+    "2× Candy for catching Pokémon"
+   ],
+   "moves": [],
+   "ticket": "",
+   "fetched": "2026-12-04",
+   "bonusesDe": [],
+   "ticketBonusesDe": [
+    "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
+    "2× Bonbons zum Fangen von Pokémon"
+   ]
   },
   "pokemon-go-tour-alola-los-angeles-2027": {
    "v": 3,
-   "sections": [],
+   "sections": [
+    {
+     "id": "spawns",
+     "groups": [
+      {
+       "title": "Masterful Training Ground",
+       "pokemon": [
+        "Alolan Rattata",
+        "Alolan Grimer",
+        "Alolan Marowak",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Pikipek",
+        "Yungoos",
+        "Crabrawler",
+        "Stufful",
+        "Passimian",
+        "Komala"
+       ],
+       "shiny": [
+        "Alolan Rattata",
+        "Alolan Grimer",
+        "Alolan Marowak",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Pikipek",
+        "Yungoos",
+        "Crabrawler",
+        "Stufful",
+        "Passimian",
+        "Komala"
+       ]
+      },
+      {
+       "title": "Abundant Rocky Reef",
+       "pokemon": [
+        "Alolan Geodude",
+        "Alolan Marowak",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Rockruff",
+        "Mareanie",
+        "Dewpider",
+        "Fomantis",
+        "Wimpod",
+        "Bruxish"
+       ],
+       "shiny": [
+        "Alolan Geodude",
+        "Alolan Marowak",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Rockruff",
+        "Mareanie",
+        "Dewpider",
+        "Fomantis",
+        "Wimpod",
+        "Bruxish"
+       ]
+      },
+      {
+       "title": "Uncanny Mini Mart",
+       "pokemon": [
+        "Alolan Raichu",
+        "Alolan Sandshrew",
+        "Alolan Vulpix",
+        "Alolan Meowth",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Grubbin",
+        "Sandygast",
+        "Togedemaru",
+        "Mimikyu"
+       ],
+       "shiny": [
+        "Alolan Raichu",
+        "Alolan Sandshrew",
+        "Alolan Vulpix",
+        "Alolan Meowth",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Grubbin",
+        "Sandygast",
+        "Togedemaru"
+       ]
+      },
+      {
+       "title": "Paradise Surf Shack",
+       "pokemon": [
+        "Alolan Raichu",
+        "Alolan Diglett",
+        "Alolan Exeggutor",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Cutiefly",
+        "Mudbray",
+        "Morelull",
+        "Bounsweet",
+        "Oranguru",
+        "Jangmo-o"
+       ],
+       "shiny": [
+        "Alolan Raichu",
+        "Alolan Diglett",
+        "Alolan Exeggutor",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Cutiefly",
+        "Mudbray",
+        "Morelull",
+        "Bounsweet",
+        "Oranguru",
+        "Jangmo-o"
+       ]
+      },
+      {
+       "title": "Across the Habitats",
+       "pokemon": [
+        "Drampa",
+        "Dhelmise"
+       ],
+       "shiny": [
+        "Drampa",
+        "Dhelmise"
+       ]
+      },
+      {
+       "title": "Incense Encounters",
+       "pokemon": [
+        "Pikachu wearing Elio's cap",
+        "Pikachu wearing Selene's beanie",
+        "Pikachu wearing Elio's hat",
+        "Pikachu wearing Selene's hat",
+        "Unown A",
+        "Unown L",
+        "Unown M",
+        "Unown N",
+        "Unown O",
+        "Unown S",
+        "Unown U"
+       ],
+       "shiny": [
+        "Pikachu wearing Elio's cap",
+        "Pikachu wearing Selene's beanie",
+        "Pikachu wearing Elio's hat",
+        "Pikachu wearing Selene's hat",
+        "Unown A",
+        "Unown L",
+        "Unown M",
+        "Unown N",
+        "Unown O",
+        "Unown S",
+        "Unown U"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eggs",
+     "groups": [
+      {
+       "title": "2 km Eggs",
+       "pokemon": [
+        "Alolan Sandshrew",
+        "Alolan Vulpix",
+        "Alolan Diglett",
+        "Alolan Meowth",
+        "Alolan Geodude",
+        "Alolan Grimer",
+        "Exeggcute",
+        "Cubone",
+        "Pichu"
+       ],
+       "shiny": [
+        "Alolan Sandshrew",
+        "Alolan Vulpix",
+        "Alolan Diglett",
+        "Alolan Meowth",
+        "Alolan Geodude",
+        "Alolan Grimer",
+        "Exeggcute",
+        "Cubone",
+        "Pichu"
+       ]
+      },
+      {
+       "title": "5 km Eggs",
+       "pokemon": [
+        "Rockruff",
+        "Salandit",
+        "Turtonator",
+        "Drampa",
+        "Dhelmise"
+       ],
+       "shiny": [
+        "Rockruff",
+        "Salandit",
+        "Turtonator",
+        "Drampa",
+        "Dhelmise"
+       ]
+      },
+      {
+       "title": "10 km Eggs",
+       "pokemon": [
+        "Oricorio (Baile Style)",
+        "Oricorio (Pom-Pom Style)",
+        "Oricorio (Pa'u Style)",
+        "Oricorio (Sensu Style)",
+        "Comfey"
+       ],
+       "shiny": [
+        "Oricorio (Baile Style)",
+        "Oricorio (Pom-Pom Style)",
+        "Oricorio (Pa'u Style)",
+        "Oricorio (Sensu Style)",
+        "Comfey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "raids",
+     "groups": [
+      {
+       "title": "Three-Star Raids",
+       "pokemon": [
+        "Pyukumuku"
+       ],
+       "shiny": [
+        "Pyukumuku"
+       ]
+      },
+      {
+       "title": "Five-Star Raids",
+       "pokemon": [
+        "Type: Null",
+        "Solgaleo",
+        "Lunala"
+       ],
+       "shiny": [
+        "Type: Null",
+        "Solgaleo",
+        "Lunala"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "research",
+     "groups": [
+      {
+       "title": "Habitat Timed Research",
+       "pokemon": [
+        "Tapu Koko",
+        "Tapu Lele",
+        "Tapu Bulu",
+        "Tapu Fini"
+       ],
+       "shiny": [
+        "Tapu Koko",
+        "Tapu Lele",
+        "Tapu Bulu",
+        "Tapu Fini"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "shiny",
+     "groups": [
+      {
+       "title": "Shiny Debuts",
+       "pokemon": [
+        "Type: Null",
+        "Comfey"
+       ],
+       "shiny": [
+        "Type: Null",
+        "Comfey"
+       ]
+      },
+      {
+       "title": "Shiny Poipole",
+       "pokemon": [
+        "Poipole"
+       ],
+       "shiny": [
+        "Poipole"
+       ]
+      }
+     ]
+    }
+   ],
    "bonuses": [],
-   "ticketBonuses": [],
+   "ticketBonuses": [
+    "Increased chance of encountering Shiny Pokémon",
+    "1/2 Hatch Distance for Eggs placed in Incubators during the event",
+    "Up to 6 Special Trades per day",
+    "1/2 Stardust cost for trades",
+    "Up to 9 daily Raid Passes from spinning Gym Photo Discs"
+   ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
-   "ticketBonusesDe": []
+   "ticketBonusesDe": [
+    "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
+    "1/2 Brutdistanz für Eier, die während des Events in Brutkästen gelegt werden",
+    "Bis zu 6 Sondertrades pro Tag",
+    "1/2 Sterne-Kosten für Tausche",
+    "Bis zu 9 tägliche Raid-Pässe durch das Drehen von Arena-Fotodisks"
+   ]
   },
   "choose-your-path-daydream-destinations-2027-02-16": {
    "v": 3,
@@ -3111,20 +3830,471 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
-  "pokemon-go-tour-alola-global-2027": {
+  "ultra-night-pokemon-go-tour-alola-los-angeles-2027": {
    "v": 3,
-   "sections": [],
+   "sections": [
+    {
+     "id": "raids",
+     "groups": [
+      {
+       "title": "Ultra Beast Raids",
+       "pokemon": [
+        "Nihilego",
+        "Buzzwole",
+        "Pheromosa",
+        "Xurkitree",
+        "Celesteela",
+        "Kartana",
+        "Guzzlord",
+        "Stakataka",
+        "Blacephalon"
+       ],
+       "shiny": [
+        "Nihilego",
+        "Buzzwole",
+        "Pheromosa",
+        "Xurkitree",
+        "Celesteela",
+        "Kartana",
+        "Guzzlord",
+        "Stakataka",
+        "Blacephalon"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "spawns",
+     "groups": [
+      {
+       "title": "Nighttime Wild Encounters",
+       "pokemon": [
+        "Alolan Rattata",
+        "Clefairy",
+        "Oddish",
+        "Spinarak",
+        "Misdreavus",
+        "Teddiursa",
+        "Surskit",
+        "Lunatone",
+        "Elgyem",
+        "Vullaby",
+        "Rockruff",
+        "Morelull",
+        "Greavard",
+        "Umbreon",
+        "Unown A",
+        "Unown L",
+        "Unown R",
+        "Unown T",
+        "Unown U"
+       ],
+       "shiny": [
+        "Alolan Rattata",
+        "Clefairy",
+        "Oddish",
+        "Spinarak",
+        "Misdreavus",
+        "Teddiursa",
+        "Surskit",
+        "Lunatone",
+        "Elgyem",
+        "Vullaby",
+        "Rockruff",
+        "Morelull",
+        "Greavard",
+        "Umbreon",
+        "Unown A",
+        "Unown L",
+        "Unown R",
+        "Unown T",
+        "Unown U"
+       ]
+      }
+     ]
+    }
+   ],
    "bonuses": [],
-   "ticketBonuses": [],
+   "ticketBonuses": [
+    "Additional 5,000 XP from completed raids",
+    "2× Candy for catching Pokémon"
+   ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [],
-   "ticketBonusesDe": []
+   "ticketBonusesDe": [
+    "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
+    "2× Bonbons zum Fangen von Pokémon"
+   ]
+  },
+  "pokemon-go-tour-alola-global-2027": {
+   "v": 3,
+   "sections": [
+    {
+     "id": "spawns",
+     "groups": [
+      {
+       "title": "Masterful Training Ground",
+       "pokemon": [
+        "Alolan Rattata",
+        "Alolan Grimer",
+        "Alolan Marowak",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Pikipek",
+        "Yungoos",
+        "Crabrawler",
+        "Stufful",
+        "Passimian",
+        "Komala"
+       ],
+       "shiny": [
+        "Alolan Rattata",
+        "Alolan Grimer",
+        "Alolan Marowak",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Pikipek",
+        "Yungoos",
+        "Crabrawler",
+        "Stufful",
+        "Passimian",
+        "Komala"
+       ]
+      },
+      {
+       "title": "Abundant Rocky Reef",
+       "pokemon": [
+        "Alolan Geodude",
+        "Alolan Marowak",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Rockruff",
+        "Mareanie",
+        "Dewpider",
+        "Fomantis",
+        "Wimpod",
+        "Bruxish"
+       ],
+       "shiny": [
+        "Alolan Geodude",
+        "Alolan Marowak",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Rockruff",
+        "Mareanie",
+        "Dewpider",
+        "Fomantis",
+        "Wimpod",
+        "Bruxish"
+       ]
+      },
+      {
+       "title": "Uncanny Mini Mart",
+       "pokemon": [
+        "Alolan Raichu",
+        "Alolan Sandshrew",
+        "Alolan Vulpix",
+        "Alolan Meowth",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Grubbin",
+        "Sandygast",
+        "Togedemaru",
+        "Mimikyu"
+       ],
+       "shiny": [
+        "Alolan Raichu",
+        "Alolan Sandshrew",
+        "Alolan Vulpix",
+        "Alolan Meowth",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Grubbin",
+        "Sandygast",
+        "Togedemaru"
+       ]
+      },
+      {
+       "title": "Paradise Surf Shack",
+       "pokemon": [
+        "Alolan Raichu",
+        "Alolan Diglett",
+        "Alolan Exeggutor",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Cutiefly",
+        "Mudbray",
+        "Morelull",
+        "Bounsweet",
+        "Oranguru",
+        "Jangmo-o"
+       ],
+       "shiny": [
+        "Alolan Raichu",
+        "Alolan Diglett",
+        "Alolan Exeggutor",
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Cutiefly",
+        "Mudbray",
+        "Morelull",
+        "Bounsweet",
+        "Oranguru",
+        "Jangmo-o"
+       ]
+      },
+      {
+       "title": "Incense Encounters",
+       "pokemon": [
+        "Tapu Koko",
+        "Tapu Lele",
+        "Tapu Bulu",
+        "Tapu Fini",
+        "Unown A",
+        "Unown L",
+        "Unown M",
+        "Unown N",
+        "Unown O",
+        "Unown S",
+        "Unown U"
+       ],
+       "shiny": [
+        "Tapu Koko",
+        "Tapu Lele",
+        "Tapu Bulu",
+        "Tapu Fini",
+        "Unown A",
+        "Unown L",
+        "Unown M",
+        "Unown N",
+        "Unown O",
+        "Unown S",
+        "Unown U"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eggs",
+     "groups": [
+      {
+       "title": "2 km Eggs",
+       "pokemon": [
+        "Alolan Sandshrew",
+        "Alolan Vulpix",
+        "Alolan Diglett",
+        "Alolan Meowth",
+        "Alolan Geodude",
+        "Alolan Grimer",
+        "Exeggcute",
+        "Cubone",
+        "Pichu"
+       ],
+       "shiny": [
+        "Alolan Sandshrew",
+        "Alolan Vulpix",
+        "Alolan Diglett",
+        "Alolan Meowth",
+        "Alolan Geodude",
+        "Alolan Grimer",
+        "Exeggcute",
+        "Cubone",
+        "Pichu"
+       ]
+      },
+      {
+       "title": "5 km Eggs",
+       "pokemon": [
+        "Rockruff",
+        "Salandit",
+        "Turtonator",
+        "Drampa",
+        "Dhelmise"
+       ],
+       "shiny": [
+        "Rockruff",
+        "Salandit",
+        "Turtonator",
+        "Drampa",
+        "Dhelmise"
+       ]
+      },
+      {
+       "title": "10 km Eggs",
+       "pokemon": [
+        "Oricorio (Baile Style)",
+        "Oricorio (Pom-Pom Style)",
+        "Oricorio (Pa'u Style)",
+        "Oricorio (Sensu Style)",
+        "Comfey"
+       ],
+       "shiny": [
+        "Oricorio (Baile Style)",
+        "Oricorio (Pom-Pom Style)",
+        "Oricorio (Pa'u Style)",
+        "Oricorio (Sensu Style)",
+        "Comfey"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "raids",
+     "groups": [
+      {
+       "title": "One-Star Raids",
+       "pokemon": [
+        "Pikachu wearing Elio's cap",
+        "Pikachu wearing Selene's beanie",
+        "Pikachu wearing Elio's hat",
+        "Pikachu wearing Selene's hat"
+       ],
+       "shiny": [
+        "Pikachu wearing Elio's cap",
+        "Pikachu wearing Selene's beanie",
+        "Pikachu wearing Elio's hat",
+        "Pikachu wearing Selene's hat"
+       ]
+      },
+      {
+       "title": "Five-Star Raids — Both Days",
+       "pokemon": [
+        "Type: Null",
+        "Tapu Koko",
+        "Tapu Lele",
+        "Tapu Bulu",
+        "Tapu Fini"
+       ],
+       "shiny": [
+        "Type: Null",
+        "Tapu Koko",
+        "Tapu Lele",
+        "Tapu Bulu",
+        "Tapu Fini"
+       ]
+      },
+      {
+       "title": "Saturday, February 27",
+       "pokemon": [
+        "Lunala"
+       ],
+       "shiny": [
+        "Lunala"
+       ]
+      },
+      {
+       "title": "Sunday, February 28",
+       "pokemon": [
+        "Solgaleo"
+       ],
+       "shiny": [
+        "Solgaleo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "research",
+     "groups": [
+      {
+       "title": "Field Research",
+       "pokemon": [
+        "Pyukumuku"
+       ],
+       "shiny": [
+        "Pyukumuku"
+       ]
+      },
+      {
+       "title": "Shiny Poipole Masterwork Research",
+       "pokemon": [
+        "Poipole",
+        "Naganadel"
+       ],
+       "shiny": []
+      }
+     ]
+    },
+    {
+     "id": "shiny",
+     "groups": [
+      {
+       "title": "Shiny Debuts",
+       "pokemon": [
+        "Type: Null",
+        "Silvally",
+        "Comfey"
+       ],
+       "shiny": [
+        "Type: Null",
+        "Silvally",
+        "Comfey"
+       ]
+      },
+      {
+       "title": "Shiny Poipole",
+       "pokemon": [
+        "Poipole",
+        "Naganadel"
+       ],
+       "shiny": [
+        "Poipole",
+        "Naganadel"
+       ]
+      },
+      {
+       "title": "More Shiny Pokémon",
+       "pokemon": [
+        "Pyukumuku",
+        "Solgaleo",
+        "Lunala"
+       ],
+       "shiny": [
+        "Pyukumuku",
+        "Solgaleo",
+        "Lunala"
+       ]
+      }
+     ]
+    }
+   ],
+   "bonuses": [
+    "Up to 6 Special Trades per day",
+    "1/2 Stardust cost for trades",
+    "Up to 3 Buddy hearts per day each for playing, taking snapshots, following a Route, and visiting a new place"
+   ],
+   "ticketBonuses": [
+    "Increased chance of encountering Shiny Pokémon during event hours",
+    "Double Incense duration during event hours",
+    "Up to 9 daily Raid Passes from spinning Photo Discs at Gyms"
+   ],
+   "moves": [],
+   "ticket": "",
+   "fetched": "2026-12-04",
+   "bonusesDe": [
+    "Bis zu 6 Sondertrades pro Tag",
+    "1/2 Sterne-Kosten für Tausche",
+    "Bis zu 3 Freundschaftsherzen pro Tag für das Spielen, das Aufnehmen von Schnappschüssen, das Folgen einer Route und das Besuchen eines neuen Ortes"
+   ],
+   "ticketBonusesDe": [
+    "Erhöhte Chance, Shiny-Pokémon während der Event-Stunden zu begegnen",
+    "Verdopplung der Räucherdauer während der Eventzeiten",
+    "Bis zu 9 tägliche Raid-Pässe durch Drehen von Fotodisks in Arenen"
+   ]
   },
   "minior-showers-eta-aquariids-2027": {
    "v": 3,
@@ -3149,7 +4319,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -3179,7 +4349,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -3209,7 +4379,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-04",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -3257,6 +4427,8 @@
  },
  "codes": [],
  "translations": {
+  "Pokémon GO Summer Splash 2026": "Pokémon GO – Sommer-Splash 2026",
+  "Gigantamax Inteleon Max Battle Day: Shiny Debut & Bonuses": "Gigadynamax-Inteleon-Max-Kampftag: Shiny-Debüt & Boni",
   "Pokémon News This Week: Wind and Waves Starters in New Pokémon Music Video, Galcremie, Regulation M-D, and More!": "Pokémon-News dieser Woche: Wind- und Wellen-Starter im neuen Pokémon-Musikvideo, Galcremie, Regelung M-D und mehr!",
   "Pokémon GO Chingling Hatch Day (December 2026)": "Pokémon GO – Schlupftag von Kinoso (Dezember 2026)",
   "Event Tickets Purchasing Now at pokemongo.com": "Event-Tickets jetzt auf pokemongo.com erhältlich",
@@ -3285,8 +4457,6 @@
   "Pokémon Sleep: New Friendship Miles Feature": "Pokémon Schlaf: Neue Funktion „Freundschaftsmeilen“",
   "Super Mega Clefable Raid Day": "Super-Mega-Flamara-Raid-Tag",
   "Super Mega Clefable Raid Guide": "Raid-Anleitung für Super-Mega-Flamara",
-  "Is Mega Clefable any good for Pokémon GO Raids?": "Ist Mega-Pippi gut für Pokémon-GO-Raubzüge geeignet?",
-  "Clefable Raid Guide": "Raid-Leitfaden für Nidoqueen",
   "Regidrago Raid Hour": "Regidrago-Raid-Stunde",
   "Wimpod Spotlight Hour": "Spotlight-Stunde für Smettbo",
   "Gigantamax Inteleon Max Battle Day": "Gigadynamax-Intelleon-Max-Kampftag",
@@ -3387,12 +4557,23 @@
   "Raid Day": "Raid-Tag",
   "Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations": "Ultra-Liga: Mega-Edition, Love-Cup: Super-Liga-Edition und 2027 GO EUIC Cup | Traumziele",
   "Pokémon GO Tour: Alola - Kaohsiung 2027": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+  "Increased chance of encountering Shiny Pokémon": "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
+  "1/2 Hatch Distance for Eggs placed in Incubators during the event": "1/2 Brutdistanz für Eier, die während des Events in Brutkästen gelegt werden",
+  "Up to 6 Special Trades per day": "Bis zu 6 Sondertrades pro Tag",
+  "1/2 Stardust cost for trades": "1/2 Sterne-Kosten für Tausche",
+  "Up to 9 daily Raid Passes from spinning Gym Photo Discs": "Bis zu 9 tägliche Raid-Pässe durch das Drehen von Arena-Fotodisks",
   "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027": "Ultra-Nacht bei der Pokémon GO Tour: Alola – Kaohsiung 2027",
+  "Additional 5,000 XP from completed raids": "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
+  "2× Candy for catching Pokémon": "2× Bonbons zum Fangen von Pokémon",
   "Pokémon GO Tour: Alola - Los Angeles 2027": "Pokémon GO Tour: Alola - Los Angeles 2027",
   "Choose Your Path: Daydream Destinations (February 16, 2027)": "Wähle deinen Weg: Traumziele (16. Februar 2027)",
   "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027": "Ultra-Nacht bei der Pokémon GO Tour: Alola – Los Angeles 2027",
   "Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations": "Meister-Liga: Mega-Edition, Mega-Fang-Cup: Große-Liga-Edition und 2027 GO EUIC Cup | Tagtraum-Ziele",
   "Pokémon GO Tour: Alola - Global 2027": "Pokémon GO Tour: Alola - Global 2027",
+  "Up to 3 Buddy hearts per day each for playing, taking snapshots, following a Route, and visiting a new place": "Bis zu 3 Freundschaftsherzen pro Tag für das Spielen, das Aufnehmen von Schnappschüssen, das Folgen einer Route und das Besuchen eines neuen Ortes",
+  "Increased chance of encountering Shiny Pokémon during event hours": "Erhöhte Chance, Shiny-Pokémon während der Event-Stunden zu begegnen",
+  "Double Incense duration during event hours": "Verdopplung der Räucherdauer während der Eventzeiten",
+  "Up to 9 daily Raid Passes from spinning Photo Discs at Gyms": "Bis zu 9 tägliche Raid-Pässe durch Drehen von Fotodisks in Arenen",
   "Daydream Destinations": "Traumhafte Reiseziele",
   "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations": "Superliga: Mega-Edition, Ultra-Liga: Mega-Edition, Master-Liga: Mega-Edition und Mega-Fang-Cup: Superliga-Edition | Tagtraumziele",
   "Minior Showers: Eta Aquariids 2027": "Kleine Duschen: Eta Aquariids 2027",
