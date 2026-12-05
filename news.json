@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:56:01Z",
+ "generated": "2026-12-05T19:24:23Z",
  "gbl": [
   {
    "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
@@ -1111,21 +1111,10 @@
  ],
  "news": [
   {
-   "title": "Gigantamax Inteleon Max Battle Day",
-   "titleDe": "Gigadynamax-Intelleon-Max-Kampftag",
-   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
-   "date": "Fri, 04 Dec 2026 20:54:42 +0000",
-   "categories": [
-    "Events",
-    "gigantamax inteleon",
-    "gigantamax inteleon max battle day"
-   ]
-  },
-  {
    "title": "How to Beat Gigantamax Inteleon: Best Counters & Guide",
    "titleDe": "So besiegt man Gigantamax-Intelleon: Die besten Konter und ein Leitfaden",
    "link": "https://pokemongohub.net/post/guide/how-to-beat-gigantamax-inteleon-best-counters-guide/",
-   "date": "Fri, 04 Dec 2026 19:20:12 +0000",
+   "date": "Sat, 05 Dec 2026 13:20:12 +0000",
    "categories": [
     "Guides",
     "gigantamax inteleon",
@@ -1134,6 +1123,30 @@
     "inteleon",
     "max battles",
     "raid guide"
+   ]
+  },
+  {
+   "title": "Pokémon GO December 2026 Events",
+   "titleDe": "Pokémon GO – Events im Dezember 2026",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-december-2026-events/",
+   "date": "Sat, 05 Dec 2026 10:00:17 +0000",
+   "categories": [
+    "Events",
+    "december 2026",
+    "december 2026 events",
+    "december 2026 raids",
+    "december 2026 spotlight hours"
+   ]
+  },
+  {
+   "title": "Gigantamax Inteleon Max Battle Day",
+   "titleDe": "Gigadynamax-Intelleon-Max-Kampftag",
+   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
+   "date": "Fri, 04 Dec 2026 20:54:42 +0000",
+   "categories": [
+    "Events",
+    "gigantamax inteleon",
+    "gigantamax inteleon max battle day"
    ]
   },
   {
@@ -1527,19 +1540,6 @@
    ]
   },
   {
-   "title": "Pokémon GO December 2026 Events",
-   "titleDe": "Pokémon GO – Events im Dezember 2026",
-   "link": "https://pokemongohub.net/post/event/pokemon-go-december-2026-events/",
-   "date": "Sun, 29 Nov 2026 16:55:17 +0000",
-   "categories": [
-    "Events",
-    "december 2026",
-    "december 2026 events",
-    "december 2026 raids",
-    "december 2026 spotlight hours"
-   ]
-  },
-  {
    "title": "Pokémon Sleep: New Friendship Miles Feature",
    "titleDe": "Pokémon Schlaf: Neue Funktion „Freundschaftsmeilen“",
    "link": "https://pokemongohub.net/post/sleep/pokemon-sleep-new-friendship-miles-feature/",
@@ -1564,8 +1564,6 @@
   }
  ],
  "events": {
-  "raidhour20261202": "Regidrago-Raid-Stunde",
-  "pokemonspotlighthour2026-12-03": "Spotlight-Stunde für Smettbo",
   "gigantamax-inteleon-max-battle-day-2026": "Gigadynamax-Intelleon-Max-Kampftag",
   "tropical-paradise-2026": "TROPICAL&#x0A;&#x0A;PARADISE",
   "max-mondays-2026-12-07": "Dynamax-Deino am Max-Montag",
@@ -1636,43 +1634,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "raidhour20261202": {
-   "v": 3,
-   "sections": [],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "fetched": "2026-12-05",
-   "bonusesDe": [],
-   "ticketBonusesDe": []
-  },
-  "pokemonspotlighthour2026-12-03": {
-   "v": 3,
-   "sections": [
-    {
-     "id": "spawns",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Wimpod"
-       ],
-       "shiny": [
-        "Wimpod"
-       ]
-      }
-     ]
-    }
-   ],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "fetched": "2026-12-05",
-   "bonusesDe": [],
-   "ticketBonusesDe": []
-  },
   "gigantamax-inteleon-max-battle-day-2026": {
    "v": 3,
    "sections": [
@@ -4427,8 +4388,9 @@
  },
  "codes": [],
  "translations": {
-  "Gigantamax Inteleon Max Battle Day": "Gigadynamax-Intelleon-Max-Kampftag",
   "How to Beat Gigantamax Inteleon: Best Counters & Guide": "So besiegt man Gigantamax-Intelleon: Die besten Konter und ein Leitfaden",
+  "Pokémon GO December 2026 Events": "Pokémon GO – Events im Dezember 2026",
+  "Gigantamax Inteleon Max Battle Day": "Gigadynamax-Intelleon-Max-Kampftag",
   "Pokémon GO Summer Splash 2026": "Pokémon GO – Sommer-Splash 2026",
   "Pokémon News This Week: Wind and Waves Starters in New Pokémon Music Video, Galcremie, Regulation M-D, and More!": "Pokémon-News dieser Woche: Wind- und Wellen-Starter im neuen Pokémon-Musikvideo, Galcremie, Regelung M-D und mehr!",
   "Pokémon GO Chingling Hatch Day (December 2026)": "Pokémon GO – Schlupftag von Kinoso (Dezember 2026)",
@@ -4454,11 +4416,8 @@
   "Winter 2026 AR Photography Showcase": "AR-Fotopräsentation Winter 2026",
   "How to Beat Dynamax Cryogonal in Pokémon GO: Best Counters and Teams": "So besiegt man Dynamax-Cryogonal in Pokémon GO: Die besten Gegenmaßnahmen und Teams",
   "This Week in Pokémon GO (November 30–December 6, 2026): Pyukumuku and Shiny Gigantamax Inteleon Debut": "Diese Woche in Pokémon GO (30. November–6. Dezember 2026): Debüt von Pyukumuku und Shiny-Gigadynamax-Inteleon",
-  "Pokémon GO December 2026 Events": "Pokémon GO – Events im Dezember 2026",
   "Pokémon Sleep: New Friendship Miles Feature": "Pokémon Schlaf: Neue Funktion „Freundschaftsmeilen“",
   "Super Mega Clefable Raid Day": "Super-Mega-Flamara-Raid-Tag",
-  "Regidrago Raid Hour": "Regidrago-Raid-Stunde",
-  "Wimpod Spotlight Hour": "Spotlight-Stunde für Smettbo",
   "Max Particle collection limit increased to 1,600": "Maximales Partikelsammellimit auf 1.600 erhöht",
   "All Power Spots will host Gigantamax Battles": "An allen Power-Spots finden Gigadynamax-Kämpfe statt",
   "Power Spots will refresh more frequently": "Kraftorte werden häufiger aktualisiert",
