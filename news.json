@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:57:28Z",
+ "generated": "2026-12-05T10:56:01Z",
  "gbl": [
   {
    "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
@@ -86,17 +86,6 @@
  ],
  "maxHp": [
   {
-   "post": "post157682",
-   "name": "モノズ",
-   "dex": 633,
-   "giga": false,
-   "hp": 10000,
-   "guess": false,
-   "tier": 3,
-   "cpm": null,
-   "checked": "2026-12-03"
-  },
-  {
    "post": "post117510",
    "name": "インテレオン",
    "dex": 818,
@@ -106,6 +95,17 @@
    "tier": null,
    "cpm": null,
    "checked": "2026-12-02"
+  },
+  {
+   "post": "post157682",
+   "name": "モノズ",
+   "dex": 633,
+   "giga": false,
+   "hp": 10000,
+   "guess": false,
+   "tier": 3,
+   "cpm": null,
+   "checked": "2026-12-03"
   },
   {
    "post": "post99777",
@@ -1111,8 +1111,8 @@
  ],
  "news": [
   {
-   "title": "Gigantamax Inteleon Max Battle Day: Shiny Debut & Bonuses",
-   "titleDe": "Gigadynamax-Inteleon-Max-Kampftag: Shiny-Debüt & Boni",
+   "title": "Gigantamax Inteleon Max Battle Day",
+   "titleDe": "Gigadynamax-Intelleon-Max-Kampftag",
    "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
    "date": "Fri, 04 Dec 2026 20:54:42 +0000",
    "categories": [
@@ -1123,7 +1123,7 @@
   },
   {
    "title": "How to Beat Gigantamax Inteleon: Best Counters & Guide",
-   "titleDe": null,
+   "titleDe": "So besiegt man Gigantamax-Intelleon: Die besten Konter und ein Leitfaden",
    "link": "https://pokemongohub.net/post/guide/how-to-beat-gigantamax-inteleon-best-counters-guide/",
    "date": "Fri, 04 Dec 2026 19:20:12 +0000",
    "categories": [
@@ -1331,8 +1331,8 @@
    ]
   },
   {
-   "title": "GO Battle League Daydream Destinations Update",
-   "titleDe": "Update zu den Traumziel-Destinationen der GO Kampf-Liga",
+   "title": "GO Battle League: Daydream Destinations",
+   "titleDe": "GO-Kampfliga: Traumziele",
    "link": "https://pokemongohub.net/post/guide/gbl-daydream-destinations-update/",
    "date": "Tue, 01 Dec 2026 21:12:39 +0000",
    "categories": [
@@ -1377,8 +1377,8 @@
    ]
   },
   {
-   "title": "Pokémon GO Daydream Destinations Season Guide",
-   "titleDe": "Saison-Guide für Pokémon GO: Traumziele",
+   "title": "Daydream Destinations Season",
+   "titleDe": "Saison der Traumziele",
    "link": "https://pokemongohub.net/post/guide/daydream-destinations-season/",
    "date": "Tue, 01 Dec 2026 05:55:38 +0000",
    "categories": [
@@ -1393,8 +1393,8 @@
    ]
   },
   {
-   "title": "GO Pass December 2026: Kyurem, Deluxe Rewards, and Milestone Bonuses",
-   "titleDe": "GO Pass Dezember 2026: Kyurem, Deluxe-Belohnungen und Meilenstein-Boni",
+   "title": "GO Pass December 2026",
+   "titleDe": "GO Pass Dezember 2026",
    "link": "https://pokemongohub.net/post/guide/pokemon-go-december-2026-go-pass/",
    "date": "Mon, 30 Nov 2026 20:53:53 +0000",
    "categories": [
@@ -1407,8 +1407,8 @@
    ]
   },
   {
-   "title": "Tropical Paradise Brings Pyukumuku and Super Max Mega Slowbro to Pokémon GO",
-   "titleDe": "Tropisches Paradies bringt Pyukumuku und Super-Max-Mega-Sleimok in Pokémon GO",
+   "title": "Pokémon GO Tropical Paradise (2026)",
+   "titleDe": "Pokémon GO – Tropisches Paradies (2026)",
    "link": "https://pokemongohub.net/post/event/pokemon-go-tropical-paradise-2026/",
    "date": "Mon, 30 Nov 2026 20:45:53 +0000",
    "categories": [
@@ -1433,8 +1433,8 @@
    ]
   },
   {
-   "title": "Clone Pokémon Return to Pokémon GO for Special Raid Day With Armored Mewtwo",
-   "titleDe": "Das geklonte Pokémon kehrt für den besonderen Raid-Tag mit dem gepanzerten Mewtu zu Pokémon GO zurück",
+   "title": "Clone Special Raid Day (2026)",
+   "titleDe": "Spezial-Raid-Tag der Klone (2026)",
    "link": "https://pokemongohub.net/post/event/clone-special-raid-day-2026/",
    "date": "Mon, 30 Nov 2026 18:01:59 +0000",
    "categories": [
@@ -1527,8 +1527,8 @@
    ]
   },
   {
-   "title": "Pokémon GO December 2026 Events, Raids & Spotlight Hours",
-   "titleDe": "Pokémon GO – Events, Raids und Spotlight-Stunden im Dezember 2026",
+   "title": "Pokémon GO December 2026 Events",
+   "titleDe": "Pokémon GO – Events im Dezember 2026",
    "link": "https://pokemongohub.net/post/event/pokemon-go-december-2026-events/",
    "date": "Sun, 29 Nov 2026 16:55:17 +0000",
    "categories": [
@@ -2801,7 +2801,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2833,7 +2833,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2844,7 +2844,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2855,7 +2855,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2891,7 +2891,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2930,7 +2930,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2974,7 +2974,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2985,7 +2985,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2996,7 +2996,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3007,7 +3007,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3018,7 +3018,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3029,7 +3029,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3040,7 +3040,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3051,7 +3051,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3062,7 +3062,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3073,7 +3073,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3391,7 +3391,7 @@
    ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -3492,7 +3492,7 @@
    ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -3813,7 +3813,7 @@
    ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -3830,7 +3830,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3925,7 +3925,7 @@
    ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4284,7 +4284,7 @@
    ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [
     "Bis zu 6 Sondertrades pro Tag",
     "1/2 Sterne-Kosten für Tausche",
@@ -4319,7 +4319,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4349,7 +4349,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4379,7 +4379,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4427,7 +4427,8 @@
  },
  "codes": [],
  "translations": {
-  "Gigantamax Inteleon Max Battle Day: Shiny Debut & Bonuses": "Gigadynamax-Inteleon-Max-Kampftag: Shiny-Debüt & Boni",
+  "Gigantamax Inteleon Max Battle Day": "Gigadynamax-Intelleon-Max-Kampftag",
+  "How to Beat Gigantamax Inteleon: Best Counters & Guide": "So besiegt man Gigantamax-Intelleon: Die besten Konter und ein Leitfaden",
   "Pokémon GO Summer Splash 2026": "Pokémon GO – Sommer-Splash 2026",
   "Pokémon News This Week: Wind and Waves Starters in New Pokémon Music Video, Galcremie, Regulation M-D, and More!": "Pokémon-News dieser Woche: Wind- und Wellen-Starter im neuen Pokémon-Musikvideo, Galcremie, Regelung M-D und mehr!",
   "Pokémon GO Chingling Hatch Day (December 2026)": "Pokémon GO – Schlupftag von Kinoso (Dezember 2026)",
@@ -4440,25 +4441,24 @@
   "Pokémon GO Winter Holiday 2026 Event Guide": "Event-Guide zu den Winterfeiertagen 2026 in Pokémon GO",
   "A PvP Analysis on the GBL Season 29 Move Rebalance – Part 2: Rebalanced Moves": "Eine PvP-Analyse zum Move-Rebalancing der GBL-Saison 29 – Teil 2: Rebalancing von Moves",
   "Wimpod Spotlight Hour (October 2026): Last Minute Guide": "Wimpod-Spotlight-Stunde (Oktober 2026): Last-Minute-Guide",
-  "GO Battle League Daydream Destinations Update": "Update zu den Traumziel-Destinationen der GO Kampf-Liga",
+  "GO Battle League: Daydream Destinations": "GO-Kampfliga: Traumziele",
   "Pikachu’s Indonesia Journey: 2026": "Pikachus Reise durch Indonesien: 2026",
   "Pokémon TCG Pocket Legend of the Silver Ocean Announced": "Pokémon-Sammelkartenspiel-Pocket „Legende des silbernen Ozeans“ angekündigt",
-  "Pokémon GO Daydream Destinations Season Guide": "Saison-Guide für Pokémon GO: Traumziele",
-  "GO Pass December 2026: Kyurem, Deluxe Rewards, and Milestone Bonuses": "GO Pass Dezember 2026: Kyurem, Deluxe-Belohnungen und Meilenstein-Boni",
-  "Tropical Paradise Brings Pyukumuku and Super Max Mega Slowbro to Pokémon GO": "Tropisches Paradies bringt Pyukumuku und Super-Max-Mega-Sleimok in Pokémon GO",
+  "Daydream Destinations Season": "Saison der Traumziele",
+  "GO Pass December 2026": "GO Pass Dezember 2026",
+  "Pokémon GO Tropical Paradise (2026)": "Pokémon GO – Tropisches Paradies (2026)",
   "Pokémon TCG Pocket December 2026 Premium Pass Lineup & Missions": "Pokémon-Sammelkartenspiel-Pocket – Premium-Pass-Sortiment und -Missionen im Dezember 2026",
-  "Clone Pokémon Return to Pokémon GO for Special Raid Day With Armored Mewtwo": "Das geklonte Pokémon kehrt für den besonderen Raid-Tag mit dem gepanzerten Mewtu zu Pokémon GO zurück",
+  "Clone Special Raid Day (2026)": "Spezial-Raid-Tag der Klone (2026)",
   "Pyukumuku Raid Guide": "Pyukumuku-Raid-Anleitung",
   "Pokémon Sleep: Version 3.10.0 and Maintenance Announced": "Pokémon Schlaf: Version 3.10.0 und Wartungsarbeiten angekündigt",
   "Winter 2026 AR Photography Showcase": "AR-Fotopräsentation Winter 2026",
   "How to Beat Dynamax Cryogonal in Pokémon GO: Best Counters and Teams": "So besiegt man Dynamax-Cryogonal in Pokémon GO: Die besten Gegenmaßnahmen und Teams",
   "This Week in Pokémon GO (November 30–December 6, 2026): Pyukumuku and Shiny Gigantamax Inteleon Debut": "Diese Woche in Pokémon GO (30. November–6. Dezember 2026): Debüt von Pyukumuku und Shiny-Gigadynamax-Inteleon",
-  "Pokémon GO December 2026 Events, Raids & Spotlight Hours": "Pokémon GO – Events, Raids und Spotlight-Stunden im Dezember 2026",
+  "Pokémon GO December 2026 Events": "Pokémon GO – Events im Dezember 2026",
   "Pokémon Sleep: New Friendship Miles Feature": "Pokémon Schlaf: Neue Funktion „Freundschaftsmeilen“",
   "Super Mega Clefable Raid Day": "Super-Mega-Flamara-Raid-Tag",
   "Regidrago Raid Hour": "Regidrago-Raid-Stunde",
   "Wimpod Spotlight Hour": "Spotlight-Stunde für Smettbo",
-  "Gigantamax Inteleon Max Battle Day": "Gigadynamax-Intelleon-Max-Kampftag",
   "Max Particle collection limit increased to 1,600": "Maximales Partikelsammellimit auf 1.600 erhöht",
   "All Power Spots will host Gigantamax Battles": "An allen Power-Spots finden Gigadynamax-Kämpfe statt",
   "Power Spots will refresh more frequently": "Kraftorte werden häufiger aktualisiert",
