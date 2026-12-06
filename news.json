@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:35:57Z",
+ "generated": "2026-12-06T19:24:11Z",
  "gbl": [
   {
    "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
@@ -86,17 +86,6 @@
  ],
  "maxHp": [
   {
-   "post": "post117510",
-   "name": "インテレオン",
-   "dex": 818,
-   "giga": true,
-   "hp": 60000,
-   "guess": false,
-   "tier": null,
-   "cpm": null,
-   "checked": "2026-12-02"
-  },
-  {
    "post": "post157682",
    "name": "モノズ",
    "dex": 633,
@@ -106,6 +95,17 @@
    "tier": 3,
    "cpm": null,
    "checked": "2026-12-03"
+  },
+  {
+   "post": "post117510",
+   "name": "インテレオン",
+   "dex": 818,
+   "giga": true,
+   "hp": 60000,
+   "guess": false,
+   "tier": null,
+   "cpm": null,
+   "checked": "2026-12-02"
   },
   {
    "post": "post99777",
