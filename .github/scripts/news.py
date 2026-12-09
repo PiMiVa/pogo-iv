@@ -46,9 +46,36 @@ def clean(s):
     return htmllib.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
 
 
-DETAILS_VERSION = 3  # erhoehen, wenn sich das Format aendert (dann werden alle Seiten neu gelesen); 3 = "shiny" je Gruppe
+DETAILS_VERSION = 4  # erhoehen, wenn sich das Format aendert (dann werden alle Seiten neu gelesen); 3 = "shiny" je Gruppe,
+# 4 = Uhrzeiten (09.12.2026): je Liste eine Gruppe mit Absatz davor ("lead"), Fussnoten der Boni, Absaetze mit Uhrzeit
 PROMO = "https://leekduck.com/promo-codes/"
 WEEKDAY = re.compile(r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)")
+DATE = re.compile(r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), (January|February|March|April|May|June|July"
+                  r"|August|September|October|November|December) \d{1,2}\b")
+TIME = re.compile(r"\b\d{1,2}(?::\d{2})?\s?[ap]\.?\s?m\b", re.I)
+
+
+def footnotes(html):
+    """Fussnoten unter einer Liste: Zeilen, die mit Sternchen beginnen (englisch, die App liest die Uhrzeiten selbst)."""
+    out = []
+    for p in re.findall(r"<p[^>]*>(.*?)</p>", html, re.S):
+        for line in re.split(r"<br\s*/?>", p):
+            t = clean(line)
+            if t.startswith("*") and t not in out:
+                out.append(t[:400])
+    return out[:6]
+
+
+def time_notes(html):
+    """Absaetze mit Uhrzeit ("Outside of these times ... from 9:00 a.m. to 9:00 p.m."), ohne fette Ueberleitungen und Fussnoten."""
+    out = []
+    for p in re.findall(r"<p[^>]*>(.*?)</p>", html, re.S):
+        if re.match(r"\s*(<br\s*/?>\s*)*<strong>", p):
+            continue
+        t = clean(p)
+        if t and not t.startswith("*") and TIME.search(t) and t not in out:
+            out.append(t[:400])
+    return out[:4]
 
 
 def details(page):
@@ -56,7 +83,8 @@ def details(page):
     Abschnitte einer LeekDuck-Eventseite: je Abschnitt Gruppen (Unterueberschrift + Pokemon), Boni fuer alle
     und fuer Ticket-Inhaber, Event-Attacken und Ticketpreis.
     """
-    out = {"v": DETAILS_VERSION, "sections": [], "bonuses": [], "ticketBonuses": [], "moves": [], "ticket": ""}
+    out = {"v": DETAILS_VERSION, "sections": [], "bonuses": [], "ticketBonuses": [], "moves": [], "ticket": "",
+           "bonusNotes": [], "movesNotes": []}
     marks = [(m.start(), m.group(1)) for m in re.finditer(r'<h2 id="([a-z-]+)" class="event-section-header', page)]
     end_mark = page.find('id="related-event"')
     for i, (pos, sid) in enumerate(marks):
@@ -73,10 +101,14 @@ def details(page):
                 texts = [clean(b) for b in re.findall(r'class="bonus-text">(.*?)</', piece, re.S)]
                 key = "ticketBonuses" if "ticket" in head.lower() else "bonuses"
                 out[key] += texts
+                if key == "bonuses":
+                    out["bonusNotes"] += footnotes(piece)
             out["bonuses"] = out["bonuses"][:20]
+            out["bonusNotes"] = out["bonusNotes"][:6]
             out["ticketBonuses"] = out["ticketBonuses"][:20]
             continue
         if sid == "moves":
+            out["movesNotes"] = time_notes(part)
             for card in re.findall(r'class="move-card[^"]*">(.*?)</ul>', part, re.S):
                 mon = re.search(r'class="pkmn-name">(.*?)</', card, re.S)
                 move = re.search(r'class="move-card-move">(.*?)</', card, re.S)
@@ -112,19 +144,39 @@ def details(page):
                         parent = t
                         parent_empty = True
                 continue
-            names = [clean(n) for n in re.findall(r'class="pkmn-name">(.*?)</', piece, re.S)]
-            if names:
+            # Format 4 (09.12.2026, Wunsch des Besitzers: Uhrzeiten im Kalender): je Liste eine eigene Gruppe, wenn davor ein
+            # Absatz steht ("The following Pokemon will be featured on Saturday, December 12, 2026, from 2:00 p.m. to 5:00 p.m."
+            # bzw. "You might even encounter Piplup!"). Der Absatz steht englisch in "lead", die App liest Tag und Uhrzeit.
+            # Ein Tag im Absatz wird Teil der Ueberschrift (aeltere Apps trennen dann schon nach Tagen).
+            day_title = title
+            piece_group = None
+            for chunk in re.split(r"(?<=</ul>)", piece):
+                names = [clean(n) for n in re.findall(r'class="pkmn-name">(.*?)</', chunk, re.S)]
+                if not names:
+                    continue
                 # Shiny-Zeichen je Pokemon (Wunsch des Besitzers 01.12.2026): neuere Seiten "pokemon-cutout-shiny",
                 # aeltere <img class="shiny-icon">. Immer mitgeschrieben (auch leer), ab Format 3 heisst leer "keins".
                 shiny = []
-                for li in re.findall(r'<li class="pkmn-list-item.*?</li>', piece, re.S):
+                for li in re.findall(r'<li class="pkmn-list-item.*?</li>', chunk, re.S):
                     if "pokemon-cutout-shiny" in li or 'class="shiny-icon"' in li:
                         shiny += [clean(n) for n in re.findall(r'class="pkmn-name">(.*?)</', li, re.S)]
-                groups.append({"title": title, "pokemon": names[:40], "shiny": shiny[:40]})
-                if title == parent:
-                    parent_empty = False
+                paras = re.findall(r"<p[^>]*>(.*?)</p>", chunk[:chunk.find('class="pkmn-name"')], re.S)
+                lead = clean(paras[-1]) if paras else ""
+                if not lead and piece_group is not None:
+                    piece_group["pokemon"] = (piece_group["pokemon"] + names)[:40]
+                    piece_group["shiny"] = (piece_group["shiny"] + shiny)[:40]
+                    continue
+                date = DATE.search(lead)
+                if date:
+                    day_title = (title + ": " if title else "") + date.group(0)
+                piece_group = {"title": day_title, "pokemon": names[:40], "shiny": shiny[:40]}
+                if lead:
+                    piece_group["lead"] = lead[:300]
+                groups.append(piece_group)
+            if piece_group is not None and title == parent:
+                parent_empty = False
         if groups:
-            out["sections"].append({"id": sid, "groups": groups})
+            out["sections"].append({"id": sid, "groups": groups, "notes": time_notes(part)})
     return out
 
 
@@ -359,6 +411,11 @@ def main():
         if d:
             d["bonusesDe"] = [de(b) or b for b in d.get("bonuses", [])]
             d["ticketBonusesDe"] = [de(b) or b for b in d.get("ticketBonuses", [])]
+            # Format 4: Fussnoten und Absaetze mit Uhrzeit auch deutsch (die Uhrzeiten liest die App aus dem Englischen).
+            d["bonusNotesDe"] = [de(b) or b for b in d.get("bonusNotes", [])]
+            d["movesNotesDe"] = [de(b) or b for b in d.get("movesNotes", [])]
+            for sec in d.get("sections", []):
+                sec["notesDe"] = [de(b) or b for b in sec.get("notes", [])]
             new_details[eid] = d
 
     # Promo-Codes (im Spiel bzw. unter store.pokemongo.com/offer-redemption einzugeben).
