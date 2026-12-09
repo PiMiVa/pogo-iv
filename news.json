@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T00:52:30Z",
+ "generated": "2026-12-09T12:57:15Z",
  "gbl": [
   {
    "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
@@ -1111,6 +1111,42 @@
  ],
  "news": [
   {
+   "title": "8 Legendary Bosses Take Over Pokémon GO’s Five-Star Raids",
+   "titleDe": "8 legendäre Bosse übernehmen die Fünf-Sterne-Raids von Pokémon GO",
+   "link": "https://pokemongohub.net/post/news/pokemon-go-legendary-raids-december-9-15-2026/",
+   "date": "Wed, 09 Dec 2026 08:35:59 +0000",
+   "categories": [
+    "News"
+   ]
+  },
+  {
+   "title": "Pokémon Sleep: Holiday 2026 Double Dream Shard Research & Snom Debut",
+   "titleDe": "Pokémon Schlaf: Traumsplitter-Doppel-Forschung zu den Feiertagen 2026 & Debüt von Snom",
+   "link": "https://pokemongohub.net/post/sleep/pokemon-sleep-holiday-2026-double-dream-shard-research-snom-debut/",
+   "date": "Wed, 09 Dec 2026 08:33:41 +0000",
+   "categories": [
+    "Pokémon Sleep",
+    "frosmoth",
+    "holiday 2026",
+    "holiday riolu",
+    "pokemon sleep",
+    "pokemon sleep frosmoth",
+    "pokemon sleep snom",
+    "snom"
+   ]
+  },
+  {
+   "title": "Niantic Spatial Turns Years of 3D Mapping Into Vega, an AI Model for Robotics and Defense",
+   "titleDe": "Niantic Spatial verwandelt jahrelange Erfahrung in der 3D-Kartierung in Vega, ein KI-Modell für Robotik und Verteidigung",
+   "link": "https://pokemongohub.net/post/news/niantic-spatial-turns-years-of-3d-mapping-into-vega-an-ai-model-for-robotics-and-defense/",
+   "date": "Wed, 09 Dec 2026 06:15:17 +0000",
+   "categories": [
+    "News",
+    "geospatial",
+    "niantic spatial"
+   ]
+  },
+  {
    "title": "LAIC 2026: My Experience",
    "titleDe": "LAIC 2026: Meine Erfahrung",
    "link": "https://pokemongohub.net/post/story/laic-2026-my-experience/",
@@ -1511,46 +1547,6 @@
     "february 2027",
     "january 2027",
     "pokemon go daydream destinations"
-   ]
-  },
-  {
-   "title": "GO Pass December 2026",
-   "titleDe": "GO Pass Dezember 2026",
-   "link": "https://pokemongohub.net/post/guide/pokemon-go-december-2026-go-pass/",
-   "date": "Mon, 30 Nov 2026 20:53:53 +0000",
-   "categories": [
-    "Guides",
-    "News",
-    "december 2026",
-    "december 2026 go pass",
-    "go pass",
-    "timed incubator"
-   ]
-  },
-  {
-   "title": "Pokémon GO Tropical Paradise (2026)",
-   "titleDe": "Pokémon GO – Tropisches Paradies (2026)",
-   "link": "https://pokemongohub.net/post/event/pokemon-go-tropical-paradise-2026/",
-   "date": "Mon, 30 Nov 2026 20:45:53 +0000",
-   "categories": [
-    "Events",
-    "alola",
-    "Pyukumuku",
-    "shiny Pyukumuku",
-    "tropical paradise"
-   ]
-  },
-  {
-   "title": "Pokémon TCG Pocket December 2026 Premium Pass Lineup & Missions",
-   "titleDe": "Pokémon-Sammelkartenspiel-Pocket – Premium-Pass-Sortiment und -Missionen im Dezember 2026",
-   "link": "https://pokemongohub.net/post/tcg-pocket/pokemon-tcg-pocket-december-2026-premium-pass-lineup-missions/",
-   "date": "Mon, 30 Nov 2026 19:32:40 +0000",
-   "categories": [
-    "Pokémon TCG Pocket",
-    "december 2026 premium pass pokemon tcg pocket",
-    "ex cards pokemon tcg pocket",
-    "mega dragonite ex promo",
-    "pokemon tcg pocket promo cards"
    ]
   }
  ],
@@ -2899,7 +2895,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [
     "Erhöhte Chance, Shiny-Abra zu begegnen",
     "Schillerndes Venuflia",
@@ -2939,7 +2935,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -2978,7 +2974,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3022,7 +3018,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3033,7 +3029,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3044,7 +3040,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3055,7 +3051,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3066,7 +3062,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3077,7 +3073,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3088,7 +3084,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3099,7 +3095,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3110,7 +3106,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3121,7 +3117,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3439,7 +3435,7 @@
    ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -3540,7 +3536,7 @@
    ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -3861,7 +3857,7 @@
    ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -3878,7 +3874,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": []
   },
@@ -3973,7 +3969,7 @@
    ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4332,7 +4328,7 @@
    ],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [
     "Bis zu 6 Sondertrades pro Tag",
     "1/2 Sterne-Kosten für Tausche",
@@ -4367,7 +4363,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4397,7 +4393,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4427,7 +4423,7 @@
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "fetched": "2026-12-08",
+   "fetched": "2026-12-09",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4475,6 +4471,9 @@
  },
  "codes": [],
  "translations": {
+  "8 Legendary Bosses Take Over Pokémon GO’s Five-Star Raids": "8 legendäre Bosse übernehmen die Fünf-Sterne-Raids von Pokémon GO",
+  "Pokémon Sleep: Holiday 2026 Double Dream Shard Research & Snom Debut": "Pokémon Schlaf: Traumsplitter-Doppel-Forschung zu den Feiertagen 2026 & Debüt von Snom",
+  "Niantic Spatial Turns Years of 3D Mapping Into Vega, an AI Model for Robotics and Defense": "Niantic Spatial verwandelt jahrelange Erfahrung in der 3D-Kartierung in Vega, ein KI-Modell für Robotik und Verteidigung",
   "LAIC 2026: My Experience": "LAIC 2026: Meine Erfahrung",
   "Pokémon GO Increases Guaranteed Lucky Trade Limit to 55, Adds 2021 Pokémon": "Pokémon GO erhöht das garantierte Limit für Glückstausche auf 55 und fügt Pokémon aus dem Jahr 2021 hinzu",
   "Pokémon GO New Year’s 2027 Event Guide": "Pokémon GO – Leitfaden für das Neujahrs-Event 2027",
@@ -4502,9 +4501,6 @@
   "Pikachu’s Indonesia Journey: 2026": "Pikachus Reise durch Indonesien: 2026",
   "Pokémon TCG Pocket Legend of the Silver Ocean Announced": "Pokémon-Sammelkartenspiel-Pocket „Legende des silbernen Ozeans“ angekündigt",
   "Daydream Destinations Season": "Saison der Traumziele",
-  "GO Pass December 2026": "GO Pass Dezember 2026",
-  "Pokémon GO Tropical Paradise (2026)": "Pokémon GO – Tropisches Paradies (2026)",
-  "Pokémon TCG Pocket December 2026 Premium Pass Lineup & Missions": "Pokémon-Sammelkartenspiel-Pocket – Premium-Pass-Sortiment und -Missionen im Dezember 2026",
   "Tropical Paradise": "TROPICAL&#x0A;&#x0A;PARADISE",
   "2× Raid XP": "2× Raid-EP",
   "5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once": "5× Mega-Energie für das Erkunden mit Quaputzi, Quapohl oder Laschoking als deinem Buddy, nachdem du Quapohl mindestens einmal zu einem Mega-Pokémon entwickelt hast",
