@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T04:22:52Z",
+ "generated": "2026-12-12T19:54:18Z",
  "gbl": [
   {
    "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
@@ -935,7 +935,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post98690",
@@ -946,7 +946,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post127184",
@@ -957,7 +957,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post97255",
@@ -968,7 +968,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post127851",
@@ -979,7 +979,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post111240",
@@ -990,7 +990,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post111224",
@@ -1001,7 +1001,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post110226",
@@ -1012,7 +1012,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post105570",
@@ -1023,7 +1023,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post111252",
@@ -1034,7 +1034,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post122495",
@@ -1045,7 +1045,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post99710",
@@ -1056,7 +1056,7 @@
    "guess": false,
    "tier": 6,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post94922",
@@ -1067,7 +1067,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post96257",
@@ -1078,7 +1078,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post111858",
@@ -1089,7 +1089,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   },
   {
    "post": "post99814",
@@ -1100,10 +1100,36 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-04"
+   "checked": "2026-12-12"
   }
  ],
  "news": [
+  {
+   "title": "Pokémon GO December 2026 Community Day PvE Tier List",
+   "titleDe": "Pokémon GO Community Day im Dezember 2026 PvE-Rangliste",
+   "link": "https://pokemongohub.net/post/meta/december-2026-community-day-pve-tier-list/",
+   "date": "Sat, 12 Dec 2026 05:00:39 +0000",
+   "categories": [
+    "Meta",
+    "community day moves",
+    "december 2026 community day",
+    "meta",
+    "PvE",
+    "tier list"
+   ]
+  },
+  {
+   "title": "Pokémon GO December 2026 Community Day",
+   "titleDe": "Pokémon GO Community Day im Dezember 2026",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-december-2026-community-day/",
+   "date": "Sat, 12 Dec 2026 05:00:06 +0000",
+   "categories": [
+    "Events",
+    "News",
+    "december 2026",
+    "december 2026 community day"
+   ]
+  },
   {
    "title": "Minior Showers: Geminids (December 2026)",
    "titleDe": "Meteorschauer: Geminiden (Dezember 2026)",
@@ -1145,20 +1171,6 @@
     "pokemon fossil museum",
     "pokemon fossil museum in gwangju",
     "pokemon go korea"
-   ]
-  },
-  {
-   "title": "Pokémon GO December 2026 Community Day PvE Tier List",
-   "titleDe": "Pokémon GO Community Day im Dezember 2026 PvE-Rangliste",
-   "link": "https://pokemongohub.net/post/meta/december-2026-community-day-pve-tier-list/",
-   "date": "Thu, 10 Dec 2026 13:19:39 +0000",
-   "categories": [
-    "Meta",
-    "community day moves",
-    "december 2026 community day",
-    "meta",
-    "PvE",
-    "tier list"
    ]
   },
   {
@@ -1527,29 +1539,9 @@
     "winter holidays",
     "winter holidays 2026"
    ]
-  },
-  {
-   "title": "A PvP Analysis on the GBL Season 29 Move Rebalance – Part 2: Rebalanced Moves",
-   "titleDe": "Eine PvP-Analyse zum Move-Rebalancing der GBL-Saison 29 – Teil 2: Rebalancing von Moves",
-   "link": "https://pokemongohub.net/post/meta/a-pvp-analysis-on-the-gbl-season-29-move-rebalance-part-2-rebalanced-moves/",
-   "date": "Wed, 02 Dec 2026 14:42:14 +0000",
-   "categories": [
-    "Meta",
-    "Trainer Battles",
-    "daydream destinations move updates",
-    "daydream destinations pvp",
-    "daydream destinations season",
-    "GBL Season 29",
-    "Move Rebalance",
-    "pvp",
-    "pvp meta",
-    "under the lights"
-   ]
   }
  ],
  "events": {
-  "max-mondays-2026-12-07": "Dynamax-Deino am Max-Montag",
-  "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1": "Super-Liga: Mega-Edition, Ultra-Liga: Mega-Edition und Master-Liga: Mega-Edition | Traumziele",
   "pokemonspotlighthour2026-12-10": "Starly-Spotlight-Stunde",
   "december-communityday2026": "Community-Tag im Dezember 2026",
   "pokemon-champions-celebration-event-2026": "Pokémon-Champions-Feier-Event 2026",
@@ -1613,21 +1605,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "max-mondays-2026-12-07": {
-   "v": 4,
-   "sections": [],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-12",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
   "pokemonspotlighthour2026-12-10": {
    "v": 4,
    "sections": [
@@ -3122,7 +3099,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3137,7 +3114,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3152,7 +3129,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3167,7 +3144,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3182,7 +3159,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3197,7 +3174,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3212,7 +3189,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3227,7 +3204,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3242,7 +3219,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3580,7 +3557,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -3698,7 +3675,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4039,7 +4016,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4060,7 +4037,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -4172,7 +4149,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4571,7 +4548,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [
     "Bis zu 6 Sondertrades pro Tag",
     "1/2 Sterne-Kosten für Tausche",
@@ -4617,7 +4594,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4658,7 +4635,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4699,7 +4676,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-12",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4710,6 +4687,9 @@
   }
  },
  "research": {
+  "Catch 3 Pokémon": "Fange 3 Pokémon",
+  "Catch 5 Pokémon while in a party": "Fange 5 Pokémon, während du in einer Gruppe bist",
+  "Catch 50 Pokémon": "Fange 50 Pokémon",
   "Catch 7 Pokémon": "Fange 7 Pokémon",
   "Catch a Dragon-type Pokémon": "Fange ein Drachen-Pokémon",
   "Catch 7 different species of Pokémon": "Fange 7 verschiedene Pokémon-Arten",
@@ -4746,10 +4726,11 @@
  },
  "codes": [],
  "translations": {
+  "Pokémon GO December 2026 Community Day PvE Tier List": "Pokémon GO Community Day im Dezember 2026 PvE-Rangliste",
+  "Pokémon GO December 2026 Community Day": "Pokémon GO Community Day im Dezember 2026",
   "Minior Showers: Geminids (December 2026)": "Meteorschauer: Geminiden (Dezember 2026)",
   "Pokémon Sleep: Good Sleep Day (December 2026)": "Pokémon Schlaf: Tag des guten Schlafs (Dezember 2026)",
   "Pokémon Fossil Museum in Gwangju (Korea Exclusive Event)": "Pokémon-Fossilienmuseum in Gwangju (exklusive Veranstaltung in Korea)",
-  "Pokémon GO December 2026 Community Day PvE Tier List": "Pokémon GO Community Day im Dezember 2026 PvE-Rangliste",
   "Pokémon News This Week: Pokopia DLC Release Day, Vanquish, GCDS, Wild Card Movie, Plushies and More": "Pokémon-News dieser Woche: Veröffentlichungsdatum des DLCs „Die Insel der Rüstung“, Vanquish, GCDS, Wild-Card-Film, Plüschtiere und mehr",
   "Starly Spotlight Hour (December 2026): Last Minute Guide": "Starly-Spotlight-Stunde (Dezember 2026): Last-Minute-Leitfaden",
   "8 Legendary Bosses Take Over Pokémon GO’s Five-Star Raids": "8 legendäre Bosse übernehmen die Fünf-Sterne-Raids von Pokémon GO",
@@ -4775,9 +4756,6 @@
   "Pokémon GO Tour: Alola Kaohsiung 2027": "Pokémon GO Tour: Alola – Kaohsiung 2027",
   "Pokémon GO Tour: Alola Global 2027": "Pokémon GO Tour: Alola Global 2027",
   "Pokémon GO Winter Holiday 2026 Event Guide": "Event-Guide zu den Winterfeiertagen 2026 in Pokémon GO",
-  "A PvP Analysis on the GBL Season 29 Move Rebalance – Part 2: Rebalanced Moves": "Eine PvP-Analyse zum Move-Rebalancing der GBL-Saison 29 – Teil 2: Rebalancing von Moves",
-  "Dynamax Deino during Max Monday": "Dynamax-Deino am Max-Montag",
-  "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations": "Super-Liga: Mega-Edition, Ultra-Liga: Mega-Edition und Master-Liga: Mega-Edition | Traumziele",
   "Starly Spotlight Hour": "Starly-Spotlight-Stunde",
   "December Community Day 2026": "Community-Tag im Dezember 2026",
   "Increased Spawns": "Erhöhte Spawns",
@@ -4853,6 +4831,7 @@
   "Shiny Aipom": "Schillerndes Venuflia",
   "and Shiny Popplio from Field Research and Timed Research": "und Shiny-Plaffa aus der Feldforschung und der zeitlich begrenzten Forschung",
   "GO Pass: December": "GO Pass: Dezember",
+  "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations": "Super-Liga: Mega-Edition, Ultra-Liga: Mega-Edition und Master-Liga: Mega-Edition | Traumziele",
   "Shadow Dialga in Shadow Raids": "Schatten-Dialga bei Schatten-Raubzügen",
   "Mega Falinks in Mega Raids": "Mega-Falinks in Mega-Raubzügen",
   "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles": "Tornupto, Boreos und Demeteros (Inkara-Formen) in 5-Sterne-Raids",
@@ -4894,6 +4873,9 @@
   "Minior Showers: Eta Aquariids 2027": "Kleine Duschen: Eta Aquariids 2027",
   "Minior Showers: Southern Delta Aquariids 2027": "Kleine Duschen: Southern Delta Aquariids 2027",
   "Minior Showers: Perseids 2027": "Kleine Duschen: Perseiden 2027",
+  "Catch 3 Pokémon": "Fange 3 Pokémon",
+  "Catch 5 Pokémon while in a party": "Fange 5 Pokémon, während du in einer Gruppe bist",
+  "Catch 50 Pokémon": "Fange 50 Pokémon",
   "Catch 7 Pokémon": "Fange 7 Pokémon",
   "Catch a Dragon-type Pokémon": "Fange ein Drachen-Pokémon",
   "Catch 7 different species of Pokémon": "Fange 7 verschiedene Pokémon-Arten",
