@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:54:18Z",
+ "generated": "2026-12-13T08:46:42Z",
  "gbl": [
   {
    "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
@@ -80,6 +80,17 @@
  ],
  "maxHp": [
   {
+   "post": "post129705",
+   "name": "イーブイ",
+   "dex": 133,
+   "giga": false,
+   "hp": null,
+   "guess": false,
+   "tier": 2,
+   "cpm": null,
+   "checked": "2026-12-13"
+  },
+  {
    "post": "post157682",
    "name": "モノズ",
    "dex": 633,
@@ -121,7 +132,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post126084",
@@ -176,7 +187,7 @@
    "guess": false,
    "tier": 4,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post162600",
@@ -187,7 +198,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post162591",
@@ -198,7 +209,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post164351",
@@ -209,7 +220,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post117799",
@@ -308,7 +319,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post164171",
@@ -319,7 +330,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post164161",
@@ -330,7 +341,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post161825",
@@ -341,7 +352,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post114663",
@@ -385,7 +396,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post163007",
@@ -396,7 +407,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post105173",
@@ -451,18 +462,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-12"
-  },
-  {
-   "post": "post129705",
-   "name": "イーブイ",
-   "dex": 133,
-   "giga": false,
-   "hp": null,
-   "guess": false,
-   "tier": 2,
-   "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post159705",
@@ -473,7 +473,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post159676",
@@ -484,7 +484,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post159691",
@@ -495,7 +495,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post95581",
@@ -528,7 +528,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post156634",
@@ -539,7 +539,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post156623",
@@ -550,7 +550,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post122967",
@@ -594,7 +594,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post140593",
@@ -605,7 +605,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post154369",
@@ -616,7 +616,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post97854",
@@ -682,7 +682,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post97888",
@@ -704,7 +704,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post143236",
@@ -715,7 +715,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post143245",
@@ -748,7 +748,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post95148",
@@ -825,7 +825,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   {
    "post": "post108485",
@@ -1632,7 +1632,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -1789,7 +1789,7 @@
    "movesNotes": [
     "The following featured attacks will be available when evolving these Pokémon from Saturday, December 12, 2026, at 9:00 a.m. local time to Sunday, December 13, 2026, at 9:00 p.m. local time."
    ],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [
     "Erhöhte Spawns",
     "2x EP für das Fangen von Pokémon",
@@ -1932,7 +1932,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [
     "Erhöhte Chance, Kecleon an PokéStops zu begegnen",
     "7× GO-Transporter-Energie pro Stunde, um ein Pokémon von Pokémon GO zu Pokémon HOME zu schicken",
@@ -1953,7 +1953,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2002,7 +2002,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2071,7 +2071,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2086,7 +2086,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2124,7 +2124,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -2160,7 +2160,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2220,7 +2220,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [
     "Das Limit für Remote-Raids wird von Freitag, dem 18. Dezember, 2:00 Uhr, bis Sonntag, dem 20. Dezember 2026, 1:59 Uhr PST, auf 20 erhöht.",
     "Erhalte bis zu sechs kostenlose Raid-Pässe, indem du von 00:00 Uhr bis 23:59 Uhr Ortszeit Arena-Fotoscheiben drehst."
@@ -2243,7 +2243,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2258,7 +2258,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2306,7 +2306,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2355,7 +2355,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2370,7 +2370,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2403,7 +2403,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2444,7 +2444,7 @@
     "*This bonus does not stack with bonuses from other Pokémon GO events or GO Passes."
    ],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [
     "2× Süßigkeiten aus dem Ausbrüten von Eiern*",
     "1/2 Ei-Ausbrütungsdistanz*",
@@ -2559,7 +2559,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [
     "Halbe Entfernung zum Ausbrüten von Eiern, wenn Eier während des Events in einen Inkubator gelegt werden",
     "GO Pass Deluxe: 2× Sternenstaub aus dem Öffnen von Geschenken",
@@ -2579,7 +2579,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2627,7 +2627,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2676,7 +2676,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2691,7 +2691,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2726,7 +2726,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2765,7 +2765,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2780,7 +2780,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2931,7 +2931,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [
     "Erhöhte Chance, Shiny-Abra zu begegnen",
     "Schillerndes Venuflia",
@@ -2981,7 +2981,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3030,7 +3030,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3084,7 +3084,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3099,7 +3099,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-13",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
