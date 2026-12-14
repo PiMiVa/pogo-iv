@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T01:10:03Z",
+ "generated": "2026-12-14T15:51:28Z",
  "gbl": [
   {
    "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
@@ -1105,6 +1105,19 @@
  ],
  "news": [
   {
+   "title": "Treecko Community Day Classic (January 2027)",
+   "titleDe": "Treecko-Community-Day-Classic (Januar 2027)",
+   "link": "https://pokemongohub.net/post/event/treecko-community-day-classic-january-2027/",
+   "date": "Mon, 14 Dec 2026 09:22:07 +0000",
+   "categories": [
+    "Events",
+    "community day classic",
+    "sceptile",
+    "treecko",
+    "treecko community day classic"
+   ]
+  },
+  {
    "title": "This Week in Pokémon GO: December 14–20, 2026 (Armored Mewtwo and Clone Pokémon Return!)",
    "titleDe": "Diese Woche in Pokémon GO: 14.–20. Dezember 2026 (Mewtu im Panzer und Klon-Pokémon kehren zurück!)",
    "link": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-december-14-20-2026-armored-mewtwo-and-clone-pokemon-return/",
@@ -1518,28 +1531,9 @@
     "tainan",
     "type null"
    ]
-  },
-  {
-   "title": "Pokémon GO Tour: Alola Global 2027",
-   "titleDe": "Pokémon GO Tour: Alola Global 2027",
-   "link": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-global-2027/",
-   "date": "Thu, 03 Dec 2026 00:00:04 +0000",
-   "categories": [
-    "Events",
-    "alola tour",
-    "go tour 2026",
-    "go tour alola",
-    "go tour global",
-    "go tour global alola",
-    "shiny comfey",
-    "shiny poipole",
-    "silvally",
-    "type null"
-   ]
   }
  ],
  "events": {
-  "pokemonspotlighthour2026-12-10": "Starly-Spotlight-Stunde",
   "december-communityday2026": "Community-Tag im Dezember 2026",
   "pokemon-champions-celebration-event-2026": "Pokémon-Champions-Feier-Event 2026",
   "max-mondays-2026-12-14": "Dynamax-Evoli am Max-Montag",
@@ -1602,39 +1596,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "pokemonspotlighthour2026-12-10": {
-   "v": 4,
-   "sections": [
-    {
-     "id": "spawns",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Starly"
-       ],
-       "shiny": [
-        "Starly"
-       ],
-       "lead": "The following Pokémon will appear more frequently in the wild."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    }
-   ],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-14",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
   "december-communityday2026": {
    "v": 4,
    "sections": [
@@ -3111,7 +3072,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3126,7 +3087,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3141,7 +3102,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3156,7 +3117,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3171,7 +3132,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3186,7 +3147,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3201,7 +3162,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3216,7 +3177,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3554,7 +3515,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -3672,7 +3633,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4013,7 +3974,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4034,7 +3995,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -4146,7 +4107,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4545,7 +4506,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [
     "Bis zu 6 Sondertrades pro Tag",
     "1/2 Sterne-Kosten für Tausche",
@@ -4591,7 +4552,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4632,7 +4593,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4673,7 +4634,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-14",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4723,6 +4684,7 @@
  },
  "codes": [],
  "translations": {
+  "Treecko Community Day Classic (January 2027)": "Treecko-Community-Day-Classic (Januar 2027)",
   "This Week in Pokémon GO: December 14–20, 2026 (Armored Mewtwo and Clone Pokémon Return!)": "Diese Woche in Pokémon GO: 14.–20. Dezember 2026 (Mewtu im Panzer und Klon-Pokémon kehren zurück!)",
   "Pokémon GO December 2026 Community Day PvE Tier List": "Pokémon GO Community Day im Dezember 2026 PvE-Rangliste",
   "Pokémon GO December 2026 Community Day": "Pokémon GO Community Day im Dezember 2026",
@@ -4752,8 +4714,6 @@
   "Is Chilling Water+ Mega Slowbro Worth it for Pokémon GO PvE?": "Lohnt sich Eiswasser+ für Relaxo in Pokémon GO PvE?",
   "Pokémon GO Tour: Alola Los Angeles 2027": "Pokémon GO Tour: Alola Los Angeles 2027",
   "Pokémon GO Tour: Alola Kaohsiung 2027": "Pokémon GO Tour: Alola – Kaohsiung 2027",
-  "Pokémon GO Tour: Alola Global 2027": "Pokémon GO Tour: Alola Global 2027",
-  "Starly Spotlight Hour": "Starly-Spotlight-Stunde",
   "December Community Day 2026": "Community-Tag im Dezember 2026",
   "Increased Spawns": "Erhöhte Spawns",
   "2x XP for catching Pokémon": "2x EP für das Fangen von Pokémon",
