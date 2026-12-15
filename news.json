@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:51:28Z",
+ "generated": "2026-12-15T12:51:42Z",
  "gbl": [
   {
    "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
@@ -80,6 +80,39 @@
  ],
  "maxHp": [
   {
+   "post": "post167994",
+   "name": "ヒドイデ",
+   "dex": 747,
+   "giga": false,
+   "hp": null,
+   "guess": false,
+   "tier": 2,
+   "cpm": null,
+   "checked": "2026-12-15"
+  },
+  {
+   "post": "post167989",
+   "name": "ヤドン",
+   "dex": 79,
+   "giga": false,
+   "hp": null,
+   "guess": false,
+   "tier": 2,
+   "cpm": null,
+   "checked": "2026-12-15"
+  },
+  {
+   "post": "post121223",
+   "name": "ムゲンダイナ",
+   "dex": 890,
+   "giga": false,
+   "hp": 60000,
+   "guess": true,
+   "tier": null,
+   "cpm": null,
+   "checked": "2026-12-10"
+  },
+  {
    "post": "post129705",
    "name": "イーブイ",
    "dex": 133,
@@ -88,7 +121,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post157682",
@@ -132,7 +165,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post126084",
@@ -142,17 +175,6 @@
    "hp": 1700,
    "guess": false,
    "tier": 1,
-   "cpm": null,
-   "checked": "2026-12-10"
-  },
-  {
-   "post": "post121223",
-   "name": "ムゲンダイナ",
-   "dex": 890,
-   "giga": false,
-   "hp": 60000,
-   "guess": true,
-   "tier": null,
    "cpm": null,
    "checked": "2026-12-10"
   },
@@ -187,7 +209,7 @@
    "guess": false,
    "tier": 4,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post162600",
@@ -198,7 +220,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post162591",
@@ -209,7 +231,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post164351",
@@ -220,7 +242,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post117799",
@@ -319,7 +341,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post164171",
@@ -330,7 +352,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post164161",
@@ -341,7 +363,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post161825",
@@ -352,7 +374,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post114663",
@@ -396,7 +418,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post163007",
@@ -407,7 +429,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post105173",
@@ -462,7 +484,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post159705",
@@ -473,7 +495,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post159676",
@@ -484,7 +506,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post159691",
@@ -495,7 +517,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post95581",
@@ -528,7 +550,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post156634",
@@ -539,7 +561,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post156623",
@@ -550,7 +572,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post122967",
@@ -594,7 +616,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post140593",
@@ -605,7 +627,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post154369",
@@ -616,7 +638,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post97854",
@@ -682,7 +704,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post97888",
@@ -704,7 +726,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post143236",
@@ -715,7 +737,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post143245",
@@ -748,7 +770,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post95148",
@@ -825,7 +847,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-14"
+   "checked": "2026-12-15"
   },
   {
    "post": "post108485",
@@ -1104,6 +1126,33 @@
   }
  ],
  "news": [
+  {
+   "title": "Daydream Destinations: Choose Your Path Timed Research",
+   "titleDe": "Tagtraum-Reiseziele: Wähle deinen Weg – Zeitlich begrenzte Forschung",
+   "link": "https://pokemongohub.net/post/research/daydream-destinations-choose-your-path-timed-research/",
+   "date": "Tue, 15 Dec 2026 08:00:40 +0000",
+   "categories": [
+    "News",
+    "Research",
+    "choose your path",
+    "daydream destinations"
+   ]
+  },
+  {
+   "title": "Pokémon GO January 2027 Events",
+   "titleDe": "Pokémon GO – Events im Januar 2027",
+   "link": "https://pokemongohub.net/post/event/pokemon-go-january-2027-events/",
+   "date": "Mon, 14 Dec 2026 21:21:31 +0000",
+   "categories": [
+    "Events",
+    "News",
+    "january 2027",
+    "january 2027 events",
+    "january 2027 max mondays",
+    "january 2027 raids",
+    "january 2027 spotlight hours"
+   ]
+  },
   {
    "title": "Treecko Community Day Classic (January 2027)",
    "titleDe": "Treecko-Community-Day-Classic (Januar 2027)",
@@ -1495,42 +1544,6 @@
     "meta",
     "PvE"
    ]
-  },
-  {
-   "title": "Pokémon GO Tour: Alola Los Angeles 2027",
-   "titleDe": "Pokémon GO Tour: Alola Los Angeles 2027",
-   "link": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-los-angeles-2027/",
-   "date": "Thu, 03 Dec 2026 00:00:43 +0000",
-   "categories": [
-    "Events",
-    "alola tour",
-    "Go Tour",
-    "go tour 2026",
-    "los angeles",
-    "shiny comfey",
-    "shiny poipole",
-    "silvally",
-    "type null"
-   ]
-  },
-  {
-   "title": "Pokémon GO Tour: Alola Kaohsiung 2027",
-   "titleDe": "Pokémon GO Tour: Alola – Kaohsiung 2027",
-   "link": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-kaohsiung-2027/",
-   "date": "Thu, 03 Dec 2026 00:00:25 +0000",
-   "categories": [
-    "Events",
-    "alola tour",
-    "Go Tour",
-    "go tour 2027",
-    "go tour alola",
-    "Kaohsiung",
-    "shiny comfey",
-    "shiny poipole",
-    "silvally",
-    "tainan",
-    "type null"
-   ]
   }
  ],
  "events": {
@@ -1560,7 +1573,7 @@
   "raidhour20261230": "Raid-Stunde mit Tornupto (Therian-Form), Voltolos (Therian-Form) und Demeteros (Therian-Form)",
   "pokemonspotlighthour2026-12-31": "Spotlight-Stunde mit Plusle und Minun",
   "duolingo-timed-research-2026": "Zeitlich begrenzte Forschungsstudie zu Pokémon GO und Duolingo",
-  "january-communitydayclassic2027": "Klassischer Community Day im Januar",
+  "january-communitydayclassic2027": "Community Day Classic mit Gehrock",
   "new-years-2027": "Neujahr 2027",
   "go-pass-december-2026": "GO Pass: Dezember",
   "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2": "Super-Liga: Mega-Edition, Ultra-Liga: Mega-Edition und Master-Liga: Mega-Edition | Traumziele",
@@ -1747,7 +1760,7 @@
    "movesNotes": [
     "The following featured attacks will be available when evolving these Pokémon from Saturday, December 12, 2026, at 9:00 a.m. local time to Sunday, December 13, 2026, at 9:00 p.m. local time."
    ],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [
     "Erhöhte Spawns",
     "2x EP für das Fangen von Pokémon",
@@ -1890,7 +1903,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [
     "Erhöhte Chance, Kecleon an PokéStops zu begegnen",
     "7× GO-Transporter-Energie pro Stunde, um ein Pokémon von Pokémon GO zu Pokémon HOME zu schicken",
@@ -1911,7 +1924,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -1960,7 +1973,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2029,7 +2042,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2044,7 +2057,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2082,7 +2095,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -2118,7 +2131,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2178,7 +2191,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [
     "Das Limit für Remote-Raids wird von Freitag, dem 18. Dezember, 2:00 Uhr, bis Sonntag, dem 20. Dezember 2026, 1:59 Uhr PST, auf 20 erhöht.",
     "Erhalte bis zu sechs kostenlose Raid-Pässe, indem du von 00:00 Uhr bis 23:59 Uhr Ortszeit Arena-Fotoscheiben drehst."
@@ -2201,7 +2214,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2216,7 +2229,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2264,7 +2277,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2313,7 +2326,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2328,7 +2341,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2361,7 +2374,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2402,7 +2415,7 @@
     "*This bonus does not stack with bonuses from other Pokémon GO events or GO Passes."
    ],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [
     "2× Süßigkeiten aus dem Ausbrüten von Eiern*",
     "1/2 Ei-Ausbrütungsdistanz*",
@@ -2517,7 +2530,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [
     "Halbe Entfernung zum Ausbrüten von Eiern, wenn Eier während des Events in einen Inkubator gelegt werden",
     "GO Pass Deluxe: 2× Sternenstaub aus dem Öffnen von Geschenken",
@@ -2537,7 +2550,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2585,7 +2598,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2634,7 +2647,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2649,7 +2662,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2684,7 +2697,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2723,7 +2736,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2731,17 +2744,68 @@
   },
   "january-communitydayclassic2027": {
    "v": 4,
-   "sections": [],
-   "bonuses": [],
+   "sections": [
+    {
+     "id": "spawns",
+     "groups": [
+      {
+       "title": "",
+       "pokemon": [
+        "Treecko"
+       ],
+       "shiny": [
+        "Treecko"
+       ],
+       "lead": "Treecko will appear more frequently in the wild. If you’re lucky, you might encounter a Shiny Treecko or one with a Special Background!"
+      }
+     ],
+     "notes": [],
+     "notesDe": []
+    },
+    {
+     "id": "shiny",
+     "groups": [
+      {
+       "title": "",
+       "pokemon": [
+        "Treecko",
+        "Grovyle",
+        "Sceptile"
+       ],
+       "shiny": [],
+       "lead": "You’ll have an increased chance of encountering Shiny Treecko during Community Day Classic. Shiny Treecko can evolve into Shiny Grovyle and Shiny Sceptile."
+      }
+     ],
+     "notes": [],
+     "notesDe": []
+    }
+   ],
+   "bonuses": [
+    "Increased Spawns",
+    "3x Catch XP",
+    "3-hour Incense*",
+    "1-hour Lures**"
+   ],
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
-   "bonusNotes": [],
+   "bonusNotes": [
+    "* Incense activated during the event lasts for three hours. This excludes Daily Adventure Incense.",
+    "** The one-hour Lure Module bonus runs from 2:00 p.m. to 9:00 p.m. local time."
+   ],
    "movesNotes": [],
-   "fetched": "2026-12-14",
-   "bonusesDe": [],
+   "fetched": "2026-12-15",
+   "bonusesDe": [
+    "Erhöhte Spawns",
+    "3x Fang-EP",
+    "3-Stunden-Räucherstäbchen*",
+    "1-Stunden-Lockmodule**"
+   ],
    "ticketBonusesDe": [],
-   "bonusNotesDe": [],
+   "bonusNotesDe": [
+    "* Räucherstäbchen, die während des Events aktiviert werden, halten drei Stunden. Dies schließt den Täglichen Abenteuer-Räucherstäbchen aus.",
+    "** Der Bonus für das einstündige Lockmodul gilt von 14:00 Uhr bis 21:00 Uhr Ortszeit."
+   ],
    "movesNotesDe": []
   },
   "new-years-2027": {
@@ -2889,7 +2953,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [
     "Erhöhte Chance, Shiny-Abra zu begegnen",
     "Schillerndes Venuflia",
@@ -2939,7 +3003,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2988,7 +3052,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3042,7 +3106,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3057,7 +3121,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3072,7 +3136,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-14",
+   "fetched": "2026-12-15",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -4684,6 +4748,8 @@
  },
  "codes": [],
  "translations": {
+  "Daydream Destinations: Choose Your Path Timed Research": "Tagtraum-Reiseziele: Wähle deinen Weg – Zeitlich begrenzte Forschung",
+  "Pokémon GO January 2027 Events": "Pokémon GO – Events im Januar 2027",
   "Treecko Community Day Classic (January 2027)": "Treecko-Community-Day-Classic (Januar 2027)",
   "This Week in Pokémon GO: December 14–20, 2026 (Armored Mewtwo and Clone Pokémon Return!)": "Diese Woche in Pokémon GO: 14.–20. Dezember 2026 (Mewtu im Panzer und Klon-Pokémon kehren zurück!)",
   "Pokémon GO December 2026 Community Day PvE Tier List": "Pokémon GO Community Day im Dezember 2026 PvE-Rangliste",
@@ -4712,8 +4778,6 @@
   "Pokémon GO Chingling Hatch Day (December 2026)": "Pokémon GO – Schlupftag von Kinoso (Dezember 2026)",
   "Event Tickets Purchasing Now at pokemongo.com": "Event-Tickets jetzt auf pokemongo.com erhältlich",
   "Is Chilling Water+ Mega Slowbro Worth it for Pokémon GO PvE?": "Lohnt sich Eiswasser+ für Relaxo in Pokémon GO PvE?",
-  "Pokémon GO Tour: Alola Los Angeles 2027": "Pokémon GO Tour: Alola Los Angeles 2027",
-  "Pokémon GO Tour: Alola Kaohsiung 2027": "Pokémon GO Tour: Alola – Kaohsiung 2027",
   "December Community Day 2026": "Community-Tag im Dezember 2026",
   "Increased Spawns": "Erhöhte Spawns",
   "2x XP for catching Pokémon": "2x EP für das Fangen von Pokémon",
@@ -4782,7 +4846,12 @@
   "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour": "Raid-Stunde mit Tornupto (Therian-Form), Voltolos (Therian-Form) und Demeteros (Therian-Form)",
   "Plusle and Minun Spotlight Hour": "Spotlight-Stunde mit Plusle und Minun",
   "Pokémon GO and Duolingo Timed Research": "Zeitlich begrenzte Forschungsstudie zu Pokémon GO und Duolingo",
-  "January Community Day Classic": "Klassischer Community Day im Januar",
+  "Treecko Community Day Classic": "Community Day Classic mit Gehrock",
+  "3x Catch XP": "3x Fang-EP",
+  "3-hour Incense*": "3-Stunden-Räucherstäbchen*",
+  "1-hour Lures**": "1-Stunden-Lockmodule**",
+  "* Incense activated during the event lasts for three hours. This excludes Daily Adventure Incense.": "* Räucherstäbchen, die während des Events aktiviert werden, halten drei Stunden. Dies schließt den Täglichen Abenteuer-Räucherstäbchen aus.",
+  "** The one-hour Lure Module bonus runs from 2:00 p.m. to 9:00 p.m. local time.": "** Der Bonus für das einstündige Lockmodul gilt von 14:00 Uhr bis 21:00 Uhr Ortszeit.",
   "New Year's 2027": "Neujahr 2027",
   "Increased chance to encounter Shiny Abra": "Erhöhte Chance, Shiny-Abra zu begegnen",
   "Shiny Aipom": "Schillerndes Venuflia",
