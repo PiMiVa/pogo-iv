@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:08:25Z",
+ "generated": "2026-12-17T22:54:53Z",
  "gbl": [
   {
    "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1531,8 +1531,6 @@
   }
  ],
  "events": {
-  "mega-gengar-in-mega-raids-december-2026": "Mega-Gengar in Mega-Raids",
-  "pokemon-champions-celebration-5-star-raid-battles-december-2026": "5-Sterne-Raubzug-Kämpfe zur Feier der Pokémon-Champions",
   "raidhour20261216": "Ho-Oh-Raid-Stunde",
   "minior-showers-geminids-2026": "Kleine Duschen: Geminiden 2026",
   "pokemonspotlighthour2026-12-17": "Spotlight-Stunde für Bergmickie",
@@ -1565,7 +1563,7 @@
   "tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026": "Tornupto, Boreos und Demeteros (Inkara-Formen) in 5-Sterne-Raids",
   "raidhour20270106": "Mega-Latios-Raid-Stunde",
   "pokemonspotlighthour2027-01-07": "Spotlight-Stunde für Machollo",
-  "super-mega-raid-day-january-2027": "Super-Mega-Raid-Tag",
+  "froslass-super-mega-raid-day-2027": "Frosdedje-Super-Mega-Raid-Tag",
   "winter-marathon-warming-up-2027": "Wintermarathon: Aufwärmen",
   "max-mondays-2027-01-11": "Dynamax-Flegmon am Max-Montag",
   "gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition": "Super-Liga: Mega-Edition und Kampf-Cup: Super-Liga-Edition | Traumziele",
@@ -1612,124 +1610,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "mega-gengar-in-mega-raids-december-2026": {
-   "v": 4,
-   "sections": [
-    {
-     "id": "raids",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Mega Gengar"
-       ],
-       "shiny": [
-        "Mega Gengar"
-       ],
-       "lead": "Mega Gengar will be in Mega Raids."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    },
-    {
-     "id": "shiny",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Gengar",
-        "Mega Gengar"
-       ],
-       "shiny": [],
-       "lead": "If you’re lucky, you may encounter Shiny Gengar."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    }
-   ],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-17",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
-  "pokemon-champions-celebration-5-star-raid-battles-december-2026": {
-   "v": 4,
-   "sections": [
-    {
-     "id": "raids",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Latias",
-        "Latios",
-        "Heatran",
-        "Cobalion",
-        "Terrakion",
-        "Virizion",
-        "Regieleki",
-        "Regidrago"
-       ],
-       "shiny": [
-        "Latias",
-        "Latios",
-        "Heatran",
-        "Cobalion",
-        "Terrakion",
-        "Virizion",
-        "Regieleki",
-        "Regidrago"
-       ],
-       "lead": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago will be in five-star raid battles."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    },
-    {
-     "id": "shiny",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Latias",
-        "Latios",
-        "Heatran",
-        "Cobalion",
-        "Terrakion",
-        "Virizion",
-        "Regieleki",
-        "Regidrago"
-       ],
-       "shiny": [],
-       "lead": "If you’re lucky, you might encounter a Shiny one or one that has a Special Background!"
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    }
-   ],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-17",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
   "raidhour20261216": {
    "v": 4,
    "sections": [],
@@ -2886,18 +2766,70 @@
    "bonusNotesDe": [],
    "movesNotesDe": []
   },
-  "super-mega-raid-day-january-2027": {
+  "froslass-super-mega-raid-day-2027": {
    "v": 4,
-   "sections": [],
-   "bonuses": [],
-   "ticketBonuses": [],
+   "sections": [
+    {
+     "id": "raids",
+     "groups": [
+      {
+       "title": "Encounter after defeating Mega Froslass",
+       "pokemon": [
+        "Froslass"
+       ],
+       "shiny": [
+        "Froslass"
+       ]
+      }
+     ],
+     "notes": [],
+     "notesDe": []
+    },
+    {
+     "id": "shiny",
+     "groups": [
+      {
+       "title": "",
+       "pokemon": [
+        "Froslass"
+       ],
+       "shiny": [],
+       "lead": "Trainers will have an increased chance of encountering Shiny Froslass from Super Mega Raids."
+      }
+     ],
+     "notes": [],
+     "notesDe": []
+    }
+   ],
+   "bonuses": [
+    "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST",
+    "Receive up to six free Raid Passes from spinning Gym Photo Discs",
+    "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked",
+    "Increased chance of encountering Shiny Froslass from Super Mega Raids"
+   ],
+   "ticketBonuses": [
+    "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
+    "Increased chance to get Rare Candy XL from Raid Battles",
+    "An additional 5,000 XP from Super Mega Raids",
+    "An additional 5,000 Stardust from Super Mega Raids"
+   ],
    "moves": [],
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
    "fetched": "2026-12-17",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
+   "bonusesDe": [
+    "Das Limit für Fern-Raids wird von Freitag, dem 8. Januar, 16:00 Uhr PST, bis Samstag, dem 9. Januar 2027, 20:00 Uhr PST, auf 20 erhöht.",
+    "Erhalte bis zu sechs kostenlose Raid-Pässe, indem du Gym-Fotodisks drehst",
+    "Bei Frosdedit, das in Super-Mega-Raubzügen gefangen wurde, ist Mega-Level 1 freigeschaltet",
+    "Erhöhte Chance, Shiny-Frosdede in Super-Mega-Raubzügen zu begegnen"
+   ],
+   "ticketBonusesDe": [
+    "Erhalte bis zu 14 Raid-Pässe von drehenden Fitnessstudio-Fotodiscs",
+    "Erhöhte Chance, seltene Süßigkeiten XL in Raid-Kämpfen zu erhalten",
+    "Zusätzliche 5.000 EP aus Super-Mega-Raids",
+    "Zusätzliche 5.000 Sternenstaub aus Super-Mega-Raids"
+   ],
    "bonusNotesDe": [],
    "movesNotesDe": []
   },
@@ -5266,8 +5198,6 @@
   "Pokémon GO Champions Celebration: PvE Tier List for Five-Star Raids": "Pokémon-GO-Champions-Feier: PvE-Rangliste für Fünf-Sterne-Raids",
   "Raichu Raid Guide": "Raichu-Raid-Leitfaden",
   "Rillaboom Raid Guide": "Raid-Anleitung für Gortrom",
-  "Mega Gengar in Mega Raids": "Mega-Gengar in Mega-Raids",
-  "Pokémon Champions Celebration 5-star Raid Battles": "5-Sterne-Raubzug-Kämpfe zur Feier der Pokémon-Champions",
   "Ho-Oh Raid Hour": "Ho-Oh-Raid-Stunde",
   "Minior Showers: Geminids 2026": "Kleine Duschen: Geminiden 2026",
   "Increased Stardust for catching Minior": "Erhöhter Sternenstaub zum Fangen von Minior",
@@ -5331,7 +5261,13 @@
   "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles": "Tornupto, Boreos und Demeteros (Inkara-Formen) in 5-Sterne-Raids",
   "Mega Latios Raid Hour": "Mega-Latios-Raid-Stunde",
   "Machop Spotlight Hour": "Spotlight-Stunde für Machollo",
-  "Super Mega Raid Day": "Super-Mega-Raid-Tag",
+  "Froslass Super Mega Raid Day": "Frosdedje-Super-Mega-Raid-Tag",
+  "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST": "Das Limit für Fern-Raids wird von Freitag, dem 8. Januar, 16:00 Uhr PST, bis Samstag, dem 9. Januar 2027, 20:00 Uhr PST, auf 20 erhöht.",
+  "Receive up to six free Raid Passes from spinning Gym Photo Discs": "Erhalte bis zu sechs kostenlose Raid-Pässe, indem du Gym-Fotodisks drehst",
+  "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked": "Bei Frosdedit, das in Super-Mega-Raubzügen gefangen wurde, ist Mega-Level 1 freigeschaltet",
+  "Increased chance of encountering Shiny Froslass from Super Mega Raids": "Erhöhte Chance, Shiny-Frosdede in Super-Mega-Raubzügen zu begegnen",
+  "An additional 5,000 XP from Super Mega Raids": "Zusätzliche 5.000 EP aus Super-Mega-Raids",
+  "An additional 5,000 Stardust from Super Mega Raids": "Zusätzliche 5.000 Sternenstaub aus Super-Mega-Raids",
   "Boosted Shiny odds for Machop and Scraggy": "Erhöhte Chancen auf Schillernde Machokos und Strenglings",
   "2× XP for spinning PokéStops with the free GO Pass": "2× EP für das Drehen von PokéStops mit dem kostenlosen GO Pass",
   "3× XP for spinning PokéStops with GO Pass Deluxe": "3× EP für das Drehen von PokéStops mit dem GO Pass Deluxe",
@@ -5368,6 +5304,7 @@
   "Raikou, Entei, and Suicune in 5-star Raid Battles": "Raikou, Entei und Suicune in 5-Sterne-Raids",
   "Reshiram Raid Hour": "Reshiram-Raid-Stunde",
   "Stunky Spotlight Hour": "Stunky-Spotlight-Stunde",
+  "Super Mega Raid Day": "Super-Mega-Raid-Tag",
   "Choose Your Path: Daydream Destinations (January 26, 2027)": "Wähle deinen Weg: Traumziele (26. Januar 2027)",
   "Shadow Palkia in Shadow Raids": "Schatten-Palkia bei Schatten-Raubzügen",
   "Mega Steelix in Mega Raids": "Mega-Stahlos in Mega-Raubzügen",
