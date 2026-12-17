@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:29:50Z",
+ "generated": "2026-12-17T19:08:25Z",
  "gbl": [
   {
    "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1121,6 +1121,33 @@
  ],
  "news": [
   {
+   "title": "Super Mega Froslass Raid Day",
+   "titleDe": "Super-Mega-Frosdedus-Raid-Tag",
+   "link": "https://pokemongohub.net/post/event/super-mega-froslass-raid-day/",
+   "date": "Thu, 17 Dec 2026 18:02:51 +0000",
+   "categories": [
+    "Events",
+    "froslass",
+    "froslass super mega raid day",
+    "mega froslass",
+    "super mega raid day",
+    "weather ball+"
+   ]
+  },
+  {
+   "title": "TCG Pocket Legend of the Silver Ocean ex Card Analysis",
+   "titleDe": "TCG Pocket Legend of the Silver Ocean ex – Kartenanalyse",
+   "link": "https://pokemongohub.net/post/tcg-pocket/daydream-destinations-choose-your-path-timed-research-tasks-rewards/",
+   "date": "Thu, 17 Dec 2026 14:20:44 +0000",
+   "categories": [
+    "Pokémon TCG Pocket",
+    "ex cards",
+    "ex cards legend of the silver ocean",
+    "legend of the silver ocean pokemon tcg pocket",
+    "lugia ex"
+   ]
+  },
+  {
    "title": "Pokémon News This Week: Shiny Yveltal, Bear Walker Skateboards, Mystery Gifts, Plushies and More",
    "titleDe": "Pokémon-News dieser Woche: Shiny Yveltal, Bear Walker Skateboards, Geheimnisvolle Geschenke, Plüschtiere und mehr",
    "link": "https://pokemongohub.net/post/news/pokemon-news-this-week-shiny-yveltal-bear-walker-skateboards-mystery-gifts-plushies-and-more/",
@@ -1500,35 +1527,6 @@
     "rillaboom counters",
     "rillaboom raid",
     "rillaboom raid guide"
-   ]
-  },
-  {
-   "title": "This Week in Pokémon GO (December 7–13, 2026): Community Day Weekend and Pokémon Champions Raids",
-   "titleDe": "Diese Woche in Pokémon GO (7.–13. Dezember 2026): Community-Day-Wochenende und Raids mit Pokémon-Champions",
-   "link": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-december-7-13-2026/",
-   "date": "Sun, 06 Dec 2026 06:40:11 +0000",
-   "categories": [
-    "News",
-    "december 2026",
-    "december 2026 community day",
-    "dynamax eevee max monday",
-    "geminids",
-    "meteor shower",
-    "minior",
-    "pokemon champions celebration",
-    "This Week in Pokémon GO"
-   ]
-  },
-  {
-   "title": "Pokémon TCG Pocket December 2026 Missions & Rewards",
-   "titleDe": "Pokémon-Sammelkartenspiel-Pocket – Missionen und Belohnungen im Dezember 2026",
-   "link": "https://pokemongohub.net/post/tcg-pocket/pokemon-tcg-pocket-december-2026-missions-rewards/",
-   "date": "Sat, 05 Dec 2026 19:45:50 +0000",
-   "categories": [
-    "Pokémon TCG Pocket",
-    "pack hourglass",
-    "pokemon tcg pocket missions",
-    "wonder hourglass"
    ]
   }
  ],
@@ -5238,6 +5236,8 @@
  },
  "codes": [],
  "translations": {
+  "Super Mega Froslass Raid Day": "Super-Mega-Frosdedus-Raid-Tag",
+  "TCG Pocket Legend of the Silver Ocean ex Card Analysis": "TCG Pocket Legend of the Silver Ocean ex – Kartenanalyse",
   "Pokémon News This Week: Shiny Yveltal, Bear Walker Skateboards, Mystery Gifts, Plushies and More": "Pokémon-News dieser Woche: Shiny Yveltal, Bear Walker Skateboards, Geheimnisvolle Geschenke, Plüschtiere und mehr",
   "EA’s CEO Takes Charge of Pokémon GO’s Parent Group as Scopely and EA Unite": "Der CEO von EA übernimmt die Leitung der Muttergesellschaft von Pokémon GO, nachdem Scopely und EA fusioniert haben",
   "Bergmite Spotlight Hour: Last Minute Guide (December 2026)": "Bergmite-Spotlight-Stunde: Last-Minute-Leitfaden (Dezember 2026)",
@@ -5266,8 +5266,6 @@
   "Pokémon GO Champions Celebration: PvE Tier List for Five-Star Raids": "Pokémon-GO-Champions-Feier: PvE-Rangliste für Fünf-Sterne-Raids",
   "Raichu Raid Guide": "Raichu-Raid-Leitfaden",
   "Rillaboom Raid Guide": "Raid-Anleitung für Gortrom",
-  "This Week in Pokémon GO (December 7–13, 2026): Community Day Weekend and Pokémon Champions Raids": "Diese Woche in Pokémon GO (7.–13. Dezember 2026): Community-Day-Wochenende und Raids mit Pokémon-Champions",
-  "Pokémon TCG Pocket December 2026 Missions & Rewards": "Pokémon-Sammelkartenspiel-Pocket – Missionen und Belohnungen im Dezember 2026",
   "Mega Gengar in Mega Raids": "Mega-Gengar in Mega-Raids",
   "Pokémon Champions Celebration 5-star Raid Battles": "5-Sterne-Raubzug-Kämpfe zur Feier der Pokémon-Champions",
   "Ho-Oh Raid Hour": "Ho-Oh-Raid-Stunde",
