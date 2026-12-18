@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:53:05Z",
+ "generated": "2026-12-18T16:23:26Z",
  "gbl": [
   {
    "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1121,8 +1121,8 @@
  ],
  "news": [
   {
-   "title": "Gigantamax Inteleon Special Max Battle Event",
-   "titleDe": null,
+   "title": "Gigantamax Inteleon Special Max Battle Event (GMT+8 to GMT+14 Only)",
+   "titleDe": "Spezial-Max-Kampf-Event mit Gigadynamax-Inteleon (nur GMT+8 bis GMT+14)",
    "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-special-max-battle-event/",
    "date": "Fri, 18 Dec 2026 01:41:07 +0000",
    "categories": [
@@ -1526,7 +1526,6 @@
   }
  ],
  "events": {
-  "raidhour20261216": "Ho-Oh-Raid-Stunde",
   "minior-showers-geminids-2026": "Kleine Duschen: Geminiden 2026",
   "pokemonspotlighthour2026-12-17": "Spotlight-Stunde für Bergmickie",
   "clone-special-raid-day-2026": "Spezial-Raid-Tag der Klone",
@@ -1567,6 +1566,7 @@
   "pokemonspotlighthour2027-01-14": "Spotlight-Stunde für Samurzel",
   "pokemon-x-adidas-2026": "adidas × Pokémon Zeitgesteuerte Forschung",
   "january-communityday2027": "Community Day für Charcadet",
+  "gigantamax-inteleon-max-battle-day-makeup": "[Nachholtermin] Gigadynamax-Inteleon-Max-Kampftag",
   "choose-your-path-daydream-destinations-2027-01-12": "Wähle deinen Weg: Traumziele (12. Januar 2027)",
   "max-mondays-2027-01-18": "Dynamax-Mareanie am Max-Montag",
   "gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition": "Ultra-Liga: Mega-Edition und Dschungel-Cup: Super-Liga-Edition | Traumziele",
@@ -1605,21 +1605,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "raidhour20261216": {
-   "v": 4,
-   "sections": [],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-18",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
   "minior-showers-geminids-2026": {
    "v": 4,
    "sections": [
@@ -3178,14 +3163,14 @@
    "movesNotes": [],
    "fetched": "2026-12-18",
    "bonusesDe": [
-    "Collect up to 1,600 Max Particles",
-    "All Power Spots will host Gigantamax Battles",
-    "Power Spots will refresh more frequently",
-    "More Power Spots will be active",
-    "8× Max Particles from Power Spots",
-    "Up to three Special Trades for the day",
-    "2× Max Particles from exploring",
-    "1/4 the usual walking distance to earn Max Particles"
+    "Sammle bis zu 1.600 Max-Partikel",
+    "An allen Power-Spots finden Gigadynamax-Kämpfe statt",
+    "Kraftorte werden häufiger aktualisiert",
+    "Mehr Power-Spots werden aktiv sein",
+    "8× max. Partikel von Power-Spots",
+    "Bis zu drei Sonder-Trades pro Tag",
+    "2× max. Partikel aus der Erkundung",
+    "1/4 der üblichen Gehstrecke, um die maximale Anzahl an Partikeln zu verdienen"
    ],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -4622,7 +4607,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -5021,7 +5006,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [
     "Bis zu 6 Sondertrades pro Tag",
     "1/2 Sterne-Kosten für Tausche",
@@ -5067,7 +5052,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5108,7 +5093,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5149,7 +5134,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5196,6 +5181,7 @@
  },
  "codes": [],
  "translations": {
+  "Gigantamax Inteleon Special Max Battle Event (GMT+8 to GMT+14 Only)": "Spezial-Max-Kampf-Event mit Gigadynamax-Inteleon (nur GMT+8 bis GMT+14)",
   "Super Mega Froslass Raid Day": "Super-Mega-Frosdedus-Raid-Tag",
   "TCG Pocket Legend of the Silver Ocean ex Card Analysis": "TCG Pocket Legend of the Silver Ocean ex – Kartenanalyse",
   "Pokémon News This Week: Shiny Yveltal, Bear Walker Skateboards, Mystery Gifts, Plushies and More": "Pokémon-News dieser Woche: Shiny Yveltal, Bear Walker Skateboards, Geheimnisvolle Geschenke, Plüschtiere und mehr",
@@ -5225,7 +5211,6 @@
   "Pokémon GO New Year’s 2027 Event Guide": "Pokémon GO – Leitfaden für das Neujahrs-Event 2027",
   "Pokémon GO Champions Celebration: PvE Tier List for Five-Star Raids": "Pokémon-GO-Champions-Feier: PvE-Rangliste für Fünf-Sterne-Raids",
   "Raichu Raid Guide": "Raichu-Raid-Leitfaden",
-  "Ho-Oh Raid Hour": "Ho-Oh-Raid-Stunde",
   "Minior Showers: Geminids 2026": "Kleine Duschen: Geminiden 2026",
   "Increased Stardust for catching Minior": "Erhöhter Sternenstaub zum Fangen von Minior",
   "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day": "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen",
@@ -5317,6 +5302,15 @@
   "One additional Special Trade for a maximum of two for the day*": "Ein zusätzlicher Special Trade, maximal zwei pro Tag*",
   "50% less Stardust for trades*": "50 % weniger Sternenstaub für Tauschvorgänge*",
   "* The one-hour Lure Module bonus and both trade bonuses run until 9:00 p.m. local time.": "* Der Bonus für das einstündige Lockmodul und beide Tauschboni gelten bis 21:00 Uhr Ortszeit.",
+  "[Makeup] Gigantamax Inteleon Max Battle Day": "[Nachholtermin] Gigadynamax-Inteleon-Max-Kampftag",
+  "Collect up to 1,600 Max Particles": "Sammle bis zu 1.600 Max-Partikel",
+  "All Power Spots will host Gigantamax Battles": "An allen Power-Spots finden Gigadynamax-Kämpfe statt",
+  "Power Spots will refresh more frequently": "Kraftorte werden häufiger aktualisiert",
+  "More Power Spots will be active": "Mehr Power-Spots werden aktiv sein",
+  "8× Max Particles from Power Spots": "8× max. Partikel von Power-Spots",
+  "Up to three Special Trades for the day": "Bis zu drei Sonder-Trades pro Tag",
+  "2× Max Particles from exploring": "2× max. Partikel aus der Erkundung",
+  "1/4 the usual walking distance to earn Max Particles": "1/4 der üblichen Gehstrecke, um die maximale Anzahl an Partikeln zu verdienen",
   "Choose Your Path: Daydream Destinations (January 12, 2027)": "Wähle deinen Weg: Traumziele (12. Januar 2027)",
   "Dynamax Mareanie during Max Monday": "Dynamax-Mareanie am Max-Montag",
   "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations": "Ultra-Liga: Mega-Edition und Dschungel-Cup: Super-Liga-Edition | Traumziele",
