@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T02:32:54Z",
+ "generated": "2026-12-18T09:53:05Z",
  "gbl": [
   {
    "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -533,7 +533,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-10"
+   "checked": "2026-12-18"
   },
   {
    "post": "post157691",
@@ -544,7 +544,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "post": "post156634",
@@ -555,7 +555,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "post": "post156623",
@@ -566,7 +566,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "post": "post122967",
@@ -610,7 +610,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "post": "post140593",
@@ -621,7 +621,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "post": "post154369",
@@ -632,7 +632,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "post": "post97854",
@@ -698,7 +698,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "post": "post97888",
@@ -720,7 +720,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "post": "post143236",
@@ -731,7 +731,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "post": "post143245",
@@ -764,7 +764,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "post": "post95148",
@@ -841,7 +841,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "post": "post108485",
@@ -1146,7 +1146,7 @@
   {
    "title": "TCG Pocket Legend of the Silver Ocean ex Card Analysis",
    "titleDe": "TCG Pocket Legend of the Silver Ocean ex – Kartenanalyse",
-   "link": "https://pokemongohub.net/post/tcg-pocket/daydream-destinations-choose-your-path-timed-research-tasks-rewards/",
+   "link": "https://pokemongohub.net/post/tcg-pocket/legend-of-the-silver-ocean-ex-card-analysis/",
    "date": "Thu, 17 Dec 2026 14:20:44 +0000",
    "categories": [
     "Pokémon TCG Pocket",
@@ -2970,7 +2970,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3018,7 +3018,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3033,7 +3033,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3065,7 +3065,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3080,7 +3080,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3141,7 +3141,7 @@
     "* The one-hour Lure Module bonus and both trade bonuses run until 9:00 p.m. local time."
    ],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [
     "Erhöhte Spawns",
     "3x Sternenstaub fangen",
@@ -3158,6 +3158,39 @@
    ],
    "movesNotesDe": []
   },
+  "gigantamax-inteleon-max-battle-day-makeup": {
+   "v": 4,
+   "sections": [],
+   "bonuses": [
+    "Collect up to 1,600 Max Particles",
+    "All Power Spots will host Gigantamax Battles",
+    "Power Spots will refresh more frequently",
+    "More Power Spots will be active",
+    "8× Max Particles from Power Spots",
+    "Up to three Special Trades for the day",
+    "2× Max Particles from exploring",
+    "1/4 the usual walking distance to earn Max Particles"
+   ],
+   "ticketBonuses": [],
+   "moves": [],
+   "ticket": "",
+   "bonusNotes": [],
+   "movesNotes": [],
+   "fetched": "2026-12-18",
+   "bonusesDe": [
+    "Collect up to 1,600 Max Particles",
+    "All Power Spots will host Gigantamax Battles",
+    "Power Spots will refresh more frequently",
+    "More Power Spots will be active",
+    "8× Max Particles from Power Spots",
+    "Up to three Special Trades for the day",
+    "2× Max Particles from exploring",
+    "1/4 the usual walking distance to earn Max Particles"
+   ],
+   "ticketBonusesDe": [],
+   "bonusNotesDe": [],
+   "movesNotesDe": []
+  },
   "choose-your-path-daydream-destinations-2027-01-12": {
    "v": 4,
    "sections": [],
@@ -3167,7 +3200,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3182,7 +3215,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3230,7 +3263,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3245,7 +3278,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3281,7 +3314,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3296,7 +3329,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3311,7 +3344,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3326,7 +3359,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3374,7 +3407,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3427,7 +3460,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3442,7 +3475,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3474,7 +3507,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3489,7 +3522,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3504,7 +3537,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3534,7 +3567,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3582,7 +3615,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3629,7 +3662,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3644,7 +3677,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3659,7 +3692,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3997,7 +4030,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4115,7 +4148,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4456,7 +4489,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4477,7 +4510,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
