@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T06:31:23Z",
+ "generated": "2026-12-19T13:24:29Z",
  "gbl": [
   {
    "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1122,7 +1122,7 @@
  "news": [
   {
    "title": "Scopely reveals how Silvally’s Adventure Effect works",
-   "titleDe": null,
+   "titleDe": "Scopely zeigt, wie der Abenteuer-Effekt von Silvally funktioniert",
    "link": "https://pokemongohub.net/post/news/pokemon-go-tour-alola-type-null-silvally-memory-shards/",
    "date": "Sat, 19 Dec 2026 00:00:39 +0000",
    "categories": [
@@ -1138,7 +1138,7 @@
   },
   {
    "title": "Clone Special Raid Day 2026 (Armored Mewtwo from 2 to 5 PM)",
-   "titleDe": null,
+   "titleDe": "Spezial-Raid-Tag der Klone 2026 (Gepanzerter Mewtu von 14:00 bis 17:00 Uhr)",
    "link": "https://pokemongohub.net/post/event/clone-special-raid-day-2026/",
    "date": "Fri, 18 Dec 2026 22:00:59 +0000",
    "categories": [
@@ -1153,7 +1153,7 @@
   },
   {
    "title": "Gone Fishing Event: Wishiwashi and Shiny Tatsugiri Debut!",
-   "titleDe": null,
+   "titleDe": "Event „Ab zum Angeln“: Wishiwashi und Shiny-Tatsugiri feiern ihr Debüt!",
    "link": "https://pokemongohub.net/post/event/gone-fishing-january-2027/",
    "date": "Fri, 18 Dec 2026 21:00:37 +0000",
    "categories": [
@@ -1540,7 +1540,6 @@
   }
  ],
  "events": {
-  "pokemonspotlighthour2026-12-17": "Spotlight-Stunde für Bergmickie",
   "clone-special-raid-day-2026": "Spezial-Raid-Tag der Klone",
   "choose-your-path-daydream-destinations-2026-12-15": "Wähle deinen Weg: Traumziele (15. Dezember 2026)",
   "max-mondays-2026-12-21": "Dynamax-Alola-Sandan am Max-Montag",
@@ -1596,6 +1595,7 @@
   "pokemonspotlighthour2027-01-28": "Stunky-Spotlight-Stunde",
   "super-mega-raid-day-january-30-2027": "Super-Mega-Raid-Tag",
   "choose-your-path-daydream-destinations-2027-01-26": "Wähle deinen Weg: Traumziele (26. Januar 2027)",
+  "go-pass-january-2027": "GO Pass: Januar",
   "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3": "Super-Liga: Mega-Edition, Ultra-Liga: Mega-Edition und Master-Liga: Mega-Edition | Traumziele",
   "shadow-palkia-in-shadow-raids-january-2027": "Schatten-Palkia bei Schatten-Raubzügen",
   "mega-steelix-in-mega-raids-january-2027": "Mega-Stahlos in Mega-Raubzügen",
@@ -1618,39 +1618,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "pokemonspotlighthour2026-12-17": {
-   "v": 4,
-   "sections": [
-    {
-     "id": "spawns",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Bergmite"
-       ],
-       "shiny": [
-        "Bergmite"
-       ],
-       "lead": "The following Pokémon will appear more frequently in the wild."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    }
-   ],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-19",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
   "clone-special-raid-day-2026": {
    "v": 4,
    "sections": [
@@ -3428,9 +3395,9 @@
    "movesNotes": [],
    "fetched": "2026-12-19",
    "bonusesDe": [
-    "Rainy Lure Modules activated during the event will last twice as long",
-    "GO Pass Deluxe: 2× XP for winning Raid Battles",
-    "2× XP for Nice Throws or better"
+    "Regen-Lockmodule, die während des Events aktiviert werden, halten doppelt so lange",
+    "GO-Pass Deluxe: 2× EP für den Sieg in Raid-Kämpfen",
+    "2× EP für „Gute Würfe“ oder besser"
    ],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -5153,7 +5120,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5194,7 +5161,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5235,7 +5202,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5282,6 +5249,9 @@
  },
  "codes": [],
  "translations": {
+  "Scopely reveals how Silvally’s Adventure Effect works": "Scopely zeigt, wie der Abenteuer-Effekt von Silvally funktioniert",
+  "Clone Special Raid Day 2026 (Armored Mewtwo from 2 to 5 PM)": "Spezial-Raid-Tag der Klone 2026 (Gepanzerter Mewtu von 14:00 bis 17:00 Uhr)",
+  "Gone Fishing Event: Wishiwashi and Shiny Tatsugiri Debut!": "Event „Ab zum Angeln“: Wishiwashi und Shiny-Tatsugiri feiern ihr Debüt!",
   "GO Pass January 2027: Reshiram and the Lucky Trinket Return!": "GO Pass Januar 2027: Reshiram und der Glücksbringer kehren zurück!",
   "Gigantamax Inteleon Special Max Battle Event (GMT+8 to GMT+14 Only)": "Spezial-Max-Kampf-Event mit Gigadynamax-Inteleon (nur GMT+8 bis GMT+14)",
   "Super Mega Froslass Raid Day": "Super-Mega-Frosdedus-Raid-Tag",
@@ -5309,7 +5279,6 @@
   "Niantic Spatial Turns Years of 3D Mapping Into Vega, an AI Model for Robotics and Defense": "Niantic Spatial verwandelt jahrelange Erfahrung in der 3D-Kartierung in Vega, ein KI-Modell für Robotik und Verteidigung",
   "LAIC 2026: My Experience": "LAIC 2026: Meine Erfahrung",
   "Alolan Golem Raid Guide": "Raid-Guide für Alola-Golem",
-  "Bergmite Spotlight Hour": "Spotlight-Stunde für Bergmickie",
   "Clone Special Raid Day": "Spezial-Raid-Tag der Klone",
   "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST": "Das Limit für Remote-Raids wird von Freitag, dem 18. Dezember, 2:00 Uhr, bis Sonntag, dem 20. Dezember 2026, 1:59 Uhr PST, auf 20 erhöht.",
   "Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. local time": "Erhalte bis zu sechs kostenlose Raid-Pässe, indem du von 00:00 Uhr bis 23:59 Uhr Ortszeit Arena-Fotoscheiben drehst.",
@@ -5413,6 +5382,9 @@
   "Goldeen, Remoraid, and Finneon Spotlight Hour": "Spotlight-Stunde mit Golking, Remoraid und Finneon",
   "Max Battle Day": "Max. Kampftag",
   "Gone Fishing": "Angelausflug",
+  "Rainy Lure Modules activated during the event will last twice as long": "Regen-Lockmodule, die während des Events aktiviert werden, halten doppelt so lange",
+  "GO Pass Deluxe: 2× XP for winning Raid Battles": "GO-Pass Deluxe: 2× EP für den Sieg in Raid-Kämpfen",
+  "2× XP for Nice Throws or better": "2× EP für „Gute Würfe“ oder besser",
   "Dynamax Trapinch during Max Monday": "Dynamax-Ninchta während des Max-Montags",
   "Master League: Mega Edition and Master League | Daydream Destinations": "Master League: Mega Edition und Master League | Traumziele",
   "Mega Mawile in Mega Raids": "Mega-Mawile in Mega-Raids",
@@ -5421,6 +5393,7 @@
   "Stunky Spotlight Hour": "Stunky-Spotlight-Stunde",
   "Super Mega Raid Day": "Super-Mega-Raid-Tag",
   "Choose Your Path: Daydream Destinations (January 26, 2027)": "Wähle deinen Weg: Traumziele (26. Januar 2027)",
+  "GO Pass: January": "GO Pass: Januar",
   "Shadow Palkia in Shadow Raids": "Schatten-Palkia bei Schatten-Raubzügen",
   "Mega Steelix in Mega Raids": "Mega-Stahlos in Mega-Raubzügen",
   "Reshiram in 5-star Raid Battles": "Reshiram in 5-Sterne-Raid-Kämpfen",
