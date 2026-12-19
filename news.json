@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:36:41Z",
+ "generated": "2026-12-19T22:20:13Z",
  "gbl": [
   {
    "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1121,6 +1121,18 @@
  ],
  "news": [
   {
+   "title": "TCG Pocket Legend of the Silver Ocean Emblem Event",
+   "titleDe": "TCG Pocket Legend of the Silver Ocean – Emblem-Event",
+   "link": "https://pokemongohub.net/post/tcg-pocket/tcg-pocket-legend-of-the-silver-ocean-emblem-event/",
+   "date": "Sat, 19 Dec 2026 18:58:36 +0000",
+   "categories": [
+    "Pokémon TCG Pocket",
+    "emblem event",
+    "legend of the silver ocean emblem event",
+    "legend of the silver ocean pokemon tcg pocket"
+   ]
+  },
+  {
    "title": "Scopely reveals how Silvally’s Adventure Effect works",
    "titleDe": "Scopely zeigt, wie der Abenteuer-Effekt von Silvally funktioniert",
    "link": "https://pokemongohub.net/post/news/pokemon-go-tour-alola-type-null-silvally-memory-shards/",
@@ -1524,18 +1536,6 @@
     "Latin American Internation Championships",
     "pvp",
     "trainer battles"
-   ]
-  },
-  {
-   "title": "Alolan Golem Raid Guide",
-   "titleDe": "Raid-Guide für Alola-Golem",
-   "link": "https://pokemongohub.net/post/guide/alolan-golem-raid-guide/",
-   "date": "Tue, 08 Dec 2026 02:23:03 +0000",
-   "categories": [
-    "Guides",
-    "alolan golem",
-    "alolan golem counters",
-    "alolan golem raid"
    ]
   }
  ],
@@ -5249,6 +5249,7 @@
  },
  "codes": [],
  "translations": {
+  "TCG Pocket Legend of the Silver Ocean Emblem Event": "TCG Pocket Legend of the Silver Ocean – Emblem-Event",
   "Scopely reveals how Silvally’s Adventure Effect works": "Scopely zeigt, wie der Abenteuer-Effekt von Silvally funktioniert",
   "Clone Special Raid Day 2026 (Armored Mewtwo from 2 to 5 PM)": "Spezial-Raid-Tag der Klone 2026 (Gepanzerter Mewtu von 14:00 bis 17:00 Uhr)",
   "Gone Fishing Event: Wishiwashi and Shiny Tatsugiri Debut!": "Event „Ab zum Angeln“: Wishiwashi und Shiny-Tatsugiri feiern ihr Debüt!",
@@ -5278,7 +5279,6 @@
   "Pokémon Sleep: Holiday 2026 Double Dream Shard Research & Snom Debut": "Pokémon Schlaf: Traumsplitter-Doppel-Forschung zu den Feiertagen 2026 & Debüt von Snom",
   "Niantic Spatial Turns Years of 3D Mapping Into Vega, an AI Model for Robotics and Defense": "Niantic Spatial verwandelt jahrelange Erfahrung in der 3D-Kartierung in Vega, ein KI-Modell für Robotik und Verteidigung",
   "LAIC 2026: My Experience": "LAIC 2026: Meine Erfahrung",
-  "Alolan Golem Raid Guide": "Raid-Guide für Alola-Golem",
   "Clone Special Raid Day": "Spezial-Raid-Tag der Klone",
   "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST": "Das Limit für Remote-Raids wird von Freitag, dem 18. Dezember, 2:00 Uhr, bis Sonntag, dem 20. Dezember 2026, 1:59 Uhr PST, auf 20 erhöht.",
   "Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. local time": "Erhalte bis zu sechs kostenlose Raid-Pässe, indem du von 00:00 Uhr bis 23:59 Uhr Ortszeit Arena-Fotoscheiben drehst.",
