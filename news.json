@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:44:46Z",
+ "generated": "2026-12-19T06:31:23Z",
  "gbl": [
   {
    "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -775,7 +775,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   {
    "post": "post94752",
@@ -786,7 +786,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   {
    "post": "post94553",
@@ -841,7 +841,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   {
    "post": "post108485",
@@ -2990,7 +2990,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3022,7 +3022,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3037,7 +3037,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3098,7 +3098,7 @@
     "* The one-hour Lure Module bonus and both trade bonuses run until 9:00 p.m. local time."
    ],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [
     "Erhöhte Spawns",
     "3x Sternenstaub fangen",
@@ -3133,7 +3133,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [
     "Sammle bis zu 1.600 Max-Partikel",
     "An allen Power-Spots finden Gigadynamax-Kämpfe statt",
@@ -3157,7 +3157,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3172,7 +3172,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3220,7 +3220,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3235,7 +3235,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3271,7 +3271,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3286,7 +3286,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3294,15 +3294,144 @@
   },
   "gone-fishing-2027": {
    "v": 4,
-   "sections": [],
-   "bonuses": [],
+   "sections": [
+    {
+     "id": "spawns",
+     "groups": [
+      {
+       "title": "Wild Encounters",
+       "pokemon": [
+        "Goldeen",
+        "Magikarp",
+        "Remoraid",
+        "Finneon"
+       ],
+       "shiny": [
+        "Goldeen",
+        "Magikarp",
+        "Remoraid",
+        "Finneon"
+       ],
+       "lead": "Look for these Pokémon and other event-themed encounters in the wild."
+      },
+      {
+       "title": "Rainy Lure Modules",
+       "pokemon": [
+        "Slowpoke",
+        "Shellder",
+        "Staryu",
+        "Magikarp",
+        "Gyarados",
+        "Lapras",
+        "Feraligatr",
+        "Sharpedo",
+        "Wailmer",
+        "Dewpider",
+        "Arrokuda"
+       ],
+       "shiny": [
+        "Slowpoke",
+        "Shellder",
+        "Staryu",
+        "Magikarp",
+        "Gyarados",
+        "Lapras",
+        "Feraligatr",
+        "Sharpedo",
+        "Wailmer",
+        "Dewpider"
+       ],
+       "lead": "Rainy Lure Modules will attract only these event-themed Pokémon during the event. If you’re very lucky, you may encounter a Shiny Gyarados or Shiny Wailord!"
+      },
+      {
+       "title": "January 22 at 10 am to January 25 at 8 pm local time",
+       "pokemon": [
+        "Starmie",
+        "Mantine",
+        "Wailord",
+        "Frillish",
+        "Frillish",
+        "Mareanie"
+       ],
+       "shiny": [
+        "Starmie",
+        "Mantine",
+        "Wailord",
+        "Frillish",
+        "Frillish",
+        "Mareanie"
+       ],
+       "lead": "Rainy Lure Modules can also attract these Pokémon:"
+      }
+     ],
+     "notes": [],
+     "notesDe": []
+    },
+    {
+     "id": "raids",
+     "groups": [
+      {
+       "title": "One-Star Raids",
+       "pokemon": [
+        "Tatsugiri (Curly)",
+        "Tatsugiri (Droopy)",
+        "Tatsugiri (Stretchy)"
+       ],
+       "shiny": [
+        "Tatsugiri (Curly)",
+        "Tatsugiri (Droopy)",
+        "Tatsugiri (Stretchy)"
+       ]
+      },
+      {
+       "title": "Three-Star Raids",
+       "pokemon": [
+        "Pyukumuku",
+        "Dondozo"
+       ],
+       "shiny": [
+        "Pyukumuku",
+        "Dondozo"
+       ]
+      }
+     ],
+     "notes": [],
+     "notesDe": []
+    },
+    {
+     "id": "shiny",
+     "groups": [
+      {
+       "title": "Shiny Tatsugiri Debut",
+       "pokemon": [
+        "Tatsugiri (Curly)",
+        "Tatsugiri (Droopy)",
+        "Tatsugiri (Stretchy)"
+       ],
+       "shiny": [],
+       "lead": "Shiny Tatsugiri becomes available in Pokémon GO for the first time, if you’re lucky!"
+      }
+     ],
+     "notes": [],
+     "notesDe": []
+    }
+   ],
+   "bonuses": [
+    "Rainy Lure Modules activated during the event will last twice as long",
+    "GO Pass Deluxe: 2× XP for winning Raid Battles",
+    "2× XP for Nice Throws or better"
+   ],
    "ticketBonuses": [],
    "moves": [],
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
-   "bonusesDe": [],
+   "fetched": "2026-12-19",
+   "bonusesDe": [
+    "Rainy Lure Modules activated during the event will last twice as long",
+    "GO Pass Deluxe: 2× XP for winning Raid Battles",
+    "2× XP for Nice Throws or better"
+   ],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
    "movesNotesDe": []
@@ -3316,7 +3445,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3364,7 +3493,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3417,7 +3546,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3432,7 +3561,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3464,7 +3593,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3479,7 +3608,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3494,7 +3623,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3524,7 +3653,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3572,7 +3701,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3619,7 +3748,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3634,7 +3763,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3649,7 +3778,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3987,7 +4116,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4105,7 +4234,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4446,7 +4575,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4467,7 +4596,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -4579,7 +4708,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4978,7 +5107,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-19",
    "bonusesDe": [
     "Bis zu 6 Sondertrades pro Tag",
     "1/2 Sterne-Kosten für Tausche",
