@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:39:19Z",
+ "generated": "2026-12-20T13:34:08Z",
  "gbl": [
   {
    "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1121,6 +1121,34 @@
  ],
  "news": [
   {
+   "title": "This Week in Pokémon GO: December 21–27, 2026",
+   "titleDe": "Diese Woche in Pokémon GO: 21.–27. Dezember 2026",
+   "link": "https://pokemongohub.net/post/event/this-week-in-pokemon-go-december-21-27-2026/",
+   "date": "Sun, 20 Dec 2026 11:01:16 +0000",
+   "categories": [
+    "Events",
+    "News",
+    "alolan sandshrew max monday",
+    "delibird spotlight hour",
+    "lugia raid hour",
+    "pokemon go this week",
+    "This Week in Pokémon GO"
+   ]
+  },
+  {
+   "title": "Dynamax Alolan Sandshrew Max Monday: Event Guide",
+   "titleDe": "Dynamax-Alola-Sandan Max-Montag: Event-Leitfaden",
+   "link": "https://pokemongohub.net/post/news/dynamax-alolan-sandshrew-max-monday-event-guide/",
+   "date": "Sun, 20 Dec 2026 10:02:02 +0000",
+   "categories": [
+    "News",
+    "alolan sandshrew",
+    "Counters",
+    "Dynamax",
+    "Event guide"
+   ]
+  },
+  {
    "title": "TCG Pocket Legend of the Silver Ocean Emblem Event",
    "titleDe": "TCG Pocket Legend of the Silver Ocean – Emblem-Event",
    "link": "https://pokemongohub.net/post/tcg-pocket/tcg-pocket-legend-of-the-silver-ocean-emblem-event/",
@@ -1510,32 +1538,6 @@
     "pokemon sleep frosmoth",
     "pokemon sleep snom",
     "snom"
-   ]
-  },
-  {
-   "title": "Niantic Spatial Turns Years of 3D Mapping Into Vega, an AI Model for Robotics and Defense",
-   "titleDe": "Niantic Spatial verwandelt jahrelange Erfahrung in der 3D-Kartierung in Vega, ein KI-Modell für Robotik und Verteidigung",
-   "link": "https://pokemongohub.net/post/news/niantic-spatial-turns-years-of-3d-mapping-into-vega-an-ai-model-for-robotics-and-defense/",
-   "date": "Wed, 09 Dec 2026 06:15:17 +0000",
-   "categories": [
-    "News",
-    "geospatial",
-    "niantic spatial"
-   ]
-  },
-  {
-   "title": "LAIC 2026: My Experience",
-   "titleDe": "LAIC 2026: Meine Erfahrung",
-   "link": "https://pokemongohub.net/post/story/laic-2026-my-experience/",
-   "date": "Tue, 08 Dec 2026 11:35:04 +0000",
-   "categories": [
-    "Story",
-    "Trainer Battles",
-    "Avrip",
-    "laic",
-    "Latin American Internation Championships",
-    "pvp",
-    "trainer battles"
    ]
   }
  ],
@@ -5161,7 +5163,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-19",
+   "fetched": "2026-12-20",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5202,7 +5204,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-19",
+   "fetched": "2026-12-20",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5249,6 +5251,8 @@
  },
  "codes": [],
  "translations": {
+  "This Week in Pokémon GO: December 21–27, 2026": "Diese Woche in Pokémon GO: 21.–27. Dezember 2026",
+  "Dynamax Alolan Sandshrew Max Monday: Event Guide": "Dynamax-Alola-Sandan Max-Montag: Event-Leitfaden",
   "TCG Pocket Legend of the Silver Ocean Emblem Event": "TCG Pocket Legend of the Silver Ocean – Emblem-Event",
   "Scopely reveals how Silvally’s Adventure Effect works": "Scopely zeigt, wie der Abenteuer-Effekt von Silvally funktioniert",
   "Clone Special Raid Day 2026 (Armored Mewtwo from 2 to 5 PM)": "Spezial-Raid-Tag der Klone 2026 (Gepanzerter Mewtu von 14:00 bis 17:00 Uhr)",
@@ -5277,8 +5281,6 @@
   "Starly Spotlight Hour (December 2026): Last Minute Guide": "Starly-Spotlight-Stunde (Dezember 2026): Last-Minute-Leitfaden",
   "8 Legendary Bosses Take Over Pokémon GO’s Five-Star Raids": "8 legendäre Bosse übernehmen die Fünf-Sterne-Raids von Pokémon GO",
   "Pokémon Sleep: Holiday 2026 Double Dream Shard Research & Snom Debut": "Pokémon Schlaf: Traumsplitter-Doppel-Forschung zu den Feiertagen 2026 & Debüt von Snom",
-  "Niantic Spatial Turns Years of 3D Mapping Into Vega, an AI Model for Robotics and Defense": "Niantic Spatial verwandelt jahrelange Erfahrung in der 3D-Kartierung in Vega, ein KI-Modell für Robotik und Verteidigung",
-  "LAIC 2026: My Experience": "LAIC 2026: Meine Erfahrung",
   "Clone Special Raid Day": "Spezial-Raid-Tag der Klone",
   "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST": "Das Limit für Remote-Raids wird von Freitag, dem 18. Dezember, 2:00 Uhr, bis Sonntag, dem 20. Dezember 2026, 1:59 Uhr PST, auf 20 erhöht.",
   "Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. local time": "Erhalte bis zu sechs kostenlose Raid-Pässe, indem du von 00:00 Uhr bis 23:59 Uhr Ortszeit Arena-Fotoscheiben drehst.",
