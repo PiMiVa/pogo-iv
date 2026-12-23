@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:58:45Z",
+ "generated": "2026-12-23T23:15:47Z",
  "gbl": [
   {
    "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1115,6 +1115,20 @@
  ],
  "news": [
   {
+   "title": "Is Ice Beam+ Mega Glalie Worth it for Pokémon GO PvE",
+   "titleDe": "Lohnt sich Eisstrahl+ Mega-Firnontor für Pokémon GO PvE?",
+   "link": "https://pokemongohub.net/post/meta/is-ice-beam-mega-glalie-worth-it-for-pokemon-go-pve/",
+   "date": "Wed, 23 Dec 2026 21:32:24 +0000",
+   "categories": [
+    "Meta",
+    "holiday event 2026",
+    "mega glalie",
+    "mega glalie ice beam+",
+    "mega glalie meta",
+    "mega glalie pve"
+   ]
+  },
+  {
    "title": "Delibird Spotlight Hour (December 2026): Last Minute Guide",
    "titleDe": "Delibird-Spotlight-Stunde (Dezember 2026): Last-Minute-Guide",
    "link": "https://pokemongohub.net/post/tips-and-tricks/delibird-spotlight-hour-december-2026-last-minute-guide/",
@@ -1516,20 +1530,6 @@
     "dynamax eevee max monday",
     "ho-oh raid hour",
     "This Week in Pokémon GO"
-   ]
-  },
-  {
-   "title": "Pokémon GO December 2026 Community Day PvE Tier List",
-   "titleDe": "Pokémon GO Community Day im Dezember 2026 PvE-Rangliste",
-   "link": "https://pokemongohub.net/post/meta/december-2026-community-day-pve-tier-list/",
-   "date": "Sat, 12 Dec 2026 05:00:39 +0000",
-   "categories": [
-    "Meta",
-    "community day moves",
-    "december 2026 community day",
-    "meta",
-    "PvE",
-    "tier list"
    ]
   }
  ],
@@ -5196,6 +5196,7 @@
  },
  "codes": [],
  "translations": {
+  "Is Ice Beam+ Mega Glalie Worth it for Pokémon GO PvE": "Lohnt sich Eisstrahl+ Mega-Firnontor für Pokémon GO PvE?",
   "Delibird Spotlight Hour (December 2026): Last Minute Guide": "Delibird-Spotlight-Stunde (Dezember 2026): Last-Minute-Guide",
   "PokéXciting! Manila 2027": "PokéXciting! Manila 2027",
   "Mega Glalie Raid Guide": "Raid-Leitfaden für Mega-Firnontor",
@@ -5225,7 +5226,6 @@
   "Pokémon GO January 2027 Events": "Pokémon GO – Events im Januar 2027",
   "Treecko Community Day Classic (January 2027)": "Treecko-Community-Day-Classic (Januar 2027)",
   "This Week in Pokémon GO: December 14–20, 2026 (Armored Mewtwo and Clone Pokémon Return!)": "Diese Woche in Pokémon GO: 14.–20. Dezember 2026 (Mewtu im Panzer und Klon-Pokémon kehren zurück!)",
-  "Pokémon GO December 2026 Community Day PvE Tier List": "Pokémon GO Community Day im Dezember 2026 PvE-Rangliste",
   "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations": "Ultra-Liga: Mega-Edition und Feiertags-Cup: Super-Liga-Edition | Traumziele",
   "Ho-Oh in 5-star Raid Battles": "Ho-Oh in 5-Sterne-Raids",
   "Mega Skarmory in Mega Raids": "Mega-Skarmory in Mega-Raubzügen",
