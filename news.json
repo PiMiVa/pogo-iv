@@ -1,12 +1,6 @@
 {
- "generated": "2026-12-23T10:29:20Z",
+ "generated": "2026-12-23T17:58:45Z",
  "gbl": [
-  {
-   "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-   "start": "2026-12-15T21:00:00.000Z",
-   "end": "2026-12-22T21:00:00.000Z",
-   "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/"
-  },
   {
    "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
    "start": "2026-12-22T21:00:00.000Z",
@@ -1540,8 +1534,6 @@
   }
  ],
  "events": {
-  "choose-your-path-daydream-destinations-2026-12-15": "Wähle deinen Weg: Traumziele (15. Dezember 2026)",
-  "max-mondays-2026-12-21": "Dynamax-Alola-Sandan am Max-Montag",
   "gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition": "Ultra-Liga: Mega-Edition und Feiertags-Cup: Super-Liga-Edition | Traumziele",
   "ho-oh-in-5-star-raid-battles-december-2026": "Ho-Oh in 5-Sterne-Raids",
   "mega-skarmory-in-mega-raids-december-2026": "Mega-Skarmory in Mega-Raubzügen",
@@ -1617,36 +1609,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "choose-your-path-daydream-destinations-2026-12-15": {
-   "v": 4,
-   "sections": [],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-23",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
-  "max-mondays-2026-12-21": {
-   "v": 4,
-   "sections": [],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-23",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
   "ho-oh-in-5-star-raid-battles-december-2026": {
    "v": 4,
    "sections": [
@@ -5185,7 +5147,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5264,8 +5226,6 @@
   "Treecko Community Day Classic (January 2027)": "Treecko-Community-Day-Classic (Januar 2027)",
   "This Week in Pokémon GO: December 14–20, 2026 (Armored Mewtwo and Clone Pokémon Return!)": "Diese Woche in Pokémon GO: 14.–20. Dezember 2026 (Mewtu im Panzer und Klon-Pokémon kehren zurück!)",
   "Pokémon GO December 2026 Community Day PvE Tier List": "Pokémon GO Community Day im Dezember 2026 PvE-Rangliste",
-  "Choose Your Path: Daydream Destinations (December 15, 2026)": "Wähle deinen Weg: Traumziele (15. Dezember 2026)",
-  "Dynamax Alolan Sandshrew during Max Monday": "Dynamax-Alola-Sandan am Max-Montag",
   "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations": "Ultra-Liga: Mega-Edition und Feiertags-Cup: Super-Liga-Edition | Traumziele",
   "Ho-Oh in 5-star Raid Battles": "Ho-Oh in 5-Sterne-Raids",
   "Mega Skarmory in Mega Raids": "Mega-Skarmory in Mega-Raubzügen",
