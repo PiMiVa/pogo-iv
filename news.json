@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T02:38:59Z",
+ "generated": "2026-12-23T10:29:20Z",
  "gbl": [
   {
    "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1121,6 +1121,47 @@
  ],
  "news": [
   {
+   "title": "Delibird Spotlight Hour (December 2026): Last Minute Guide",
+   "titleDe": "Delibird-Spotlight-Stunde (Dezember 2026): Last-Minute-Guide",
+   "link": "https://pokemongohub.net/post/tips-and-tricks/delibird-spotlight-hour-december-2026-last-minute-guide/",
+   "date": "Wed, 23 Dec 2026 09:47:20 +0000",
+   "categories": [
+    "Tips and Tricks",
+    "2x catch xp",
+    "december 2026 spotlight hour",
+    "december spotlight hour",
+    "delibird",
+    "delibird pve",
+    "delibird pvp",
+    "delibird spotlight hour",
+    "shiny delibird"
+   ]
+  },
+  {
+   "title": "PokéXciting! Manila 2027",
+   "titleDe": "PokéXciting! Manila 2027",
+   "link": "https://pokemongohub.net/post/event/pokexciting-manila-2026/",
+   "date": "Wed, 23 Dec 2026 08:19:47 +0000",
+   "categories": [
+    "Events",
+    "manila",
+    "pokexciting"
+   ]
+  },
+  {
+   "title": "Mega Glalie Raid Guide",
+   "titleDe": "Raid-Leitfaden für Mega-Firnontor",
+   "link": "https://pokemongohub.net/post/guide/mega-glalie-raid-guide/",
+   "date": "Wed, 23 Dec 2026 08:00:28 +0000",
+   "categories": [
+    "Guides",
+    "mega glalie",
+    "mega glalie counters",
+    "mega glalie raid",
+    "raid guide"
+   ]
+  },
+  {
    "title": "Pokémon GO Winter Holiday 2026 Event Guide",
    "titleDe": "Event-Leitfaden für die Winterfeiertage 2026 in Pokémon GO",
    "link": "https://pokemongohub.net/post/event/pokemon-go-winter-holiday-2026/",
@@ -1495,47 +1536,6 @@
     "meta",
     "PvE",
     "tier list"
-   ]
-  },
-  {
-   "title": "Pokémon GO December 2026 Community Day",
-   "titleDe": "Pokémon GO Community Day im Dezember 2026",
-   "link": "https://pokemongohub.net/post/event/pokemon-go-december-2026-community-day/",
-   "date": "Sat, 12 Dec 2026 05:00:06 +0000",
-   "categories": [
-    "Events",
-    "News",
-    "december 2026",
-    "december 2026 community day"
-   ]
-  },
-  {
-   "title": "Minior Showers: Geminids (December 2026)",
-   "titleDe": "Meteorschauer: Geminiden (Dezember 2026)",
-   "link": "https://pokemongohub.net/post/event/minior-showers-geminids-december-2026/",
-   "date": "Fri, 11 Dec 2026 08:35:09 +0000",
-   "categories": [
-    "Events",
-    "blue minior",
-    "geminid",
-    "geminids meteor shower",
-    "geminids minior shower",
-    "minior",
-    "minior shower",
-    "red minior",
-    "regional exclusive"
-   ]
-  },
-  {
-   "title": "Pokémon Sleep: Good Sleep Day (December 2026)",
-   "titleDe": "Pokémon Schlaf: Tag des guten Schlafs (Dezember 2026)",
-   "link": "https://pokemongohub.net/post/sleep/pokemon-sleep-good-sleep-day-december-2026/",
-   "date": "Fri, 11 Dec 2026 08:34:29 +0000",
-   "categories": [
-    "Pokémon Sleep",
-    "december 2026",
-    "good sleep day",
-    "pokemon sleep"
    ]
   }
  ],
@@ -2957,7 +2957,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3018,7 +3018,7 @@
     "* The one-hour Lure Module bonus and both trade bonuses run until 9:00 p.m. local time."
    ],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [
     "Erhöhte Spawns",
     "3x Sternenstaub fangen",
@@ -3053,7 +3053,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [
     "Sammle bis zu 1.600 Max-Partikel",
     "An allen Power-Spots finden Gigadynamax-Kämpfe statt",
@@ -3077,7 +3077,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3092,7 +3092,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3140,7 +3140,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3155,7 +3155,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3191,7 +3191,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3221,7 +3221,7 @@
     "**For these bonuses to apply, Trainers must first collect all Max Particles available in the Nearby menu."
    ],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [
     "Maximales Partikelsammellimit auf 1.600 erhöht",
     "An allen Power-Spots finden Gigadynamax-Kämpfe statt",
@@ -3376,7 +3376,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [
     "Regen-Lockmodule, die während des Events aktiviert werden, halten doppelt so lange",
     "GO-Pass Deluxe: 2× EP für den Sieg in Raid-Kämpfen",
@@ -3395,7 +3395,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3443,7 +3443,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3496,7 +3496,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3511,7 +3511,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3543,7 +3543,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3558,7 +3558,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3573,7 +3573,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3603,7 +3603,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3651,7 +3651,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3698,7 +3698,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3713,7 +3713,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3728,7 +3728,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -4066,7 +4066,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4184,7 +4184,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4525,7 +4525,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4546,7 +4546,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -4658,7 +4658,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -5057,7 +5057,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [
     "Bis zu 6 Sondertrades pro Tag",
     "1/2 Sterne-Kosten für Tausche",
@@ -5103,7 +5103,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5144,7 +5144,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-22",
+   "fetched": "2026-12-23",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5234,6 +5234,9 @@
  },
  "codes": [],
  "translations": {
+  "Delibird Spotlight Hour (December 2026): Last Minute Guide": "Delibird-Spotlight-Stunde (Dezember 2026): Last-Minute-Guide",
+  "PokéXciting! Manila 2027": "PokéXciting! Manila 2027",
+  "Mega Glalie Raid Guide": "Raid-Leitfaden für Mega-Firnontor",
   "Pokémon GO Winter Holiday 2026 Event Guide": "Event-Leitfaden für die Winterfeiertage 2026 in Pokémon GO",
   "Holiday Cup 2026 PvP Meta Analysis": "Meta-Analyse zum PvP im Holiday Cup 2026",
   "This Week in Pokémon GO: December 21–27, 2026": "Diese Woche in Pokémon GO: 21.–27. Dezember 2026",
@@ -5261,9 +5264,6 @@
   "Treecko Community Day Classic (January 2027)": "Treecko-Community-Day-Classic (Januar 2027)",
   "This Week in Pokémon GO: December 14–20, 2026 (Armored Mewtwo and Clone Pokémon Return!)": "Diese Woche in Pokémon GO: 14.–20. Dezember 2026 (Mewtu im Panzer und Klon-Pokémon kehren zurück!)",
   "Pokémon GO December 2026 Community Day PvE Tier List": "Pokémon GO Community Day im Dezember 2026 PvE-Rangliste",
-  "Pokémon GO December 2026 Community Day": "Pokémon GO Community Day im Dezember 2026",
-  "Minior Showers: Geminids (December 2026)": "Meteorschauer: Geminiden (Dezember 2026)",
-  "Pokémon Sleep: Good Sleep Day (December 2026)": "Pokémon Schlaf: Tag des guten Schlafs (Dezember 2026)",
   "Choose Your Path: Daydream Destinations (December 15, 2026)": "Wähle deinen Weg: Traumziele (15. Dezember 2026)",
   "Dynamax Alolan Sandshrew during Max Monday": "Dynamax-Alola-Sandan am Max-Montag",
   "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations": "Ultra-Liga: Mega-Edition und Feiertags-Cup: Super-Liga-Edition | Traumziele",
