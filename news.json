@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:58:07Z",
+ "generated": "2026-12-24T23:37:10Z",
  "gbl": [
   {
    "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1116,7 +1116,7 @@
  "news": [
   {
    "title": "Pokémon GO Holiday Gift Timed Research Tasks and Rewards",
-   "titleDe": null,
+   "titleDe": "Zeitlich begrenzte Forschungsaufgaben und Belohnungen für Weihnachtsgeschenke in Pokémon GO",
    "link": "https://pokemongohub.net/post/news/pokemon-go-holiday-gift-timed-research-2026/",
    "date": "Thu, 24 Dec 2026 18:05:11 +0000",
    "categories": [
@@ -1129,7 +1129,7 @@
   },
   {
    "title": "Pokémon News This Week: Global Challenge III, Dolly Noire, Replica Evolution Stones and More",
-   "titleDe": null,
+   "titleDe": "Pokémon-News dieser Woche: Globale Herausforderung III, Dolly Noire, Replika-Entwicklungssteine und mehr",
    "link": "https://pokemongohub.net/post/news/pokemon-news-this-week-global-challenge-iii-dolly-noire-replica-evolution-stones-and-more/",
    "date": "Thu, 24 Dec 2026 15:47:38 +0000",
    "categories": [
@@ -1146,7 +1146,7 @@
   },
   {
    "title": "How to Prepare for Chingling Hatch Day in Pokémon GO",
-   "titleDe": null,
+   "titleDe": "So bereitest du dich auf den Schlupftag von Kinoso in Pokémon GO vor",
    "link": "https://pokemongohub.net/post/guide/how-to-prepare-for-chingling-hatch-day-in-pokemon-go/",
    "date": "Thu, 24 Dec 2026 07:50:24 +0000",
    "categories": [
@@ -1530,8 +1530,6 @@
   }
  ],
  "events": {
-  "ho-oh-in-5-star-raid-battles-december-2026": "Ho-Oh in 5-Sterne-Raids",
-  "mega-skarmory-in-mega-raids-december-2026": "Mega-Skarmory in Mega-Raubzügen",
   "raidhour20261223": "Lugia-Raid-Stunde",
   "pokemonspotlighthour2026-12-24": "Delibird-Spotlight-Stunde",
   "chingling-hatch-day-2026": "Chinglings Schlüpftag",
@@ -1604,103 +1602,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "ho-oh-in-5-star-raid-battles-december-2026": {
-   "v": 4,
-   "sections": [
-    {
-     "id": "raids",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Ho-Oh"
-       ],
-       "shiny": [
-        "Ho-Oh"
-       ],
-       "lead": "Ho-Oh will be in five-star raid battles."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    },
-    {
-     "id": "shiny",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Ho-Oh"
-       ],
-       "shiny": [],
-       "lead": "If you’re lucky, you may encounter a Shiny Ho-Oh."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    }
-   ],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-24",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
-  "mega-skarmory-in-mega-raids-december-2026": {
-   "v": 4,
-   "sections": [
-    {
-     "id": "raids",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Mega Skarmory"
-       ],
-       "shiny": [
-        "Mega Skarmory"
-       ],
-       "lead": "Mega Skarmory will be in Mega Raids."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    },
-    {
-     "id": "shiny",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Skarmory",
-        "Mega Skarmory"
-       ],
-       "shiny": [],
-       "lead": "If you’re lucky, you may encounter Shiny Skarmory."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    }
-   ],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-24",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
   "raidhour20261223": {
    "v": 4,
    "sections": [],
@@ -5191,6 +5092,9 @@
  },
  "codes": [],
  "translations": {
+  "Pokémon GO Holiday Gift Timed Research Tasks and Rewards": "Zeitlich begrenzte Forschungsaufgaben und Belohnungen für Weihnachtsgeschenke in Pokémon GO",
+  "Pokémon News This Week: Global Challenge III, Dolly Noire, Replica Evolution Stones and More": "Pokémon-News dieser Woche: Globale Herausforderung III, Dolly Noire, Replika-Entwicklungssteine und mehr",
+  "How to Prepare for Chingling Hatch Day in Pokémon GO": "So bereitest du dich auf den Schlupftag von Kinoso in Pokémon GO vor",
   "Delibird Spotlight Hour": "Delibird-Spotlight-Stunde",
   "Is Ice Beam+ Mega Glalie Worth it for Pokémon GO PvE": "Lohnt sich Eisstrahl+ Mega-Firnontor für Pokémon GO PvE?",
   "PokéXciting! Manila 2027": "PokéXciting! Manila 2027",
@@ -5218,8 +5122,6 @@
   "Winter Marathon: Warming Up": "Wintermarathon: Aufwärmen",
   "Charcadet Community Day (January 2027)": "Community Day für Charcadet (Januar 2027)",
   "Daydream Destinations: Choose Your Path Timed Research": "Tagtraum-Reiseziele: Wähle deinen Weg – Zeitlich begrenzte Forschung",
-  "Ho-Oh in 5-star Raid Battles": "Ho-Oh in 5-Sterne-Raids",
-  "Mega Skarmory in Mega Raids": "Mega-Skarmory in Mega-Raubzügen",
   "Lugia Raid Hour": "Lugia-Raid-Stunde",
   "Chingling Hatch Day": "Chinglings Schlüpftag",
   "2× Candy from hatching Eggs*": "2× Süßigkeiten aus dem Ausbrüten von Eiern*",
