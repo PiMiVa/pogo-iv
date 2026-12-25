@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T06:31:47Z",
+ "generated": "2026-12-25T14:55:17Z",
  "gbl": [
   {
    "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1115,6 +1115,15 @@
  ],
  "news": [
   {
+   "title": "Pokémon GO Introduces New Privacy Setting to Hide Catch Locations",
+   "titleDe": "Pokémon GO führt neue Datenschutzeinstellung ein, um Fangorte zu verbergen",
+   "link": "https://pokemongohub.net/post/news/pokemon-go-introduces-new-privacy-setting-to-hide-catch-locations/",
+   "date": "Fri, 25 Dec 2026 08:46:06 +0000",
+   "categories": [
+    "News"
+   ]
+  },
+  {
    "title": "Pokémon GO Holiday Gift Timed Research Tasks and Rewards",
    "titleDe": "Zeitlich begrenzte Forschungsaufgaben und Belohnungen für Weihnachtsgeschenke in Pokémon GO",
    "link": "https://pokemongohub.net/post/news/pokemon-go-holiday-gift-timed-research-2026/",
@@ -1514,18 +1523,6 @@
     "Events",
     "News",
     "Charcadet community day"
-   ]
-  },
-  {
-   "title": "Daydream Destinations: Choose Your Path Timed Research",
-   "titleDe": "Tagtraum-Reiseziele: Wähle deinen Weg – Zeitlich begrenzte Forschung",
-   "link": "https://pokemongohub.net/post/research/daydream-destinations-choose-your-path-timed-research/",
-   "date": "Tue, 15 Dec 2026 08:00:40 +0000",
-   "categories": [
-    "News",
-    "Research",
-    "choose your path",
-    "daydream destinations"
    ]
   }
  ],
@@ -2950,7 +2947,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2998,7 +2995,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3013,7 +3010,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3049,7 +3046,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3079,7 +3076,7 @@
     "**For these bonuses to apply, Trainers must first collect all Max Particles available in the Nearby menu."
    ],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [
     "Maximales Partikelsammellimit auf 1.600 erhöht",
     "An allen Power-Spots finden Gigadynamax-Kämpfe statt",
@@ -3234,7 +3231,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [
     "Regen-Lockmodule, die während des Events aktiviert werden, halten doppelt so lange",
     "GO-Pass Deluxe: 2× EP für den Sieg in Raid-Kämpfen",
@@ -3253,7 +3250,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3301,7 +3298,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3354,7 +3351,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3369,7 +3366,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3401,7 +3398,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3416,7 +3413,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3431,7 +3428,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3461,7 +3458,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3509,7 +3506,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3556,7 +3553,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3571,7 +3568,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3586,7 +3583,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3924,7 +3921,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4042,7 +4039,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4383,7 +4380,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4404,7 +4401,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -4516,7 +4513,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4915,7 +4912,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [
     "Bis zu 6 Sondertrades pro Tag",
     "1/2 Sterne-Kosten für Tausche",
@@ -4961,7 +4958,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5002,7 +4999,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5043,7 +5040,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5092,6 +5089,7 @@
  },
  "codes": [],
  "translations": {
+  "Pokémon GO Introduces New Privacy Setting to Hide Catch Locations": "Pokémon GO führt neue Datenschutzeinstellung ein, um Fangorte zu verbergen",
   "Pokémon GO Holiday Gift Timed Research Tasks and Rewards": "Zeitlich begrenzte Forschungsaufgaben und Belohnungen für Weihnachtsgeschenke in Pokémon GO",
   "Pokémon News This Week: Global Challenge III, Dolly Noire, Replica Evolution Stones and More": "Pokémon-News dieser Woche: Globale Herausforderung III, Dolly Noire, Replika-Entwicklungssteine und mehr",
   "How to Prepare for Chingling Hatch Day in Pokémon GO": "So bereitest du dich auf den Schlupftag von Kinoso in Pokémon GO vor",
@@ -5121,7 +5119,6 @@
   "TCG Pocket Legend of the Silver Ocean: All Themed Collection and Secret Missions": "TCG Pocket Legend of the Silver Ocean: Alle Themenkollektionen und Geheimmissionen",
   "Winter Marathon: Warming Up": "Wintermarathon: Aufwärmen",
   "Charcadet Community Day (January 2027)": "Community Day für Charcadet (Januar 2027)",
-  "Daydream Destinations: Choose Your Path Timed Research": "Tagtraum-Reiseziele: Wähle deinen Weg – Zeitlich begrenzte Forschung",
   "Lugia Raid Hour": "Lugia-Raid-Stunde",
   "Chingling Hatch Day": "Chinglings Schlüpftag",
   "2× Candy from hatching Eggs*": "2× Süßigkeiten aus dem Ausbrüten von Eiern*",
