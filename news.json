@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T19:29:40Z",
+ "generated": "2026-12-26T23:47:33Z",
  "gbl": [
   {
    "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1115,6 +1115,18 @@
  ],
  "news": [
   {
+   "title": "Pokémon Sleep: New Moon Day (January 2027)",
+   "titleDe": "Pokémon Schlaf: Tag des Neumonds (Januar 2027)",
+   "link": "https://pokemongohub.net/post/sleep/pokemon-sleep-new-moon-day-january-2027/",
+   "date": "Sat, 26 Dec 2026 21:23:27 +0000",
+   "categories": [
+    "Pokémon Sleep",
+    "january 2027",
+    "new moon day",
+    "pokemon sleep"
+   ]
+  },
+  {
    "title": "Pokémon GO Chingling Hatch Day (December 2026)",
    "titleDe": "Pokémon GO – Schlupftag von Kramurx (Dezember 2026)",
    "link": "https://pokemongohub.net/post/event/pokemon-go-chingling-hatch-day-december-2026/",
@@ -1509,22 +1521,6 @@
     "legend of the silver ocean pokemon tcg pocket",
     "legend of the silver ocean themed collection and secret missions",
     "themed collection and secret missions"
-   ]
-  },
-  {
-   "title": "Winter Marathon: Warming Up",
-   "titleDe": "Wintermarathon: Aufwärmen",
-   "link": "https://pokemongohub.net/post/event/winter-marathon-warming-up/",
-   "date": "Tue, 15 Dec 2026 21:43:28 +0000",
-   "categories": [
-    "Events",
-    "marathon pikachu",
-    "shiny clobbopus",
-    "shiny grapploct",
-    "visor pikachu",
-    "warming up",
-    "winter marathon",
-    "winter marathon warming up"
    ]
   }
  ],
@@ -5075,6 +5071,7 @@
  },
  "codes": [],
  "translations": {
+  "Pokémon Sleep: New Moon Day (January 2027)": "Pokémon Schlaf: Tag des Neumonds (Januar 2027)",
   "Pokémon GO Chingling Hatch Day (December 2026)": "Pokémon GO – Schlupftag von Kramurx (Dezember 2026)",
   "Pokémon GO Introduces New Privacy Setting to Hide Catch Locations": "Pokémon GO führt neue Datenschutzeinstellung ein, um Fangorte zu verbergen",
   "Pokémon GO Holiday Gift Timed Research Tasks and Rewards": "Zeitlich begrenzte Forschungsaufgaben und Belohnungen für Weihnachtsgeschenke in Pokémon GO",
@@ -5104,7 +5101,6 @@
   "Bergmite Spotlight Hour: Last Minute Guide (December 2026)": "Bergmite-Spotlight-Stunde: Last-Minute-Leitfaden (Dezember 2026)",
   "Pokémon Sleep: New Year 2027 Event": "Pokémon Schlaf: Neujahrs-Event 2027",
   "TCG Pocket Legend of the Silver Ocean: All Themed Collection and Secret Missions": "TCG Pocket Legend of the Silver Ocean: Alle Themenkollektionen und Geheimmissionen",
-  "Winter Marathon: Warming Up": "Wintermarathon: Aufwärmen",
   "Chingling Hatch Day": "Chinglings Schlüpftag",
   "2× Candy from hatching Eggs*": "2× Süßigkeiten aus dem Ausbrüten von Eiern*",
   "1/2 Egg Hatch Distance*": "1/2 Ei-Ausbrütungsdistanz*",
@@ -5156,6 +5152,7 @@
   "Increased chance to get Rare Candy XL from Raid Battles": "Erhöhte Chance, seltene Süßigkeiten XL in Raid-Kämpfen zu erhalten",
   "An additional 5,000 XP from Super Mega Raids": "Zusätzliche 5.000 EP aus Super-Mega-Raids",
   "An additional 5,000 Stardust from Super Mega Raids": "Zusätzliche 5.000 Sternenstaub aus Super-Mega-Raids",
+  "Winter Marathon: Warming Up": "Wintermarathon: Aufwärmen",
   "Boosted Shiny odds for Machop and Scraggy": "Erhöhte Chancen auf Schillernde Machokos und Strenglings",
   "2× XP for spinning PokéStops with the free GO Pass": "2× EP für das Drehen von PokéStops mit dem kostenlosen GO Pass",
   "3× XP for spinning PokéStops with GO Pass Deluxe": "3× EP für das Drehen von PokéStops mit dem GO Pass Deluxe",
