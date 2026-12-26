@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T07:31:49Z",
+ "generated": "2026-12-26T15:00:27Z",
  "gbl": [
   {
    "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -527,7 +527,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post157691",
@@ -538,7 +538,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post156634",
@@ -549,7 +549,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post156623",
@@ -560,7 +560,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post122967",
@@ -604,7 +604,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post140593",
@@ -615,7 +615,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post154369",
@@ -626,7 +626,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post97854",
@@ -692,7 +692,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post97888",
@@ -714,7 +714,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post143236",
@@ -725,7 +725,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post143245",
@@ -758,7 +758,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post95148",
@@ -835,7 +835,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post108485",
@@ -1116,7 +1116,7 @@
  "news": [
   {
    "title": "Pokémon GO Chingling Hatch Day (December 2026)",
-   "titleDe": null,
+   "titleDe": "Pokémon GO – Schlupftag von Kramurx (Dezember 2026)",
    "link": "https://pokemongohub.net/post/event/pokemon-go-chingling-hatch-day-december-2026/",
    "date": "Sat, 26 Dec 2026 07:00:52 +0000",
    "categories": [
@@ -2981,7 +2981,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2996,7 +2996,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3032,7 +3032,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3062,7 +3062,7 @@
     "**For these bonuses to apply, Trainers must first collect all Max Particles available in the Nearby menu."
    ],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Maximales Partikelsammellimit auf 1.600 erhöht",
     "An allen Power-Spots finden Gigadynamax-Kämpfe statt",
@@ -3217,7 +3217,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Regen-Lockmodule, die während des Events aktiviert werden, halten doppelt so lange",
     "GO-Pass Deluxe: 2× EP für den Sieg in Raid-Kämpfen",
@@ -3236,7 +3236,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3284,7 +3284,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3337,7 +3337,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3352,7 +3352,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3384,7 +3384,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3399,7 +3399,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3414,7 +3414,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3444,7 +3444,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3492,7 +3492,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3539,7 +3539,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3554,7 +3554,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3569,7 +3569,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3907,7 +3907,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4025,7 +4025,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4366,7 +4366,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4387,7 +4387,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -4499,7 +4499,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4898,7 +4898,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Bis zu 6 Sondertrades pro Tag",
     "1/2 Sterne-Kosten für Tausche",
@@ -4944,7 +4944,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4985,7 +4985,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5026,7 +5026,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -5075,6 +5075,7 @@
  },
  "codes": [],
  "translations": {
+  "Pokémon GO Chingling Hatch Day (December 2026)": "Pokémon GO – Schlupftag von Kramurx (Dezember 2026)",
   "Pokémon GO Introduces New Privacy Setting to Hide Catch Locations": "Pokémon GO führt neue Datenschutzeinstellung ein, um Fangorte zu verbergen",
   "Pokémon GO Holiday Gift Timed Research Tasks and Rewards": "Zeitlich begrenzte Forschungsaufgaben und Belohnungen für Weihnachtsgeschenke in Pokémon GO",
   "Pokémon News This Week: Global Challenge III, Dolly Noire, Replica Evolution Stones and More": "Pokémon-News dieser Woche: Globale Herausforderung III, Dolly Noire, Replika-Entwicklungssteine und mehr",
