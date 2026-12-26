@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T20:40:31Z",
+ "generated": "2026-12-26T07:31:49Z",
  "gbl": [
   {
    "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -68,6 +68,17 @@
  ],
  "maxHp": [
   {
+   "post": "post159691",
+   "name": "コイキング",
+   "dex": 129,
+   "giga": false,
+   "hp": null,
+   "guess": false,
+   "tier": 1,
+   "cpm": null,
+   "checked": "2026-12-26"
+  },
+  {
    "post": "post167994",
    "name": "ヒドイデ",
    "dex": 747,
@@ -76,7 +87,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post167989",
@@ -87,7 +98,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post121223",
@@ -98,7 +109,7 @@
    "guess": true,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post129705",
@@ -109,7 +120,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post157682",
@@ -131,7 +142,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post99777",
@@ -142,7 +153,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post165065",
@@ -153,7 +164,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post126084",
@@ -164,7 +175,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post108493",
@@ -175,7 +186,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post127554",
@@ -186,7 +197,7 @@
    "guess": false,
    "tier": 4,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post98649",
@@ -197,7 +208,7 @@
    "guess": false,
    "tier": 4,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post162600",
@@ -208,7 +219,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post162591",
@@ -219,7 +230,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post164351",
@@ -230,7 +241,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post117799",
@@ -241,7 +252,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post117790",
@@ -252,7 +263,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post164744",
@@ -263,7 +274,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post154396",
@@ -274,7 +285,7 @@
    "guess": false,
    "tier": 5,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post99801",
@@ -285,7 +296,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post129299",
@@ -296,7 +307,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post98056",
@@ -307,7 +318,7 @@
    "guess": false,
    "tier": 6,
    "cpm": 0.85,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post114652",
@@ -318,7 +329,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post163995",
@@ -329,7 +340,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post164171",
@@ -340,7 +351,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post164161",
@@ -351,7 +362,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post161825",
@@ -362,7 +373,7 @@
    "guess": false,
    "tier": 2,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post114663",
@@ -373,7 +384,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post117491",
@@ -384,7 +395,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post117754",
@@ -395,7 +406,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post129691",
@@ -406,7 +417,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post163007",
@@ -417,7 +428,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post105173",
@@ -428,7 +439,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post96276",
@@ -439,7 +450,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post105319",
@@ -450,7 +461,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post105325",
@@ -461,7 +472,7 @@
    "guess": false,
    "tier": null,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post161531",
@@ -472,7 +483,7 @@
    "guess": false,
    "tier": 1,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post159705",
@@ -483,7 +494,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post159676",
@@ -494,18 +505,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-25"
-  },
-  {
-   "post": "post159691",
-   "name": "コイキング",
-   "dex": 129,
-   "giga": false,
-   "hp": null,
-   "guess": false,
-   "tier": 1,
-   "cpm": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "post": "post95581",
@@ -516,7 +516,7 @@
    "guess": false,
    "tier": 3,
    "cpm": null,
-   "checked": "2026-12-18"
+   "checked": "2026-12-26"
   },
   {
    "post": "post117445",
@@ -1115,6 +1115,19 @@
  ],
  "news": [
   {
+   "title": "Pokémon GO Chingling Hatch Day (December 2026)",
+   "titleDe": null,
+   "link": "https://pokemongohub.net/post/event/pokemon-go-chingling-hatch-day-december-2026/",
+   "date": "Sat, 26 Dec 2026 07:00:52 +0000",
+   "categories": [
+    "Events",
+    "chimecho",
+    "chingling",
+    "chingling hatch day",
+    "shiny chingling"
+   ]
+  },
+  {
    "title": "Pokémon GO Introduces New Privacy Setting to Hide Catch Locations",
    "titleDe": "Pokémon GO führt neue Datenschutzeinstellung ein, um Fangorte zu verbergen",
    "link": "https://pokemongohub.net/post/news/pokemon-go-introduces-new-privacy-setting-to-hide-catch-locations/",
@@ -1513,21 +1526,9 @@
     "winter marathon",
     "winter marathon warming up"
    ]
-  },
-  {
-   "title": "Charcadet Community Day (January 2027)",
-   "titleDe": "Community Day für Charcadet (Januar 2027)",
-   "link": "https://pokemongohub.net/post/event/charcadet-community-day-january-2027/",
-   "date": "Tue, 15 Dec 2026 18:02:46 +0000",
-   "categories": [
-    "Events",
-    "News",
-    "Charcadet community day"
-   ]
   }
  ],
  "events": {
-  "raidhour20261223": "Lugia-Raid-Stunde",
   "pokemonspotlighthour2026-12-24": "Delibird-Spotlight-Stunde",
   "chingling-hatch-day-2026": "Chinglings Schlüpftag",
   "winter-holiday-2026": "Winterrurlaub",
@@ -1599,21 +1600,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "raidhour20261223": {
-   "v": 4,
-   "sections": [],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-25",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
   "pokemonspotlighthour2026-12-24": {
    "v": 4,
    "sections": [
@@ -1641,7 +1627,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -1682,7 +1668,7 @@
     "*This bonus does not stack with bonuses from other Pokémon GO events or GO Passes."
    ],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "2× Süßigkeiten aus dem Ausbrüten von Eiern*",
     "1/2 Ei-Ausbrütungsdistanz*",
@@ -1819,7 +1805,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Halbe Entfernung zum Ausbrüten von Eiern, wenn Eier während des Events in einen Inkubator gelegt werden",
     "GO Pass Deluxe: 2× Sternenstaub aus dem Öffnen von Geschenken",
@@ -1839,7 +1825,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -1854,7 +1840,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -1902,7 +1888,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -1951,7 +1937,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -1966,7 +1952,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2001,7 +1987,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2040,7 +2026,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2098,7 +2084,7 @@
     "** The one-hour Lure Module bonus runs from 2:00 p.m. to 9:00 p.m. local time."
    ],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Erhöhte Spawns",
     "3x Fang-EP",
@@ -2121,7 +2107,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2272,7 +2258,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Erhöhte Chance, Shiny-Abra zu begegnen",
     "Schillerndes Venuflia",
@@ -2291,7 +2277,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2337,7 +2323,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2386,7 +2372,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2440,7 +2426,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2455,7 +2441,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2487,7 +2473,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2544,7 +2530,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Das Limit für Fern-Raids wird von Freitag, dem 8. Januar, 16:00 Uhr PST, bis Samstag, dem 9. Januar 2027, 20:00 Uhr PST, auf 20 erhöht.",
     "Erhalte bis zu sechs kostenlose Raid-Pässe, indem du Gym-Fotodisks drehst",
@@ -2681,7 +2667,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Erhöhte Chancen auf Schillernde Machokos und Strenglings",
     "2× EP für das Drehen von PokéStops mit dem kostenlosen GO Pass",
@@ -2702,7 +2688,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2750,7 +2736,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2765,7 +2751,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2797,7 +2783,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2812,7 +2798,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2873,7 +2859,7 @@
     "* The one-hour Lure Module bonus and both trade bonuses run until 9:00 p.m. local time."
    ],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Erhöhte Spawns",
     "3x Sternenstaub fangen",
@@ -2908,7 +2894,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [
     "Sammle bis zu 1.600 Max-Partikel",
     "An allen Power-Spots finden Gigadynamax-Kämpfe statt",
@@ -2932,7 +2918,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -2947,7 +2933,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -5118,8 +5104,6 @@
   "Pokémon Sleep: New Year 2027 Event": "Pokémon Schlaf: Neujahrs-Event 2027",
   "TCG Pocket Legend of the Silver Ocean: All Themed Collection and Secret Missions": "TCG Pocket Legend of the Silver Ocean: Alle Themenkollektionen und Geheimmissionen",
   "Winter Marathon: Warming Up": "Wintermarathon: Aufwärmen",
-  "Charcadet Community Day (January 2027)": "Community Day für Charcadet (Januar 2027)",
-  "Lugia Raid Hour": "Lugia-Raid-Stunde",
   "Chingling Hatch Day": "Chinglings Schlüpftag",
   "2× Candy from hatching Eggs*": "2× Süßigkeiten aus dem Ausbrüten von Eiern*",
   "1/2 Egg Hatch Distance*": "1/2 Ei-Ausbrütungsdistanz*",
