@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:40:18Z",
+ "generated": "2026-12-27T18:57:56Z",
  "gbl": [
   {
    "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1530,7 +1530,6 @@
   }
  ],
  "events": {
-  "pokemonspotlighthour2026-12-24": "Delibird-Spotlight-Stunde",
   "chingling-hatch-day-2026": "Chinglings Schlüpftag",
   "winter-holiday-2026": "Winterrurlaub",
   "holiday-gift-timed-research": "Zeitlich begrenzte Forschung zu Weihnachtsgeschenken",
@@ -1601,39 +1600,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "pokemonspotlighthour2026-12-24": {
-   "v": 4,
-   "sections": [
-    {
-     "id": "spawns",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Delibird"
-       ],
-       "shiny": [
-        "Delibird"
-       ],
-       "lead": "The following Pokémon will appear more frequently in the wild."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    }
-   ],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-27",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
   "chingling-hatch-day-2026": {
    "v": 4,
    "sections": [
