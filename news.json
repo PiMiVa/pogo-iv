@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T11:56:04Z",
+ "generated": "2026-12-28T22:44:31Z",
  "gbl": [
   {
    "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1115,6 +1115,20 @@
  ],
  "news": [
   {
+   "title": "Dynamax Magikarp Max Monday: Event Guide",
+   "titleDe": null,
+   "link": "https://pokemongohub.net/post/news/dynamax-magikarp-max-monday-event-guide/",
+   "date": "Mon, 28 Dec 2026 08:21:39 +0000",
+   "categories": [
+    "News",
+    "battle guide",
+    "Counters",
+    "Dynamax",
+    "Event guide",
+    "magikarp"
+   ]
+  },
+  {
    "title": "This Week in Pokémon GO: 28 December – 3 January, 2027",
    "titleDe": "Diese Woche in Pokémon GO: 28. Dezember – 3. Januar 2027",
    "link": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-28-december-3-january-2027/",
@@ -1515,22 +1529,9 @@
     "december spotlight hour",
     "shiny bermite"
    ]
-  },
-  {
-   "title": "Pokémon Sleep: New Year 2027 Event",
-   "titleDe": "Pokémon Schlaf: Neujahrs-Event 2027",
-   "link": "https://pokemongohub.net/post/sleep/pokemon-sleep-new-year-2027-event/",
-   "date": "Wed, 16 Dec 2026 09:09:57 +0000",
-   "categories": [
-    "Pokémon Sleep",
-    "new year 2027",
-    "pokemon sleep",
-    "pokemon sleep new year 2027"
-   ]
   }
  ],
  "events": {
-  "chingling-hatch-day-2026": "Chinglings Schlüpftag",
   "winter-holiday-2026": "Winterrurlaub",
   "holiday-gift-timed-research": "Zeitlich begrenzte Forschung zu Weihnachtsgeschenken",
   "max-mondays-2026-12-28": "Dynamax-Karpador am Max-Montag",
@@ -1600,56 +1601,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "chingling-hatch-day-2026": {
-   "v": 4,
-   "sections": [
-    {
-     "id": "shiny",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Chingling",
-        "Chimecho"
-       ],
-       "shiny": [],
-       "lead": "Shiny Chingling has an increased hatch chance during the event. Its evolution is shown below as well."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    }
-   ],
-   "bonuses": [
-    "2× Candy from hatching Eggs*",
-    "1/2 Egg Hatch Distance*",
-    "Increased chance of hatching Shiny Chingling",
-    "Increased chance of receiving 2 km Eggs from spinning PokéStops",
-    "1/4 Egg Hatch Distance*"
-   ],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [
-    "*These bonuses do not stack with bonuses from other Pokémon GO events or GO Passes.",
-    "*This bonus does not stack with bonuses from other Pokémon GO events or GO Passes."
-   ],
-   "movesNotes": [],
-   "fetched": "2026-12-28",
-   "bonusesDe": [
-    "2× Süßigkeiten aus dem Ausbrüten von Eiern*",
-    "1/2 Ei-Ausbrütungsdistanz*",
-    "Erhöhte Chance, ein Schillerndes Chingling auszubrüten",
-    "Erhöhte Chance, 2-km-Eier durch das Drehen von PokéStops zu erhalten",
-    "1/4 Ei-Ausbrütungsstrecke*"
-   ],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [
-    "*Diese Boni können nicht mit Boni aus anderen Pokémon-GO-Events oder GO-Passen kombiniert werden.",
-    "*Dieser Bonus kann nicht mit Boni aus anderen Pokémon-GO-Events oder GO-Passen kombiniert werden."
-   ],
-   "movesNotesDe": []
-  },
   "winter-holiday-2026": {
    "v": 4,
    "sections": [
@@ -5067,15 +5018,6 @@
   "Pokémon News This Week: Shiny Yveltal, Bear Walker Skateboards, Mystery Gifts, Plushies and More": "Pokémon-News dieser Woche: Shiny Yveltal, Bear Walker Skateboards, Geheimnisvolle Geschenke, Plüschtiere und mehr",
   "EA’s CEO Takes Charge of Pokémon GO’s Parent Group as Scopely and EA Unite": "Der CEO von EA übernimmt die Leitung der Muttergesellschaft von Pokémon GO, nachdem Scopely und EA fusioniert haben",
   "Bergmite Spotlight Hour: Last Minute Guide (December 2026)": "Bergmite-Spotlight-Stunde: Last-Minute-Leitfaden (Dezember 2026)",
-  "Pokémon Sleep: New Year 2027 Event": "Pokémon Schlaf: Neujahrs-Event 2027",
-  "Chingling Hatch Day": "Chinglings Schlüpftag",
-  "2× Candy from hatching Eggs*": "2× Süßigkeiten aus dem Ausbrüten von Eiern*",
-  "1/2 Egg Hatch Distance*": "1/2 Ei-Ausbrütungsdistanz*",
-  "Increased chance of hatching Shiny Chingling": "Erhöhte Chance, ein Schillerndes Chingling auszubrüten",
-  "Increased chance of receiving 2 km Eggs from spinning PokéStops": "Erhöhte Chance, 2-km-Eier durch das Drehen von PokéStops zu erhalten",
-  "1/4 Egg Hatch Distance*": "1/4 Ei-Ausbrütungsstrecke*",
-  "*These bonuses do not stack with bonuses from other Pokémon GO events or GO Passes.": "*Diese Boni können nicht mit Boni aus anderen Pokémon-GO-Events oder GO-Passen kombiniert werden.",
-  "*This bonus does not stack with bonuses from other Pokémon GO events or GO Passes.": "*Dieser Bonus kann nicht mit Boni aus anderen Pokémon-GO-Events oder GO-Passen kombiniert werden.",
   "Winter Holiday 2026": "Winterrurlaub",
   "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event": "Halbe Entfernung zum Ausbrüten von Eiern, wenn Eier während des Events in einen Inkubator gelegt werden",
   "GO Pass Deluxe: 2× Stardust from opening Gifts": "GO Pass Deluxe: 2× Sternenstaub aus dem Öffnen von Geschenken",
