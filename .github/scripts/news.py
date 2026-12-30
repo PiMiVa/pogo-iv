@@ -336,6 +336,41 @@ def gbl(events, old_list):
     return sorted(weeks.values(), key=lambda w: w["start"])
 
 
+KNOWN_ISSUES = "https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/866/"
+KEEP_BLOCKED = 14  # so viele Tage gilt die letzte Liste weiter, wenn die Hilfeseite nicht lesbar ist
+BLOCKED = re.compile(r"([^.]*?)\b(?:is|are) (?:temporarily |currently )?(?:unavailable|disabled|not available)\b[^.]*?GO Battle League")
+
+
+def blocked(old):
+    """
+    In der GO Kampfliga gerade gesperrte Pokemon (30.12.2026, Wunsch des Besitzers) von der offiziellen Hilfeseite "GO Battle League
+    Known Issues": "Until this issue is addressed, Minior, Mimikyu, Cramorant, and Morpeko are temporarily unavailable for selection
+    in GO Battle League." Nur ueber dem Abschnitt "Resolved": Steht der Satz dort oder gar nicht mehr, ist die Sperre vorbei.
+    """
+    now = datetime.now(timezone.utc)
+    try:
+        page = get(KNOWN_ISSUES)
+        if "GO Battle League Known Issues" not in page:
+            raise ValueError("Hilfeseite sieht anders aus")
+        start = max(page.find("Last updated"), 0)
+        end = re.search(r"<h2[^>]*>(?:(?!</h2>).)*Resolved", page[start:], re.S)
+        part = page[start:start + end.start()] if end else page[start:]
+        text = re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", part)))
+        text = re.sub(r"\b(Mr|Jr)\.", r"\1", text)  # kein Satzende
+        names = []
+        for m in BLOCKED.finditer(text):
+            for n in re.split(r",\s*(?:and\s+)?|\s+and\s+", m.group(1)):
+                n = n.strip()
+                # Der Satzanfang ("Until this issue is addressed") ist kein Name.
+                if re.match(r"[A-Z]", n) and len(n) <= 30 and not re.match(r"(Until|While|As|Due|Because|The|These|This)\b", n) and n not in names:
+                    names.append(n)
+        return {"names": names[:40], "checked": now.strftime("%Y-%m-%d")}
+    except Exception as e:
+        print("Hilfeseite nicht gelesen:", e)
+        limit = (now - timedelta(days=KEEP_BLOCKED)).strftime("%Y-%m-%d")
+        return old if old and old.get("checked", "") >= limit else {"names": [], "checked": ""}
+
+
 def main():
     try:
         old = json.load(open(OUT, encoding="utf-8"))
@@ -451,9 +486,12 @@ def main():
     except Exception:
         weeks = old.get("gbl", [])
 
+    gbl_blocked = blocked(old.get("gblBlocked"))
+
     result = {
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "gbl": weeks,
+        "gblBlocked": gbl_blocked,
         "maxHp": bosses,
         "news": news,
         "events": events,
