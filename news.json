@@ -1,12 +1,6 @@
 {
- "generated": "2026-12-30T09:35:40Z",
+ "generated": "2026-12-30T15:51:36Z",
  "gbl": [
-  {
-   "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-   "start": "2026-12-22T21:00:00.000Z",
-   "end": "2026-12-29T21:00:00.000Z",
-   "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/"
-  },
   {
    "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
    "start": "2026-12-29T21:00:00.000Z",
@@ -66,6 +60,15 @@
    "catchTo": "2027-03-02"
   }
  ],
+ "gblBlocked": {
+  "names": [
+   "Minior",
+   "Mimikyu",
+   "Cramorant",
+   "Morpeko"
+  ],
+  "checked": "2026-12-30"
+ },
  "maxHp": [
   {
    "post": "post159691",
@@ -1115,6 +1118,23 @@
  ],
  "news": [
   {
+   "title": "Plusle and Minun Spotlight Hour (December 2026): Last Minute Guide",
+   "titleDe": "Spotlight-Stunde für Plusle und Minun (Dezember 2026): Last-Minute-Guide",
+   "link": "https://pokemongohub.net/post/tips-and-tricks/plusle-and-minun-spotlight-hour-december-2026-last-minute-guide/",
+   "date": "Wed, 30 Dec 2026 12:11:00 +0000",
+   "categories": [
+    "Tips and Tricks",
+    "2x catch candy",
+    "december 2026 spotlight hour",
+    "december spotlight hour",
+    "Minun",
+    "Plusle",
+    "Shiny Minun",
+    "Shiny Plusle",
+    "spotlight hour"
+   ]
+  },
+  {
    "title": "Pokémon GO New Year’s 2027 Event Guide",
    "titleDe": "Pokémon GO – Leitfaden zum Neujahrs-Event 2027",
    "link": "https://pokemongohub.net/post/event/new-years-2027/",
@@ -1515,15 +1535,6 @@
     "pokopia",
     "shiny yveltal",
     "squishmallow"
-   ]
-  },
-  {
-   "title": "EA’s CEO Takes Charge of Pokémon GO’s Parent Group as Scopely and EA Unite",
-   "titleDe": "Der CEO von EA übernimmt die Leitung der Muttergesellschaft von Pokémon GO, nachdem Scopely und EA fusioniert haben",
-   "link": "https://pokemongohub.net/post/news/eas-ceo-takes-charge-of-pokemon-gos-parent-group-as-scopely-and-ea-unite/",
-   "date": "Wed, 16 Dec 2026 17:49:38 +0000",
-   "categories": [
-    "News"
    ]
   }
  ],
@@ -4973,16 +4984,13 @@
   "Make 5 Curveball Throws": "Führe 5 Kurvenballwürfe aus",
   "Spin 5 PokéStops or Gyms": "Drehe 5 PokéStops oder Fitnessstudios",
   "Use 5 Berries to help catch Pokémon": "Verwende 5 Beeren, um Pokémon zu fangen",
-  "Catch 10 Ice-type Pokémon": "Fange 10 Pokémon vom Typ Eis",
-  "Spin 10 PokéStops or Gyms": "Drehe 10 PokéStops oder Arenen",
-  "Send 5 Gifts to friends": "Sende 5 Geschenke an Freunde",
-  "Win a raid": "Gewinne einen Raid",
   "Catch 7 Pokémon": "Fange 7 Pokémon",
   "Catch a Dragon-type Pokémon": "Fange ein Drachen-Pokémon",
   "Catch 7 different species of Pokémon": "Fange 7 verschiedene Pokémon-Arten",
   "Catch 10 Normal-type Pokémon": "Fange 10 Pokémon vom Typ Normal",
   "Catch 5 Pokémon with Weather Boost": "Fange 5 Pokémon mit Wetter-Boost",
   "Catch 10 Flying-type Pokémon": "Fange 10 Pokémon vom Typ Flug",
+  "Catch 10 Ice-type Pokémon": "Fange 10 Pokémon vom Typ Eis",
   "Make 10 Curveball Throws": "Mache 10 Curveball-Würfe",
   "Make 10 Nice Throws": "Mache 10 schöne Überwürfe",
   "Make 2 Excellent Throws": "Mache 2 ausgezeichnete Würfe",
@@ -4991,6 +4999,7 @@
   "Make 3 Great Throws in a row": "Mache 3 große Würfe in Folge",
   "Make 5 Great Curveball Throws in a row": "Mache 5 großartige Curveball-Würfe in Folge",
   "Make 5 Nice Throws": "Mache 5 schöne Überwürfe",
+  "Win a raid": "Gewinne einen Raid",
   "Win a three-star raid or higher": "Gewinne einen Drei-Sterne-Raid oder höher",
   "Win 5 raids": "Gewinne 5 Raids",
   "Explore 2 km": "2 km erkunden",
@@ -5010,6 +5019,7 @@
  },
  "codes": [],
  "translations": {
+  "Plusle and Minun Spotlight Hour (December 2026): Last Minute Guide": "Spotlight-Stunde für Plusle und Minun (Dezember 2026): Last-Minute-Guide",
   "Pokémon GO New Year’s 2027 Event Guide": "Pokémon GO – Leitfaden zum Neujahrs-Event 2027",
   "Dynamax Magikarp Max Monday: Event Guide": "Dynamax-Karpador-Max-Montag: Event-Leitfaden",
   "This Week in Pokémon GO: 28 December – 3 January, 2027": "Diese Woche in Pokémon GO: 28. Dezember – 3. Januar 2027",
@@ -5039,7 +5049,6 @@
   "Super Mega Froslass Raid Day": "Super-Mega-Frosdedus-Raid-Tag",
   "TCG Pocket Legend of the Silver Ocean ex Card Analysis": "TCG Pocket Legend of the Silver Ocean ex – Kartenanalyse",
   "Pokémon News This Week: Shiny Yveltal, Bear Walker Skateboards, Mystery Gifts, Plushies and More": "Pokémon-News dieser Woche: Shiny Yveltal, Bear Walker Skateboards, Geheimnisvolle Geschenke, Plüschtiere und mehr",
-  "EA’s CEO Takes Charge of Pokémon GO’s Parent Group as Scopely and EA Unite": "Der CEO von EA übernimmt die Leitung der Muttergesellschaft von Pokémon GO, nachdem Scopely und EA fusioniert haben",
   "Winter Holiday 2026": "Winterrurlaub",
   "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event": "Halbe Entfernung zum Ausbrüten von Eiern, wenn Eier während des Events in einen Inkubator gelegt werden",
   "GO Pass Deluxe: 2× Stardust from opening Gifts": "GO Pass Deluxe: 2× Sternenstaub aus dem Öffnen von Geschenken",
@@ -5179,16 +5188,13 @@
   "Make 5 Curveball Throws": "Führe 5 Kurvenballwürfe aus",
   "Spin 5 PokéStops or Gyms": "Drehe 5 PokéStops oder Fitnessstudios",
   "Use 5 Berries to help catch Pokémon": "Verwende 5 Beeren, um Pokémon zu fangen",
-  "Catch 10 Ice-type Pokémon": "Fange 10 Pokémon vom Typ Eis",
-  "Spin 10 PokéStops or Gyms": "Drehe 10 PokéStops oder Arenen",
-  "Send 5 Gifts to friends": "Sende 5 Geschenke an Freunde",
-  "Win a raid": "Gewinne einen Raid",
   "Catch 7 Pokémon": "Fange 7 Pokémon",
   "Catch a Dragon-type Pokémon": "Fange ein Drachen-Pokémon",
   "Catch 7 different species of Pokémon": "Fange 7 verschiedene Pokémon-Arten",
   "Catch 10 Normal-type Pokémon": "Fange 10 Pokémon vom Typ Normal",
   "Catch 5 Pokémon with Weather Boost": "Fange 5 Pokémon mit Wetter-Boost",
   "Catch 10 Flying-type Pokémon": "Fange 10 Pokémon vom Typ Flug",
+  "Catch 10 Ice-type Pokémon": "Fange 10 Pokémon vom Typ Eis",
   "Make 10 Curveball Throws": "Mache 10 Curveball-Würfe",
   "Make 10 Nice Throws": "Mache 10 schöne Überwürfe",
   "Make 2 Excellent Throws": "Mache 2 ausgezeichnete Würfe",
@@ -5197,6 +5203,7 @@
   "Make 3 Great Throws in a row": "Mache 3 große Würfe in Folge",
   "Make 5 Great Curveball Throws in a row": "Mache 5 großartige Curveball-Würfe in Folge",
   "Make 5 Nice Throws": "Mache 5 schöne Überwürfe",
+  "Win a raid": "Gewinne einen Raid",
   "Win a three-star raid or higher": "Gewinne einen Drei-Sterne-Raid oder höher",
   "Win 5 raids": "Gewinne 5 Raids",
   "Explore 2 km": "2 km erkunden",
