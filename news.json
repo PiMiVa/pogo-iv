@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:29:45Z",
+ "generated": "2026-12-31T21:58:26Z",
  "gbl": [
   {
    "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
@@ -1118,6 +1118,31 @@
  ],
  "news": [
   {
+   "title": "TCG Pocket Promo Pack C Series Vol.2: Mega Victreebel ex, Exclusive Cards & Missions",
+   "titleDe": "TCG Pocket Promo-Pack C-Serie Vol.2: Mega-Victreebel ex, exklusive Karten & Missionen",
+   "link": "https://pokemongohub.net/post/tcg-pocket/tcg-pocket-promo-pack-c-series-vol-2-mega-victreebel-ex-exclusive-cards-missions/",
+   "date": "Thu, 31 Dec 2026 20:35:43 +0000",
+   "categories": [
+    "Pokémon TCG Pocket",
+    "mega victreebel",
+    "mega victreebel ex",
+    "pokemon tcg pocket promo cards",
+    "promo pack series vol 2"
+   ]
+  },
+  {
+   "title": "Special New Year’s Day Daily Adventure Egg!",
+   "titleDe": "Spezielles Tagesabenteuer-Ei zum Neujahrstag!",
+   "link": "https://pokemongohub.net/post/news/special-new-years-day-daily-adventure-egg/",
+   "date": "Thu, 31 Dec 2026 19:06:06 +0000",
+   "categories": [
+    "News",
+    "2027",
+    "daily adventure egg",
+    "new years day"
+   ]
+  },
+  {
    "title": "Pokémon News This Week: Best of 2026 Pokémon Center, Pokopia Delibird Gift Swap, Lil’ Friends Plushies and More",
    "titleDe": "Pokémon-News dieser Woche: Das Beste des Pokémon Centers 2026, Pokopia-Delibird-Geschenketausch, Lil’ Friends-Plüschtiere und mehr",
    "link": "https://pokemongohub.net/post/news/pokemon-news-this-week-best-of-2026-pokemon-center-pokopia-delibird-gift-swap-lil-friends-plushies-and-more/",
@@ -1519,38 +1544,9 @@
     "lucky trinket",
     "Reshiram"
    ]
-  },
-  {
-   "title": "Gigantamax Inteleon Special Max Battle Event (GMT+8 to GMT+14 Only)",
-   "titleDe": "Spezial-Max-Kampf-Event mit Gigadynamax-Inteleon (nur GMT+8 bis GMT+14)",
-   "link": "https://pokemongohub.net/post/event/gigantamax-inteleon-special-max-battle-event/",
-   "date": "Fri, 18 Dec 2026 01:41:07 +0000",
-   "categories": [
-    "Events"
-   ]
-  },
-  {
-   "title": "Super Mega Froslass Raid Day",
-   "titleDe": "Super-Mega-Frosdedus-Raid-Tag",
-   "link": "https://pokemongohub.net/post/event/super-mega-froslass-raid-day/",
-   "date": "Thu, 17 Dec 2026 18:02:51 +0000",
-   "categories": [
-    "Events",
-    "froslass",
-    "froslass super mega raid day",
-    "mega froslass",
-    "super mega raid day",
-    "weather ball+"
-   ]
   }
  ],
  "events": {
-  "winter-holiday-2026": "Winterrurlaub",
-  "holiday-gift-timed-research": "Zeitlich begrenzte Forschung zu Weihnachtsgeschenken",
-  "max-mondays-2026-12-28": "Dynamax-Karpador am Max-Montag",
-  "gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition": "Meisterliga: Mega-Edition und Feiertags-Cup: Superliga-Edition | Traumziele",
-  "lugia-in-5-star-raid-battles-december-2026": "Lugia in 5-Sterne-Raid-Kämpfen",
-  "mega-glalie-in-mega-raids-december-2026": "Mega-Firnontor in Mega-Raubzügen",
   "raidhour20261230": "Raid-Stunde mit Tornupto (Therian-Form), Voltolos (Therian-Form) und Demeteros (Therian-Form)",
   "pokemonspotlighthour2026-12-31": "Spotlight-Stunde mit Plusle und Minun",
   "duolingo-timed-research-2026": "Zeitlich begrenzte Forschungsstudie zu Pokémon GO und Duolingo",
@@ -1614,266 +1610,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "winter-holiday-2026": {
-   "v": 4,
-   "sections": [
-    {
-     "id": "spawns",
-     "groups": [
-      {
-       "title": "Wild Encounters",
-       "pokemon": [
-        "Holiday Delibird",
-        "Snorunt",
-        "Snover",
-        "Galarian Darumaka",
-        "Vanillite",
-        "Cryogonal",
-        "Bergmite"
-       ],
-       "shiny": [
-        "Holiday Delibird",
-        "Snorunt",
-        "Snover",
-        "Galarian Darumaka",
-        "Vanillite",
-        "Cryogonal",
-        "Bergmite"
-       ],
-       "lead": "Wild Pokémon can appear at different levels. The CP values below are for Pokémon with perfect IVs at Level 30, or Level 35 when boosted by the weather shown."
-      },
-      {
-       "title": "Wild Encounters",
-       "pokemon": [
-        "Winter Attire Tangela",
-        "Winter Attire Paldean Wooper"
-       ],
-       "shiny": [
-        "Winter Attire Tangela",
-        "Winter Attire Paldean Wooper"
-       ],
-       "lead": "If you’re lucky, you might also encounter Tangela wearing holiday attire and Paldean Wooper wearing holiday attire!"
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    },
-    {
-     "id": "raids",
-     "groups": [
-      {
-       "title": "One-Star Raids",
-       "pokemon": [
-        "Holiday Attire Dedenne",
-        "Holiday Wooloo",
-        "Rolycoly"
-       ],
-       "shiny": [
-        "Holiday Attire Dedenne",
-        "Holiday Wooloo",
-        "Rolycoly"
-       ]
-      },
-      {
-       "title": "Three-Star Raids",
-       "pokemon": [
-        "Winter Attire Sudowoodo",
-        "Winter Attire Tangrowth",
-        "Winter Attire Charjabug",
-        "Winter Attire Clodsire"
-       ],
-       "shiny": [
-        "Winter Attire Sudowoodo",
-        "Winter Attire Tangrowth",
-        "Winter Attire Charjabug",
-        "Winter Attire Clodsire"
-       ]
-      },
-      {
-       "title": "Mega Raids",
-       "pokemon": [
-        "Mega Glalie"
-       ],
-       "shiny": [
-        "Mega Glalie"
-       ],
-       "lead": "Mega Glalie is in Mega Raids from December 23 at 6:00 a.m. to December 29 at 10:00 p.m. local time."
-      }
-     ],
-     "notes": [
-      "Mega Glalie is in Mega Raids from December 23 at 6:00 a.m. to December 29 at 10:00 p.m. local time."
-     ],
-     "notesDe": [
-      "Mega-Firnontor ist von 23. Dezember um 6:00 Uhr bis 29. Dezember um 22:00 Uhr Ortszeit in Mega-Raubzügen verfügbar."
-     ]
-    },
-    {
-     "id": "shiny",
-     "groups": [
-      {
-       "title": "Shiny Rolycoly Debut",
-       "pokemon": [
-        "Rolycoly",
-        "Carkol",
-        "Coalossal"
-       ],
-       "shiny": [],
-       "lead": "Shiny Rolycoly becomes available in Pokémon GO for the first time! Evolve it to get Shiny Carkol and Shiny Coalossal."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    }
-   ],
-   "bonuses": [
-    "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event",
-    "GO Pass Deluxe: 2× Stardust from opening Gifts",
-    "1.5× XP from Raid Battles",
-    "GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs"
-   ],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-31",
-   "bonusesDe": [
-    "Halbe Entfernung zum Ausbrüten von Eiern, wenn Eier während des Events in einen Inkubator gelegt werden",
-    "GO Pass Deluxe: 2× Sternenstaub aus dem Öffnen von Geschenken",
-    "1,5× EP aus Raubzugkämpfen",
-    "GO-Pass Deluxe: Ein zusätzlicher kostenloser Raid-Pass pro Tag, wenn du die Fotoscheiben in Arenen drehst"
-   ],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
-  "holiday-gift-timed-research": {
-   "v": 4,
-   "sections": [],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-31",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
-  "max-mondays-2026-12-28": {
-   "v": 4,
-   "sections": [],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-31",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
-  "lugia-in-5-star-raid-battles-december-2026": {
-   "v": 4,
-   "sections": [
-    {
-     "id": "raids",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Lugia"
-       ],
-       "shiny": [
-        "Lugia"
-       ],
-       "lead": "Lugia will be in five-star raid battles."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    },
-    {
-     "id": "shiny",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Lugia"
-       ],
-       "shiny": [],
-       "lead": "If you’re lucky, you may encounter a Shiny Lugia."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    }
-   ],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-31",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
-  "mega-glalie-in-mega-raids-december-2026": {
-   "v": 4,
-   "sections": [
-    {
-     "id": "raids",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Mega Glalie"
-       ],
-       "shiny": [
-        "Mega Glalie"
-       ],
-       "lead": "Mega Glalie will be in Mega Raids."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    },
-    {
-     "id": "shiny",
-     "groups": [
-      {
-       "title": "",
-       "pokemon": [
-        "Glalie",
-        "Mega Glalie"
-       ],
-       "shiny": [],
-       "lead": "If you’re lucky, you may encounter Shiny Glalie."
-      }
-     ],
-     "notes": [],
-     "notesDe": []
-    }
-   ],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2026-12-31",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
   "raidhour20261230": {
    "v": 4,
    "sections": [],
@@ -5025,6 +4761,8 @@
  },
  "codes": [],
  "translations": {
+  "TCG Pocket Promo Pack C Series Vol.2: Mega Victreebel ex, Exclusive Cards & Missions": "TCG Pocket Promo-Pack C-Serie Vol.2: Mega-Victreebel ex, exklusive Karten & Missionen",
+  "Special New Year’s Day Daily Adventure Egg!": "Spezielles Tagesabenteuer-Ei zum Neujahrstag!",
   "Pokémon News This Week: Best of 2026 Pokémon Center, Pokopia Delibird Gift Swap, Lil’ Friends Plushies and More": "Pokémon-News dieser Woche: Das Beste des Pokémon Centers 2026, Pokopia-Delibird-Geschenketausch, Lil’ Friends-Plüschtiere und mehr",
   "Best of 2026 Pokémon GO AR Showcase": "Das Beste von 2026 Pokémon GO AR-Showcase",
   "Plusle and Minun Spotlight Hour (December 2026): Last Minute Guide": "Spotlight-Stunde für Plusle und Minun (Dezember 2026): Last-Minute-Guide",
@@ -5053,19 +4791,6 @@
   "Clone Special Raid Day 2026 (Armored Mewtwo from 2 to 5 PM)": "Spezial-Raid-Tag der Klone 2026 (Gepanzerter Mewtu von 14:00 bis 17:00 Uhr)",
   "Gone Fishing Event: Wishiwashi and Shiny Tatsugiri Debut!": "Event „Ab zum Angeln“: Wishiwashi und Shiny-Tatsugiri feiern ihr Debüt!",
   "GO Pass January 2027: Reshiram and the Lucky Trinket Return!": "GO Pass Januar 2027: Reshiram und der Glücksbringer kehren zurück!",
-  "Gigantamax Inteleon Special Max Battle Event (GMT+8 to GMT+14 Only)": "Spezial-Max-Kampf-Event mit Gigadynamax-Inteleon (nur GMT+8 bis GMT+14)",
-  "Super Mega Froslass Raid Day": "Super-Mega-Frosdedus-Raid-Tag",
-  "Winter Holiday 2026": "Winterrurlaub",
-  "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event": "Halbe Entfernung zum Ausbrüten von Eiern, wenn Eier während des Events in einen Inkubator gelegt werden",
-  "GO Pass Deluxe: 2× Stardust from opening Gifts": "GO Pass Deluxe: 2× Sternenstaub aus dem Öffnen von Geschenken",
-  "1.5× XP from Raid Battles": "1,5× EP aus Raubzugkämpfen",
-  "GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs": "GO-Pass Deluxe: Ein zusätzlicher kostenloser Raid-Pass pro Tag, wenn du die Fotoscheiben in Arenen drehst",
-  "Mega Glalie is in Mega Raids from December 23 at 6:00 a.m. to December 29 at 10:00 p.m. local time.": "Mega-Firnontor ist von 23. Dezember um 6:00 Uhr bis 29. Dezember um 22:00 Uhr Ortszeit in Mega-Raubzügen verfügbar.",
-  "Holiday Gift Timed Research": "Zeitlich begrenzte Forschung zu Weihnachtsgeschenken",
-  "Dynamax Magikarp during Max Monday": "Dynamax-Karpador am Max-Montag",
-  "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations": "Meisterliga: Mega-Edition und Feiertags-Cup: Superliga-Edition | Traumziele",
-  "Lugia in 5-star Raid Battles": "Lugia in 5-Sterne-Raid-Kämpfen",
-  "Mega Glalie in Mega Raids": "Mega-Firnontor in Mega-Raubzügen",
   "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour": "Raid-Stunde mit Tornupto (Therian-Form), Voltolos (Therian-Form) und Demeteros (Therian-Form)",
   "Plusle and Minun Spotlight Hour": "Spotlight-Stunde mit Plusle und Minun",
   "Pokémon GO and Duolingo Timed Research": "Zeitlich begrenzte Forschungsstudie zu Pokémon GO und Duolingo",
