@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:21:35Z",
+ "generated": "2027-01-02T07:54:19Z",
  "gbl": [
   {
    "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
@@ -1540,7 +1540,6 @@
   }
  ],
  "events": {
-  "raidhour20261230": "Raid-Stunde mit Tornupto (Therian-Form), Voltolos (Therian-Form) und Demeteros (Therian-Form)",
   "pokemonspotlighthour2026-12-31": "Spotlight-Stunde mit Plusle und Minun",
   "duolingo-timed-research-2026": "Zeitlich begrenzte Forschungsstudie zu Pokémon GO und Duolingo",
   "january-communitydayclassic2027": "Community Day Classic mit Gehrock",
@@ -1603,21 +1602,6 @@
   "minior-showers-perseids-2027": "Kleine Duschen: Perseiden 2027"
  },
  "details": {
-  "raidhour20261230": {
-   "v": 4,
-   "sections": [],
-   "bonuses": [],
-   "ticketBonuses": [],
-   "moves": [],
-   "ticket": "",
-   "bonusNotes": [],
-   "movesNotes": [],
-   "fetched": "2027-01-02",
-   "bonusesDe": [],
-   "ticketBonusesDe": [],
-   "bonusNotesDe": [],
-   "movesNotesDe": []
-  },
   "pokemonspotlighthour2026-12-31": {
    "v": 4,
    "sections": [
@@ -3016,7 +3000,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3031,7 +3015,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3063,7 +3047,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3078,7 +3062,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3093,7 +3077,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3123,7 +3107,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3171,7 +3155,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3218,7 +3202,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3233,7 +3217,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3248,7 +3232,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -3586,7 +3570,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -3704,7 +3688,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4045,7 +4029,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Erhöhte Chance, einem Schillernden Pokémon zu begegnen",
@@ -4066,7 +4050,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [],
    "bonusNotesDe": [],
@@ -4178,7 +4162,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [],
    "ticketBonusesDe": [
     "Zusätzliche 5.000 EP aus abgeschlossenen Raids",
@@ -4577,7 +4561,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [
     "Bis zu 6 Sondertrades pro Tag",
     "1/2 Sterne-Kosten für Tausche",
@@ -4623,7 +4607,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4664,7 +4648,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4705,7 +4689,7 @@
    "ticket": "",
    "bonusNotes": [],
    "movesNotes": [],
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "bonusesDe": [
     "Erhöhter Sternenstaub zum Fangen von Minior",
     "Erhöhte Chance, Minior jeden Tag von 17:00 Uhr bis 21:00 Uhr Ortszeit zu begegnen"
@@ -4719,6 +4703,9 @@
   "Make 5 Curveball Throws": "Führe 5 Kurvenballwürfe aus",
   "Spin 5 PokéStops or Gyms": "Drehe 5 PokéStops oder Fitnessstudios",
   "Use 5 Berries to help catch Pokémon": "Verwende 5 Beeren, um Pokémon zu fangen",
+  "Catch 3 Treecko": "Fange 3 Gehrocs",
+  "Catch 5 Pokémon while in a Party": "Fange 5 Pokémon, während du in einer Gruppe bist",
+  "Catch 50 Pokémon": "Fange 50 Pokémon",
   "Catch 7 Pokémon": "Fange 7 Pokémon",
   "Catch a Dragon-type Pokémon": "Fange ein Drachen-Pokémon",
   "Catch 7 different species of Pokémon": "Fange 7 verschiedene Pokémon-Arten",
@@ -4784,7 +4771,6 @@
   "Tangrowth Raid Guide": "Raid-Leitfaden für Tangoloss",
   "TCG Pocket Legend of the Silver Ocean Emblem Event": "TCG Pocket Legend of the Silver Ocean – Emblem-Event",
   "Scopely reveals how Silvally’s Adventure Effect works": "Scopely zeigt, wie der Abenteuer-Effekt von Silvally funktioniert",
-  "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour": "Raid-Stunde mit Tornupto (Therian-Form), Voltolos (Therian-Form) und Demeteros (Therian-Form)",
   "Plusle and Minun Spotlight Hour": "Spotlight-Stunde mit Plusle und Minun",
   "Pokémon GO and Duolingo Timed Research": "Zeitlich begrenzte Forschungsstudie zu Pokémon GO und Duolingo",
   "Treecko Community Day Classic": "Community Day Classic mit Gehrock",
@@ -4912,6 +4898,9 @@
   "Make 5 Curveball Throws": "Führe 5 Kurvenballwürfe aus",
   "Spin 5 PokéStops or Gyms": "Drehe 5 PokéStops oder Fitnessstudios",
   "Use 5 Berries to help catch Pokémon": "Verwende 5 Beeren, um Pokémon zu fangen",
+  "Catch 3 Treecko": "Fange 3 Gehrocs",
+  "Catch 5 Pokémon while in a Party": "Fange 5 Pokémon, während du in einer Gruppe bist",
+  "Catch 50 Pokémon": "Fange 50 Pokémon",
   "Catch 7 Pokémon": "Fange 7 Pokémon",
   "Catch a Dragon-type Pokémon": "Fange ein Drachen-Pokémon",
   "Catch 7 different species of Pokémon": "Fange 7 verschiedene Pokémon-Arten",
